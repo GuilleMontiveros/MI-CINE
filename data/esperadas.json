@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T07:45:00.593857+00:00",
+ "actualizado": "2026-11-28T20:14:52.757726+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -76,7 +76,7 @@
    "titulo": "El menú",
    "fecha": "2022-11-17",
    "poster": "/eNcfCScUUyHQyjP84P25a8ColWp.jpg",
-   "fondo": "/4vSBj7BYsyuKCx96EJzGyp20WfY.jpg",
+   "fondo": "/mSyQoValhBsJdq3JNGXJww2Q5yL.jpg",
    "puntaje": 7.2,
    "sinopsis": "Una joven pareja viaja a uno de los destinos más exclusivos del mundo para cenar en un restaurante que ofrece una experiencia culinaria única. Sin embargo, el chef ha preparado un ingrediente secreto que tendrá un resultado sorprendente en los dos enamorados.",
    "hd": true,
@@ -392,6 +392,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "YouTube TV",
      "MovieSphere+ Amazon Channel"
     ],
@@ -753,8 +754,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Jonathan Dayton",
-    "Valerie Faris"
+    "Valerie Faris",
+    "Jonathan Dayton"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -9931,8 +9932,8 @@
    },
    "link": "https://www.themoviedb.org/movie/872-singin-in-the-rain/watch?locale=AR",
    "director": [
-    "Gene Kelly",
-    "Stanley Donen"
+    "Stanley Donen",
+    "Gene Kelly"
    ],
    "reparto": [
     "Gene Kelly",
@@ -10222,8 +10223,8 @@
    "reparto": [
     "Bill Murray",
     "Dan Aykroyd",
-    "Harold Ramis",
     "Sigourney Weaver",
+    "Harold Ramis",
     "Rick Moranis"
    ],
    "trailer": null,
@@ -13149,7 +13150,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "MovieSphere+ Amazon Channel"
     ],
     "rent": [
@@ -15016,7 +15016,7 @@
    "fecha": "2026-11-24",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
    "fondo": "/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-   "puntaje": 8.2,
+   "puntaje": 8.0,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
    "hd": false,
    "motivo": null,
@@ -15044,7 +15044,8 @@
    "duracion": 141,
    "generos": [
     "Suspense",
-    "Crimen"
+    "Drama",
+    "Comedia"
    ],
    "agregada": "2026-05-23",
    "hd_desde": null,
@@ -15582,8 +15583,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Masayuki",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -18588,8 +18589,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -19880,8 +19881,7 @@
    "lema": "No temas a la oscuridad. Abrázala.",
    "duracion": 120,
    "generos": [
-    "Terror",
-    "Fantasía"
+    "Terror"
    ],
    "agregada": "2026-06-30",
    "hd_desde": null,
@@ -20065,6 +20065,9 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Philo"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -21442,8 +21445,8 @@
    "plataformas_us": {},
    "link": null,
    "director": [
-    "Joe Russo",
-    "Anthony Russo"
+    "Anthony Russo",
+    "Joe Russo"
    ],
    "reparto": [
     "Robert Downey Jr.",
@@ -21585,8 +21588,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -23481,7 +23484,7 @@
    "fecha": "1995-12-15",
    "poster": "/kRfh1NCkDXGFrWzL6zDmVnHjRKh.jpg",
    "fondo": "/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-   "puntaje": 7.9,
+   "puntaje": 8.0,
    "sinopsis": "Neil McCauley es un experto ladrón. Su filosofía consiste en vivir sin ataduras que puedan constituir un obstáculo, si las cosas se complican. Su banda la forman criminales profesionales tan cualificados que pueden impresionar incluso al detective Vincent Hanna. Pero Hannah vive tan obsesionado con su trabajo que llega incluso a poner en peligro su relación sentimental. Cuando la banda de McCauley prepara el golpe definitivo y el equipo de Hannah intenta evitarlo, cada uno de ellos comprende que tiene que vérselas con una de las mentes más brillantes a la que se ha enfrentado en su carrera.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -25093,7 +25096,9 @@
    "cine_us": "2011-03-17",
    "plataformas": {
     "flatrate": [
-     "Netflix"
+     "Netflix",
+     "MUBI",
+     "MUBI Amazon Channel"
     ]
    },
    "plataformas_us": {
@@ -25830,8 +25835,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
