@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T08:18:48.075959+00:00",
+ "actualizado": "2026-12-01T02:28:37.589715+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -745,8 +745,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Jonathan Dayton",
-    "Valerie Faris"
+    "Valerie Faris",
+    "Jonathan Dayton"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -5950,9 +5950,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "TCM"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -8088,7 +8085,6 @@
    "cine_us": "1927-03-06",
    "plataformas": {
     "flatrate": [
-     "MUBI",
      "MUBI Amazon Channel",
      "Artiflix"
     ]
@@ -8957,8 +8953,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Maggie Kang",
-    "Chris Appelhans"
+    "Chris Appelhans",
+    "Maggie Kang"
    ],
    "reparto": [
     "Arden Cho",
@@ -9796,8 +9792,8 @@
    },
    "link": "https://www.themoviedb.org/movie/872-singin-in-the-rain/watch?locale=AR",
    "director": [
-    "Stanley Donen",
-    "Gene Kelly"
+    "Gene Kelly",
+    "Stanley Donen"
    ],
    "reparto": [
     "Gene Kelly",
@@ -10616,7 +10612,8 @@
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
-     "MGM Plus"
+     "MGM Plus",
+     "TCM"
     ],
     "rent": [
      "Amazon Video",
@@ -14763,8 +14760,8 @@
    "hd": true,
    "motivo": "Disponible en Argentina",
    "digital_ar": null,
-   "digital_us": null,
-   "digital_proximo": null,
+   "digital_us": "2026-12-18",
+   "digital_proximo": "2026-12-18",
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "2014-01-10",
@@ -14777,7 +14774,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Masayuki"
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -14805,7 +14802,7 @@
    "fecha": "2026-11-24",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
    "fondo": "/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-   "puntaje": 7.7,
+   "puntaje": 7.8,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
    "hd": false,
    "motivo": null,
@@ -15362,8 +15359,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Masayuki",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -16651,11 +16648,9 @@
      "Netflix"
     ],
     "rent": [
-     "Apple TV Store",
      "Amazon Video"
     ],
     "buy": [
-     "Apple TV Store",
      "Amazon Video"
     ]
    },
@@ -17687,7 +17682,6 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Philo",
-     "AMC Plus Apple TV channel",
      "Paramount+ Amazon Channel",
      "AMC+ Amazon Channel",
      "AMC+",
@@ -19042,7 +19036,6 @@
     "flatrate": [
      "Amazon Prime Video",
      "MovistarTV",
-     "MUBI",
      "MUBI Amazon Channel"
     ],
     "rent": [
@@ -19598,7 +19591,8 @@
    "lema": "No temas a la oscuridad. Abrázala.",
    "duracion": 120,
    "generos": [
-    "Terror"
+    "Terror",
+    "Fantasía"
    ],
    "agregada": "2026-06-30",
    "hd_desde": null,
@@ -20919,7 +20913,7 @@
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
     "Jim Abrahams",
-    "Jerry Zucker"
+    "David Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21279,8 +21273,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -21677,7 +21671,6 @@
    "cine_us": "1960-06-21",
    "plataformas": {
     "flatrate": [
-     "MUBI",
      "MGM+ Apple TV Channel",
      "MUBI Amazon Channel",
      "MGM Plus Amazon Channel"
@@ -21830,7 +21823,6 @@
    "plataformas": {
     "flatrate": [
      "Amazon Prime Video",
-     "MUBI",
      "MUBI Amazon Channel"
     ],
     "rent": [
@@ -25384,8 +25376,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Evan Goldberg",
-    "Seth Rogen"
+    "Seth Rogen",
+    "Evan Goldberg"
    ],
    "reparto": [
     "James Franco",
@@ -25458,8 +25450,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Evan Goldberg",
-    "Seth Rogen"
+    "Seth Rogen",
+    "Evan Goldberg"
    ],
    "reparto": [
     "James Franco",
@@ -25554,7 +25546,8 @@
    "duracion": 129,
    "generos": [
     "Comedia",
-    "Drama"
+    "Drama",
+    "Ciencia ficción"
    ],
    "agregada": "2026-09-13",
    "hd_desde": null,
@@ -26279,8 +26272,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Marjane Satrapi",
-    "Vincent Paronnaud"
+    "Vincent Paronnaud",
+    "Marjane Satrapi"
    ],
    "reparto": [
     "Chiara Mastroianni",
