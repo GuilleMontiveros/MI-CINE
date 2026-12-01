@@ -2223,5 +2223,19 @@
   "fondo": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
   "sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
   "fecha": "2024-02-27"
+ },
+ "carte|Maltratada": {
+  "id": 1787995,
+  "poster": "/23S8uEmw4Eeqy5fyTTwh8vdG8L.jpg",
+  "fondo": "/lFhCMqvFGLzlMhYXpYzKNSUFO2Y.jpg",
+  "sinopsis": "Florencia, conductora de un exitoso programa de streaming, enfrenta violencia de su pareja, traiciones y heridas familiares. Al límite, deberá mirar su pasado para reconstruirse y recuperar su identidad.",
+  "fecha": "2026-08-27"
+ },
+ "carte|Shaun El Cordero: El Monstruo De Mossy Bottom": {
+  "id": 1477104,
+  "poster": "/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+  "fondo": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+  "sinopsis": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
+  "fecha": "2026-09-17"
  }
 }
