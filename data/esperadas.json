@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T16:01:19.945925+00:00",
+ "actualizado": "2026-12-02T10:59:32.285536+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -1358,6 +1358,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Disney Plus",
      "fuboTV",
      "MGM+ Amazon Channel",
      "Paramount Plus Premium",
@@ -1533,8 +1534,8 @@
    },
    "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=AR",
    "director": [
-    "Aaron Horvath",
-    "Michael Jelenic"
+    "Michael Jelenic",
+    "Aaron Horvath"
    ],
    "reparto": [
     "Chris Pratt",
@@ -2458,7 +2459,7 @@
    "titulo": "El padrino II",
    "fecha": "1974-12-20",
    "poster": "/mbry0W5PRylSUHsYzdiY2FSJwze.jpg",
-   "fondo": "/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
+   "fondo": "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
    "puntaje": 8.6,
    "sinopsis": "Continuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
    "hd": true,
@@ -4564,19 +4565,20 @@
    "cine_us": "1986-09-19",
    "plataformas": {
     "flatrate": [
-     "MovistarTV"
+     "MovistarTV",
+     "MGM+ Apple TV Channel",
+     "MGM Plus Amazon Channel"
     ],
     "rent": [
-     "Apple TV Store"
+     "Apple TV Store",
+     "Amazon Video"
     ],
     "buy": [
-     "Apple TV Store"
+     "Apple TV Store",
+     "Amazon Video"
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Criterion Channel"
-    ],
     "rent": [
      "Apple TV Store",
      "Google Play Movies",
@@ -5460,7 +5462,10 @@
    "plataformas_us": {
     "flatrate": [
      "fuboTV",
+     "Paramount Plus Premium",
+     "Paramount Plus Essential",
      "Peacock Premium",
+     "Paramount+ Amazon Channel",
      "Peacock Premium Plus"
     ],
     "rent": [
@@ -5952,7 +5957,6 @@
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
-     "TCM",
      "TNT",
      "TBS",
      "tru TV",
@@ -6375,6 +6379,9 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Disney Plus"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -6457,8 +6464,8 @@
    },
    "link": "https://www.themoviedb.org/movie/77338-intouchables/watch?locale=AR",
    "director": [
-    "Éric Toledano",
-    "Olivier Nakache"
+    "Olivier Nakache",
+    "Éric Toledano"
    ],
    "reparto": [
     "François Cluzet",
@@ -7469,6 +7476,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Disney Plus",
      "Hulu"
     ],
     "rent": [
@@ -7930,6 +7938,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Disney Plus",
      "HBO Max Amazon Channel",
      "Cinemax Amazon Channel",
      "HBO Max",
@@ -8650,9 +8659,11 @@
    "cine_us": "1997-07-02",
    "plataformas": {
     "flatrate": [
+     "Apple TV",
      "MovistarTV",
      "HBO Max",
-     "Sony One Amazon Channel"
+     "Sony One Amazon Channel",
+     "Apple TV Amazon Channel"
     ],
     "rent": [
      "Apple TV Store",
@@ -9083,8 +9094,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Chris Appelhans",
-    "Maggie Kang"
+    "Maggie Kang",
+    "Chris Appelhans"
    ],
    "reparto": [
     "Arden Cho",
@@ -11464,6 +11475,9 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Sony Pictures Core Amazon Channel"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -12357,7 +12371,6 @@
      "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
-     "Philo",
      "Paramount+ Amazon Channel",
      "YouTube TV",
      "Paramount+ Roku Premium Channel",
@@ -12757,9 +12770,7 @@
     "flatrate": [
      "HBO Max Amazon Channel",
      "YouTube TV",
-     "Cinemax Amazon Channel",
      "HBO Max",
-     "Cinemax Apple TV channel",
      "Starz Apple TV channel"
     ],
     "rent": [
@@ -13500,6 +13511,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Disney Plus",
      "Hulu",
      "fuboTV",
      "YouTube TV",
@@ -14996,7 +15008,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Masayuki"
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -15025,7 +15037,7 @@
    "fecha": "2026-11-24",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
    "fondo": "/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.8,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
    "hd": false,
    "motivo": null,
@@ -15591,8 +15603,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Kazuya Tsurumaki",
-    "Masayuki"
+    "Masayuki",
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -16214,12 +16226,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
-     "Peacock Premium",
      "YouTube TV",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -17738,10 +17747,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Peacock Premium",
-     "Peacock Premium Plus"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -17946,6 +17951,7 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Philo",
+     "AMC Plus Apple TV channel",
      "Paramount+ Amazon Channel",
      "AMC+ Amazon Channel",
      "AMC+",
@@ -18595,8 +18601,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -18643,6 +18649,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Criterion Channel",
+     "Howdy Amazon Channel"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -20524,6 +20534,8 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "MGM+ Amazon Channel",
+     "Philo",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -21458,8 +21470,8 @@
    "plataformas_us": {},
    "link": null,
    "director": [
-    "Anthony Russo",
-    "Joe Russo"
+    "Joe Russo",
+    "Anthony Russo"
    ],
    "reparto": [
     "Robert Downey Jr.",
@@ -21486,7 +21498,7 @@
    "tipo": "movie",
    "titulo": "Spider-Man: Beyond the Spider-Verse",
    "fecha": "2027-06-16",
-   "poster": "/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
+   "poster": "/dugSuLJimdiiKyPeo3ZjCt4A43g.jpg",
    "fondo": "/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg",
    "puntaje": 0.0,
    "sinopsis": "La historia continua de Miles Morales y los muchos otros Spider-People de diferentes realidades.",
@@ -21601,8 +21613,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -22393,7 +22405,6 @@
     "flatrate": [
      "Philo",
      "AMC+ Amazon Channel",
-     "AMC+",
      "Shudder",
      "Shudder Amazon Channel",
      "Shudder Apple TV channel"
@@ -22520,7 +22531,6 @@
    "plataformas": {
     "flatrate": [
      "Netflix",
-     "HBO Max",
      "Sony One Amazon Channel"
     ]
    },
@@ -22851,7 +22861,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
@@ -25036,7 +25045,7 @@
    "puntaje": 8.0,
    "sinopsis": "Cabiria es una prostituta que ejerce como tal en uno de los barrios más pobres de Roma. Sueña, sin embargo, con encontrar el amor verdadero, un hombre que la aparte de la calle y a quien pueda entregarse en cuerpo y alma. Su bondad y su ingenuidad la convierten en víctima propicia de sucesivos vividores que se aprovechan de ella, le roban y la golpean. A pesar de sus fracasos, recobra la esperanza una y otra vez. Todo parece cambiar cuando abre su corazón a un tímido contable que le propone matrimonio.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Darkroom, Amazon Video, Apple TV Store)",
+   "motivo": "En digital en EE.UU. (Criterion Channel, Darkroom, Amazon Video)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -25046,6 +25055,7 @@
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
+     "Criterion Channel",
      "Darkroom"
     ],
     "rent": [
@@ -25447,6 +25457,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Disney Plus",
      "YouTube TV"
     ],
     "rent": [
@@ -25769,8 +25780,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -25844,8 +25855,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Evan Goldberg",
-    "Seth Rogen"
+    "Seth Rogen",
+    "Evan Goldberg"
    ],
    "reparto": [
     "James Franco",
@@ -25916,16 +25927,20 @@
    "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
    "puntaje": 7.5,
    "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "En digital en EE.UU. (Fandango At Home)",
    "digital_ar": null,
-   "digital_us": null,
-   "digital_proximo": null,
+   "digital_us": "2027-12-29",
+   "digital_proximo": "2027-12-29",
    "digital_sin_confirmar": null,
    "cine_ar": "2026-10-01",
    "cine_us": "2026-10-02",
    "plataformas": {},
-   "plataformas_us": {},
+   "plataformas_us": {
+    "buy": [
+     "Fandango At Home"
+    ]
+   },
    "link": null,
    "director": [
     "Alejandro González Iñárritu"
@@ -25946,7 +25961,7 @@
     "Ciencia ficción"
    ],
    "agregada": "2026-09-13",
-   "hd_desde": null,
+   "hd_desde": "2026-12-02",
    "en_play": false,
    "en_cc": false
   },
@@ -27048,8 +27063,8 @@
    "hd": false,
    "motivo": null,
    "digital_ar": null,
-   "digital_us": null,
-   "digital_proximo": null,
+   "digital_us": "2026-12-08",
+   "digital_proximo": "2026-12-08",
    "digital_sin_confirmar": null,
    "cine_ar": "2026-10-22",
    "cine_us": "2026-10-23",

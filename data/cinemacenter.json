@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T16:01:19.944152+00:00",
+ "actualizado": "2026-12-02T10:59:32.285046+00:00",
  "peliculas": [
   {
    "titulo": "El Gato Con Sombrero",
@@ -7,9 +7,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "17:00"
-      ],
       "2026-12-02": [
        "17:00"
       ]
@@ -29,10 +26,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "16:00",
-       "18:10"
-      ],
       "2026-12-02": [
        "16:00",
        "18:10"
@@ -42,9 +35,6 @@
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-01": [
-       "22:20"
-      ],
       "2026-12-02": [
        "22:20"
       ]
@@ -64,9 +54,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "21:30"
-      ],
       "2026-12-02": [
        "21:30"
       ]
@@ -86,9 +73,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "22:00"
-      ],
       "2026-12-02": [
        "22:00"
       ]
@@ -108,9 +92,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "22:10"
-      ],
       "2026-12-02": [
        "22:10"
       ]
@@ -130,9 +111,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "22:50"
-      ],
       "2026-12-02": [
        "22:50"
       ]
@@ -152,19 +130,8 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "17:50"
-      ],
       "2026-12-02": [
        "17:50"
-      ]
-     }
-    },
-    {
-     "formato": "2d sub",
-     "dias": {
-      "2026-12-01": [
-       "22:30"
       ]
      }
     }
@@ -182,9 +149,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-01": [
-       "18:00"
-      ],
       "2026-12-02": [
        "18:00"
       ]
@@ -193,9 +157,6 @@
     {
      "formato": "3d cast",
      "dias": {
-      "2026-12-01": [
-       "17:10"
-      ],
       "2026-12-02": [
        "17:10"
       ]
@@ -281,28 +242,6 @@
    "titulo": "Realmente Amor (Re)",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3692_img2.jpg",
    "genero": "Comedia Romántica",
-   "mia": false
-  },
-  {
-   "titulo": "Duna",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3698_img2.jpg",
-   "genero": "Ciencia Ficción",
-   "id": 1811898,
-   "poster": null,
-   "fondo": "/coc8t0MCzvk0INviClX3SLJsMU5.jpg",
-   "sinopsis": "",
-   "fecha": "",
-   "mia": false
-  },
-  {
-   "titulo": "Duna: Parte Dos",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3699_img2.jpg",
-   "genero": "Ciencia Ficción",
-   "id": 693134,
-   "poster": "/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-   "fondo": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-   "sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-   "fecha": "2024-02-27",
    "mia": false
   },
   {
