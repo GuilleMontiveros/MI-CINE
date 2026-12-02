@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T10:59:32.285536+00:00",
+ "actualizado": "2026-12-02T15:11:07.913382+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -242,6 +242,9 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Philo"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -594,9 +597,6 @@
    "cine_ar": null,
    "cine_us": "1976-02-09",
    "plataformas": {
-    "flatrate": [
-     "HBO Max"
-    ],
     "rent": [
      "Apple TV Store",
      "Claro video",
@@ -609,7 +609,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "TCM",
      "Sony Pictures Core Amazon Channel"
     ],
     "rent": [
@@ -864,7 +863,7 @@
    "fecha": "2016-10-21",
    "poster": "/4911T5FbJ9eD2Faz5Z8cT3SUhU3.jpg",
    "fondo": "/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
-   "puntaje": 7.4,
+   "puntaje": 7.3,
    "sinopsis": "Chiron es un joven afroamericano con una difícil infancia y adolescencia, que crece en una zona conflictiva de Miami. A medida que pasan los años, el joven se descubre a sí mismo intentando sobrevivir en diferentes situaciones. Durante todo ese tiempo, Chirón tendrá que hacer frente a la drogadicción de su madre y al violento ambiente de su colegio y su barrio.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -967,10 +966,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Amazon Prime Video",
-     "Amazon Prime Video with Ads"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -1534,8 +1529,8 @@
    },
    "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=AR",
    "director": [
-    "Michael Jelenic",
-    "Aaron Horvath"
+    "Aaron Horvath",
+    "Michael Jelenic"
    ],
    "reparto": [
     "Chris Pratt",
@@ -1669,9 +1664,7 @@
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
-     "Peacock Premium",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -1958,12 +1951,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
-     "Peacock Premium",
      "YouTube TV",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -2406,12 +2396,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
-     "Peacock Premium",
      "YouTube TV",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -2710,8 +2697,7 @@
     "flatrate": [
      "Paramount Plus",
      "MovistarTV",
-     "Paramount+ Amazon Channel",
-     "ViX Premium Amazon Channel"
+     "Paramount+ Amazon Channel"
     ],
     "rent": [
      "Apple TV Store",
@@ -2863,7 +2849,8 @@
     "flatrate": [
      "Peacock Premium",
      "Lionsgate+ Amazon Channel",
-     "Peacock Premium Plus"
+     "Peacock Premium Plus",
+     "Howdy Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -3159,6 +3146,7 @@
      "Hulu",
      "Philo",
      "YouTube TV",
+     "FXNow",
      "AMC",
      "Amazon Prime Video with Ads"
     ],
@@ -4220,6 +4208,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Amazon Prime Video",
+     "Amazon Prime Video with Ads"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -4815,7 +4807,9 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
-     "Amazon Prime Video with Ads"
+     "Peacock Premium",
+     "Amazon Prime Video with Ads",
+     "Peacock Premium Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -4893,6 +4887,9 @@
      "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
+     "AMC Plus Apple TV channel",
+     "AMC+ Amazon Channel",
+     "AMC+",
      "MGM Plus Roku Premium Channel",
      "MGM Plus"
     ],
@@ -4954,7 +4951,8 @@
    "cine_us": "2023-12-15",
    "plataformas": {
     "flatrate": [
-     "Amazon Prime Video"
+     "MGM+ Apple TV Channel",
+     "MGM Plus Amazon Channel"
     ]
    },
    "plataformas_us": {
@@ -5034,7 +5032,6 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
-     "Criterion Channel",
      "Paramount+ Roku Premium Channel"
     ],
     "rent": [
@@ -5112,6 +5109,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Apple TV",
+     "Apple TV Amazon Channel"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -6106,7 +6107,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "JustWatch TV Plus"
+     "Amazon Prime Video",
+     "JustWatch TV Plus",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -6179,6 +6182,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -6464,8 +6471,8 @@
    },
    "link": "https://www.themoviedb.org/movie/77338-intouchables/watch?locale=AR",
    "director": [
-    "Olivier Nakache",
-    "Éric Toledano"
+    "Éric Toledano",
+    "Olivier Nakache"
    ],
    "reparto": [
     "François Cluzet",
@@ -6679,7 +6686,7 @@
    "puntaje": 7.6,
    "sinopsis": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (YouTube TV, Amazon Video, Apple TV Store)",
+   "motivo": "En digital en EE.UU. (YouTube TV, Sony Pictures Core Amazon Channel, Amazon Video)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -6689,7 +6696,8 @@
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
-     "YouTube TV"
+     "YouTube TV",
+     "Sony Pictures Core Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -7336,7 +7344,7 @@
    "plataformas_us": {
     "flatrate": [
      "Disney Plus",
-     "fuboTV",
+     "Hulu",
      "YouTube TV"
     ],
     "rent": [
@@ -7748,7 +7756,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Philo",
      "YouTube TV"
     ],
     "rent": [
@@ -8018,7 +8025,9 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
-     "Amazon Prime Video with Ads"
+     "Peacock Premium",
+     "Amazon Prime Video with Ads",
+     "Peacock Premium Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -8753,7 +8762,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "JustWatch TV Plus"
+     "Amazon Prime Video",
+     "JustWatch TV Plus",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -9634,15 +9645,14 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "HBO Max Amazon Channel",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Philo",
      "AMC Plus Apple TV channel",
-     "Paramount+ Amazon Channel",
-     "AMC+ Amazon Channel",
      "AMC+",
      "YouTube TV",
-     "Paramount+ Roku Premium Channel",
+     "HBO Max",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -9851,9 +9861,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Criterion Channel"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -10212,7 +10219,8 @@
     "flatrate": [
      "Hulu",
      "fuboTV",
-     "YouTube TV"
+     "YouTube TV",
+     "AMC"
     ],
     "rent": [
      "Amazon Video",
@@ -10782,8 +10790,7 @@
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
-     "MGM Plus",
-     "TCM"
+     "MGM Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -10917,7 +10924,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "JustWatch TV Plus"
+     "Amazon Prime Video",
+     "JustWatch TV Plus",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -11688,8 +11697,9 @@
    "cine_us": "1984-10-26",
    "plataformas": {
     "flatrate": [
-     "Amazon Prime Video",
-     "MovistarTV"
+     "MovistarTV",
+     "MGM+ Apple TV Channel",
+     "MGM Plus Amazon Channel"
     ],
     "rent": [
      "Apple TV Store",
@@ -11702,14 +11712,13 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Amazon Prime Video",
+     "MGM+ Amazon Channel",
+     "Philo",
      "AMC Plus Apple TV channel",
-     "AMC+ Amazon Channel",
      "AMC+ Roku Premium Channel",
      "AMC+",
      "YouTube TV",
-     "MGM Plus",
-     "Amazon Prime Video with Ads"
+     "MGM Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -14253,9 +14262,7 @@
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
-     "Cinemax Amazon Channel",
-     "HBO Max",
-     "Cinemax Apple TV channel"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -14596,8 +14603,7 @@
     "flatrate": [
      "Amazon Prime Video",
      "Amazon Prime Video with Ads",
-     "MovieSphere+ Amazon Channel",
-     "Howdy Amazon Channel"
+     "MovieSphere+ Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -14667,8 +14673,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "HBO Max Amazon Channel",
-     "HBO Max"
+     "Lionsgate+ Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -15603,8 +15608,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Masayuki",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -15661,12 +15666,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
-     "Peacock Premium",
      "YouTube TV",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -15727,8 +15729,7 @@
    "cine_us": "2007-05-11",
    "plataformas": {
     "flatrate": [
-     "Disney Plus",
-     "HBO Max"
+     "Disney Plus"
     ]
    },
    "plataformas_us": {
@@ -16440,7 +16441,6 @@
    "plataformas_us": {
     "flatrate": [
      "Philo",
-     "Starz Amazon Channel",
      "Starz",
      "Starz Apple TV channel",
      "Starz Roku Premium Channel"
@@ -16519,9 +16519,7 @@
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
-     "Peacock Premium",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -16916,7 +16914,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "MGM+ Amazon Channel",
      "Paramount Plus Essential",
      "Philo",
      "MGM Plus"
@@ -17240,11 +17237,14 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Netflix",
      "fuboTV",
-     "Peacock Premium",
+     "Philo",
+     "AMC Plus Apple TV channel",
+     "AMC+ Amazon Channel",
+     "AMC+",
      "YouTube TV",
-     "Peacock Premium Plus",
-     "Shout! Factory Amazon Channel"
+     "Netflix Standard with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -18722,7 +18722,6 @@
    "plataformas_us": {
     "flatrate": [
      "Netflix",
-     "TCM",
      "Netflix Standard with Ads",
      "Sony Pictures Core Amazon Channel"
     ],
@@ -19331,9 +19330,9 @@
    "cine_us": "1991-05-24",
    "plataformas": {
     "flatrate": [
-     "Amazon Prime Video",
      "MovistarTV",
-     "MUBI Amazon Channel"
+     "MGM+ Apple TV Channel",
+     "MGM Plus Amazon Channel"
     ],
     "rent": [
      "Apple TV Store",
@@ -19346,10 +19345,10 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Amazon Prime Video",
+     "MGM+ Amazon Channel",
+     "Philo",
      "MGM Plus Roku Premium Channel",
-     "MGM Plus",
-     "Amazon Prime Video with Ads"
+     "MGM Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -20887,10 +20886,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Amazon Prime Video",
-     "Amazon Prime Video with Ads"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -21063,7 +21058,6 @@
    "plataformas_us": {
     "flatrate": [
      "fuboTV",
-     "MGM+ Amazon Channel",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Philo",
@@ -21245,8 +21239,8 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jim Abrahams",
-    "Jerry Zucker"
+    "Jerry Zucker",
+    "David Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21347,7 +21341,6 @@
    "cine_us": "2014-10-17",
    "plataformas": {
     "flatrate": [
-     "Netflix",
      "MovistarTV",
      "HBO Max",
      "Sony One Amazon Channel"
@@ -21613,8 +21606,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Gastón Duprat",
-    "Mariano Cohn"
+    "Mariano Cohn",
+    "Gastón Duprat"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -22106,8 +22099,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "MGM+ Amazon Channel",
-     "Philo",
      "MGM Plus Roku Premium Channel",
      "Kanopy",
      "MGM Plus"
@@ -22847,8 +22838,7 @@
    "cine_us": "1955-07-26",
    "plataformas": {
     "flatrate": [
-     "MGM+ Apple TV Channel",
-     "MGM Plus Amazon Channel"
+     "Amazon Prime Video"
     ],
     "rent": [
      "Apple TV Store",
@@ -22861,12 +22851,14 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Amazon Prime Video",
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
      "MGM Plus",
      "MUBI",
-     "MUBI Amazon Channel"
+     "MUBI Amazon Channel",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Apple TV Store",
@@ -23168,7 +23160,8 @@
     "rent": [
      "Amazon Video",
      "Apple TV Store",
-     "Fandango At Home"
+     "Fandango At Home",
+     "Plex"
     ],
     "buy": [
      "Amazon Video",
@@ -25458,7 +25451,8 @@
    "plataformas_us": {
     "flatrate": [
      "Disney Plus",
-     "YouTube TV"
+     "YouTube TV",
+     "FXNow"
     ],
     "rent": [
      "Amazon Video",
@@ -25834,7 +25828,8 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "YouTube TV"
+     "YouTube TV",
+     "Sony Pictures Core Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -25930,8 +25925,8 @@
    "hd": true,
    "motivo": "En digital en EE.UU. (Fandango At Home)",
    "digital_ar": null,
-   "digital_us": "2027-12-29",
-   "digital_proximo": "2027-12-29",
+   "digital_us": "2026-12-29",
+   "digital_proximo": "2026-12-29",
    "digital_sin_confirmar": null,
    "cine_ar": "2026-10-01",
    "cine_us": "2026-10-02",
@@ -26261,7 +26256,7 @@
    "puntaje": 7.3,
    "sinopsis": "Michael O'Hara (Orson Welles), un marinero irlandés, entra a trabajar en un yate a las órdenes de un inválido casado con una mujer fatal (Rita Hayworth) y queda atrapado en una maraña de intrigas y asesinatos.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Google Play Movies)",
+   "motivo": "En digital en EE.UU. (Howdy Amazon Channel, Amazon Video, Apple TV Store)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -26270,6 +26265,9 @@
    "cine_us": "1948-04-14",
    "plataformas": {},
    "plataformas_us": {
+    "flatrate": [
+     "Howdy Amazon Channel"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
