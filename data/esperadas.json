@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T15:11:07.913382+00:00",
+ "actualizado": "2026-12-02T21:32:57.669604+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -384,8 +384,7 @@
    "plataformas": {
     "flatrate": [
      "MovistarTV",
-     "Universal+ Amazon Channel",
-     "Lionsgate+ Amazon Channel"
+     "Universal+ Amazon Channel"
     ],
     "rent": [
      "Apple TV Store"
@@ -755,8 +754,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Jonathan Dayton",
-    "Valerie Faris"
+    "Valerie Faris",
+    "Jonathan Dayton"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -1192,9 +1191,7 @@
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
      "Paramount+ Roku Premium Channel",
-     "Cinemax Amazon Channel",
-     "HBO Max",
-     "Cinemax Apple TV channel"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -1738,6 +1735,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Peacock Premium",
+     "Peacock Premium Plus"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -2558,12 +2559,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
-     "Peacock Premium",
      "YouTube TV",
-     "HBO Max",
-     "Peacock Premium Plus"
+     "HBO Max"
     ],
     "rent": [
      "Amazon Video",
@@ -3421,8 +3419,9 @@
    "cine_us": "1989-07-12",
    "plataformas": {
     "flatrate": [
-     "Amazon Prime Video",
-     "MovistarTV"
+     "MovistarTV",
+     "MGM+ Apple TV Channel",
+     "MGM Plus Amazon Channel"
     ],
     "rent": [
      "Apple TV Store",
@@ -3437,8 +3436,7 @@
     "flatrate": [
      "fuboTV",
      "Paramount Plus Premium",
-     "Paramount Plus Essential",
-     "Paramount+ Amazon Channel"
+     "Paramount Plus Essential"
     ],
     "rent": [
      "Apple TV Store"
@@ -4700,7 +4698,7 @@
    "titulo": "El Caballero Verde",
    "fecha": "2021-07-29",
    "poster": "/3N9t9Ak4aT3JDzq3UBNgySINmNu.jpg",
-   "fondo": "/kIQc0kkqIYTo65x5XjlKgqdDQ6a.jpg",
+   "fondo": "/7WpsIjnr6iErOuLV1uiGeCz1uoD.jpg",
    "puntaje": 6.6,
    "sinopsis": "El obstinado sobrino del rey Arturo (Dev Patel), se embarca en una temeraria misión para enfrentarse a \"el caballero verde\", un misterioso gigante que aparece un día en Camelot. Aunque pone en riesgo su cabeza, emprende una aventura épica para demostrar su valía ante su familia y la corte.",
    "hd": true,
@@ -5677,6 +5675,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Amazon Prime Video",
+     "Amazon Prime Video with Ads"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -5741,9 +5743,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Amazon Prime Video",
-     "JustWatch TV Plus",
-     "Amazon Prime Video with Ads"
+     "JustWatch TV Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -6512,9 +6512,8 @@
    "cine_us": "1990-11-30",
    "plataformas": {
     "flatrate": [
-     "MovistarTV",
-     "MGM+ Apple TV Channel",
-     "MGM Plus Amazon Channel"
+     "Amazon Prime Video",
+     "MovistarTV"
     ],
     "rent": [
      "Apple TV Store",
@@ -8220,7 +8219,6 @@
    "cine_us": "1927-03-06",
    "plataformas": {
     "flatrate": [
-     "MUBI Amazon Channel",
      "Artiflix"
     ]
    },
@@ -8879,7 +8877,8 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "MovieSphere+ Amazon Channel"
+     "MovieSphere+ Amazon Channel",
+     "Howdy Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -9998,7 +9997,8 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus"
+     "Disney Plus",
+     "Hulu"
     ],
     "rent": [
      "Amazon Video",
@@ -11309,7 +11309,7 @@
    "titulo": "Chicago",
    "fecha": "2002-12-10",
    "poster": "/wzp1KCDHGIprSIm2g11bIyyVnM1.jpg",
-   "fondo": "/euxYhuuJjChU755u2YHj0ZPjww3.jpg",
+   "fondo": "/urzdsMoUGkyu033YV3IP1i8dl5k.jpg",
    "puntaje": 7.1,
    "sinopsis": "La promesa de oportunidades que ofrece Chicago en 1929 deslumbra a Roxie, una inocente y extrovertida chica que sueña con cantar y bailar para salir de su vida gris. Su ilusión es seguir los pasos de oro de Velma, su admirada cantante de vodevil.",
    "hd": true,
@@ -11562,9 +11562,13 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "MGM+ Amazon Channel",
+     "Peacock Premium",
+     "Philo",
      "MGM Plus Roku Premium Channel",
      "MGM Plus",
-     "Amazon Prime Video with Ads"
+     "Amazon Prime Video with Ads",
+     "Peacock Premium Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -12703,8 +12707,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "HBO Max Amazon Channel",
-     "HBO Max"
+     "MovieSphere+ Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -13320,8 +13323,8 @@
    },
    "link": "https://www.themoviedb.org/movie/283566-shin-evuangerion-ju-chang-ban/watch?locale=AR",
    "director": [
-    "Kazuya Tsurumaki",
-    "Mahiro Maeda"
+    "中山勝一",
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -14455,7 +14458,8 @@
     "flatrate": [
      "Amazon Prime Video",
      "Lionsgate+ Amazon Channel",
-     "Amazon Prime Video with Ads"
+     "Amazon Prime Video with Ads",
+     "Howdy Amazon Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -14870,7 +14874,7 @@
    "puntaje": 7.6,
    "sinopsis": "Takao, quien está entrenando para convertirse en un zapatero, se salta la escuela para dibujar zapatos en un jardín de estilo japonés, un día se encuentra con una misteriosa mujer, Yukino, que es mayor que él. Los dos se comienzan a ver una y otra vez, pero sólo en días de lluvia. Con el tiempo ellos empiezan a profundizar su relación y a abrirse el uno al otro. Pero el final de la temporada de lluvias está muy cerca...",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Criterion Channel, HiDive)",
+   "motivo": "Salió en Blu-ray/DVD (2013-08-06)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -14878,12 +14882,7 @@
    "cine_ar": null,
    "cine_us": null,
    "plataformas": {},
-   "plataformas_us": {
-    "flatrate": [
-     "Criterion Channel",
-     "HiDive"
-    ]
-   },
+   "plataformas_us": {},
    "link": null,
    "director": [
     "Makoto Shinkai"
@@ -15039,7 +15038,7 @@
    "id": 1457866,
    "tipo": "movie",
    "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-24",
+   "fecha": "2026-11-25",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
    "fondo": "/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
    "puntaje": 7.8,
@@ -15525,7 +15524,6 @@
    "plataformas_us": {
     "flatrate": [
      "Philo",
-     "Starz Amazon Channel",
      "Starz",
      "Starz Apple TV channel"
     ],
@@ -17947,17 +17945,12 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Apple TV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
-     "Philo",
-     "AMC Plus Apple TV channel",
      "Paramount+ Amazon Channel",
-     "AMC+ Amazon Channel",
      "AMC+",
      "YouTube TV",
-     "AMC",
-     "Apple TV Amazon Channel"
+     "AMC"
     ],
     "rent": [
      "Amazon Video",
@@ -18064,6 +18057,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Amazon Prime Video",
+     "Amazon Prime Video with Ads"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -19554,7 +19551,7 @@
    "fecha": "2026-10-07",
    "poster": "/6OOJvaYJnXNEVnbZAJBHcMqbY3q.jpg",
    "fondo": "/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-   "puntaje": 6.9,
+   "puntaje": 6.8,
    "sinopsis": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
    "hd": true,
    "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Fandango At Home)",
@@ -20081,9 +20078,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Philo"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -21217,8 +21211,7 @@
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
      "YouTube TV",
-     "Paramount+ Roku Premium Channel",
-     "TCM"
+     "Paramount+ Roku Premium Channel"
     ],
     "rent": [
      "Amazon Video",
@@ -21239,8 +21232,8 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jerry Zucker",
-    "David Zucker"
+    "Jim Abrahams",
+    "Jerry Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21606,8 +21599,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -22161,8 +22154,7 @@
    "cine_us": "1959-03-19",
    "plataformas": {
     "flatrate": [
-     "Amazon Prime Video",
-     "MUBI Amazon Channel"
+     "Amazon Prime Video"
     ],
     "rent": [
      "Apple TV Store",
@@ -23144,7 +23136,7 @@
    "titulo": "Primetime",
    "fecha": "2026-09-23",
    "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-   "fondo": "/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+   "fondo": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
    "puntaje": 6.7,
    "sinopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
    "hd": true,
@@ -25496,7 +25488,7 @@
    "tipo": "movie",
    "titulo": "Artificial",
    "fecha": "2026-12-25",
-   "poster": "/2bz0HPE8OFOqnyvl8sCdVDIg1KX.jpg",
+   "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
    "fondo": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
    "puntaje": 0.0,
    "sinopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes, la cual transformó radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
@@ -25612,8 +25604,7 @@
    "cine_us": "1995-09-14",
    "plataformas": {
     "flatrate": [
-     "MGM+ Apple TV Channel",
-     "MGM Plus Amazon Channel"
+     "Amazon Prime Video"
     ],
     "rent": [
      "Apple TV Store",
@@ -25626,10 +25617,12 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Amazon Prime Video",
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
-     "MGM Plus"
+     "MGM Plus",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -25774,8 +25767,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Evan Goldberg",
-    "Seth Rogen"
+    "Seth Rogen",
+    "Evan Goldberg"
    ],
    "reparto": [
     "James Franco",
@@ -25850,8 +25843,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -26694,8 +26687,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Vincent Paronnaud",
-    "Marjane Satrapi"
+    "Marjane Satrapi",
+    "Vincent Paronnaud"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -26957,7 +26950,7 @@
    "titulo": "Godzilla Minus Zero",
    "fecha": "2026-11-03",
    "poster": "/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-   "fondo": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+   "fondo": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
    "puntaje": 7.6,
    "sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
    "hd": false,
