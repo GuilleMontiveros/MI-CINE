@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T21:32:57.669604+00:00",
+ "actualizado": "2026-12-03T15:08:06.958866+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -168,6 +168,7 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
+     "MGM Plus",
      "Paramount+ Roku Premium Channel"
     ],
     "rent": [
@@ -243,7 +244,8 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Philo"
+     "Philo",
+     "Shudder"
     ],
     "rent": [
      "Amazon Video",
@@ -396,6 +398,7 @@
    "plataformas_us": {
     "flatrate": [
      "Disney Plus",
+     "fuboTV",
      "YouTube TV",
      "MovieSphere+ Amazon Channel"
     ],
@@ -1279,7 +1282,6 @@
      "Google Play Movies",
      "YouTube",
      "Fandango At Home",
-     "FlixFling",
      "Spectrum On Demand"
     ],
     "buy": [
@@ -2994,6 +2996,7 @@
    "cine_us": "2022-04-22",
    "plataformas": {
     "flatrate": [
+     "Amazon Prime Video",
      "Paramount Plus",
      "MovistarTV",
      "Paramount+ Amazon Channel",
@@ -3010,10 +3013,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Netflix",
-     "Netflix Standard with Ads"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -3142,6 +3141,7 @@
      "Amazon Prime Video",
      "Disney Plus",
      "Hulu",
+     "fuboTV",
      "Philo",
      "YouTube TV",
      "FXNow",
@@ -3434,8 +3434,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
-     "Paramount Plus Premium",
      "Paramount Plus Essential"
     ],
     "rent": [
@@ -4275,7 +4273,8 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus"
+     "Disney Plus",
+     "fuboTV"
     ],
     "rent": [
      "Amazon Video",
@@ -4570,6 +4569,7 @@
    },
    "plataformas_us": {
     "rent": [
+     "Amazon Video",
      "Apple TV Store",
      "Google Play Movies",
      "YouTube",
@@ -4578,6 +4578,7 @@
      "Plex"
     ],
     "buy": [
+     "Amazon Video",
      "Apple TV Store",
      "Google Play Movies",
      "YouTube",
@@ -4727,9 +4728,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Hulu"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -5957,8 +5955,8 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "HBO Max Amazon Channel",
-     "TNT",
      "TBS",
      "tru TV",
      "HBO Max"
@@ -8093,6 +8091,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
@@ -8591,6 +8590,9 @@
    "cine_ar": "2012-10-18",
    "cine_us": "2012-10-12",
    "plataformas": {
+    "flatrate": [
+     "HBO Max"
+    ],
     "rent": [
      "Apple TV Store",
      "Amazon Video"
@@ -8685,7 +8687,6 @@
     "flatrate": [
      "Paramount Plus Premium",
      "Paramount Plus Essential",
-     "Philo",
      "YouTube TV",
      "AMC"
     ],
@@ -9104,8 +9105,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Maggie Kang",
-    "Chris Appelhans"
+    "Chris Appelhans",
+    "Maggie Kang"
    ],
    "reparto": [
     "Arden Cho",
@@ -9645,12 +9646,12 @@
     "flatrate": [
      "Amazon Prime Video",
      "HBO Max Amazon Channel",
-     "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Philo",
      "AMC Plus Apple TV channel",
      "AMC+",
      "YouTube TV",
+     "MGM Plus",
      "HBO Max",
      "Amazon Prime Video with Ads"
     ],
@@ -11407,7 +11408,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Hulu",
      "HBO Max Amazon Channel",
      "HBO Max"
     ],
@@ -11562,10 +11562,10 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "fuboTV",
      "MGM+ Amazon Channel",
      "Peacock Premium",
      "Philo",
-     "MGM Plus Roku Premium Channel",
      "MGM Plus",
      "Amazon Prime Video with Ads",
      "Peacock Premium Plus"
@@ -11716,11 +11716,12 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
      "AMC Plus Apple TV channel",
-     "AMC+ Roku Premium Channel",
      "AMC+",
+     "MGM Plus Roku Premium Channel",
      "YouTube TV",
      "MGM Plus"
     ],
@@ -11807,8 +11808,7 @@
      "Apple TV Store",
      "Google Play Movies",
      "YouTube",
-     "Fandango At Home",
-     "Plex"
+     "Fandango At Home"
     ],
     "buy": [
      "Amazon Video",
@@ -12615,7 +12615,7 @@
    "fecha": "2023-06-08",
    "poster": "/s7LIE7oNZ6WU4ajf1FaXWyMYdpX.jpg",
    "fondo": "/dExUxMWt0UjS93waeCGYeDr1D7m.jpg",
-   "puntaje": 6.5,
+   "puntaje": 6.4,
    "sinopsis": "En 1955, colegiales y padres de todo el país se reúnen para un concurso escolar dedicado a la observación de fenómenos astronómicos (Junior Stargazer Convention) que se lleva a cabo en una ciudad ficticia del desierto estadounidense llamada Asteroid City. La convención se verá espectacularmente interrumpida por eventos que cambian el mundo.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -12959,7 +12959,6 @@
    "plataformas": {
     "flatrate": [
      "MovistarTV",
-     "HBO Max",
      "Universal+ Amazon Channel"
     ],
     "rent": [
@@ -13323,8 +13322,8 @@
    },
    "link": "https://www.themoviedb.org/movie/283566-shin-evuangerion-ju-chang-ban/watch?locale=AR",
    "director": [
-    "中山勝一",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Mahiro Maeda"
    ],
    "reparto": [
     "緒方恵美",
@@ -14176,6 +14175,9 @@
    "cine_ar": null,
    "cine_us": "2018-08-15",
    "plataformas": {
+    "flatrate": [
+     "HBO Max"
+    ],
     "rent": [
      "Claro video",
      "Amazon Video"
@@ -15041,7 +15043,7 @@
    "fecha": "2026-11-25",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
    "fondo": "/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-   "puntaje": 7.8,
+   "puntaje": 7.7,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
    "hd": false,
    "motivo": null,
@@ -15049,7 +15051,7 @@
    "digital_us": "2026-12-23",
    "digital_proximo": "2026-12-23",
    "digital_sin_confirmar": null,
-   "cine_ar": "2026-11-25",
+   "cine_ar": null,
    "cine_us": "2026-11-25",
    "plataformas": {},
    "plataformas_us": {},
@@ -16439,9 +16441,7 @@
    "plataformas_us": {
     "flatrate": [
      "Philo",
-     "Starz",
-     "Starz Apple TV channel",
-     "Starz Roku Premium Channel"
+     "Starz Apple TV channel"
     ],
     "rent": [
      "Amazon Video",
@@ -16913,8 +16913,7 @@
    "plataformas_us": {
     "flatrate": [
      "Paramount Plus Essential",
-     "Philo",
-     "MGM Plus"
+     "Philo"
     ],
     "rent": [
      "Amazon Video",
@@ -17584,7 +17583,7 @@
    "titulo": "Hokum",
    "fecha": "2026-04-29",
    "poster": "/hzOJEzqrOtwXbPw1U5nZMvTaljQ.jpg",
-   "fondo": "/1FYdbchGR8WTNlneJ3Pvol5hbGE.jpg",
+   "fondo": "/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
    "puntaje": 6.8,
    "sinopsis": "Un escritor especializado en historias de terror decide viajar a una posada de Irlanda con la intención de esparcir en la zona las cenizas de sus difuntos padres. Lo que no sabe es que la posada es un lugar maldito habitado por una bruja. O eso cuentan los lugareños que viven cerca del lugar...",
    "hd": true,
@@ -17945,6 +17944,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
@@ -18219,6 +18219,7 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
+     "MGM Plus",
      "Paramount+ Roku Premium Channel"
     ],
     "rent": [
@@ -19342,6 +19343,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
@@ -20527,8 +20529,11 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
+     "MGM Plus Roku Premium Channel",
+     "MGM Plus",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -20604,6 +20609,7 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "MGM Plus",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -21054,9 +21060,7 @@
      "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
-     "Philo",
      "Paramount+ Amazon Channel",
-     "MGM Plus Roku Premium Channel",
      "Paramount+ Roku Premium Channel"
     ],
     "rent": [
@@ -21232,8 +21236,8 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jim Abrahams",
-    "Jerry Zucker"
+    "Jerry Zucker",
+    "David Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21407,7 +21411,7 @@
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
-   "cine_ar": "2026-12-15",
+   "cine_ar": "2026-12-17",
    "cine_us": "2026-12-18",
    "plataformas": {},
    "plataformas_us": {},
@@ -21942,8 +21946,7 @@
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
-     "MGM Plus",
-     "TCM"
+     "MGM Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -22092,9 +22095,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "MGM Plus Roku Premium Channel",
-     "Kanopy",
-     "MGM Plus"
+     "Kanopy"
     ],
     "rent": [
      "Amazon Video",
@@ -22169,6 +22170,7 @@
     "flatrate": [
      "Amazon Prime Video",
      "YouTube TV",
+     "MGM Plus",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -22518,6 +22520,9 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "MGM Plus"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -22844,6 +22849,7 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
      "MGM Plus Roku Premium Channel",
@@ -23454,6 +23460,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "History Vault"
     ]
    },
@@ -23686,7 +23693,7 @@
    "id": 14626,
    "tipo": "movie",
    "titulo": "Buen trabajo",
-   "fecha": "2000-05-03",
+   "fecha": "2000-03-31",
    "poster": "/7aVQFvGkLnpA71mYoDkVkzSzBZM.jpg",
    "fondo": "/1C84Yg3F2CgGJlOilvXBP8OZCMB.jpg",
    "puntaje": 7.1,
@@ -23698,7 +23705,7 @@
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
-   "cine_us": "2002-03-31",
+   "cine_us": "2000-03-31",
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
@@ -25529,7 +25536,7 @@
   {
    "id": 1288059,
    "tipo": "movie",
-   "titulo": "Quiero tu sexo",
+   "titulo": "I Want Your Sex",
    "fecha": "2026-07-29",
    "poster": "/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
    "fondo": "/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
@@ -25767,8 +25774,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -25843,8 +25850,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Evan Goldberg",
-    "Seth Rogen"
+    "Seth Rogen",
+    "Evan Goldberg"
    ],
    "reparto": [
     "James Franco",
@@ -26077,14 +26084,21 @@
    "puntaje": 6.2,
    "sinopsis": "Agustina encontró las cintas de video que su padre Jaime grabó antes del accidente que le quitó la vida. Los secretos familiares que su historia y la de Jaime la empujarán a involucrarse en una búsqueda que revelará una historia marcada la sexualidad y el activismo político.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (GuideDoc, DocAlliance Films, DocAlliance Films)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": null,
-   "plataformas": {},
+   "plataformas": {
+    "flatrate": [
+     "DocAlliance Films"
+    ],
+    "rent": [
+     "DocAlliance Films"
+    ]
+   },
    "plataformas_us": {
     "flatrate": [
      "GuideDoc",
@@ -26094,7 +26108,7 @@
      "DocAlliance Films"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/518776-el-silencio-es-un-cuerpo-que-cae/watch?locale=AR",
    "director": [
     "Agustina Comedi"
    ],
@@ -26950,7 +26964,7 @@
    "titulo": "Godzilla Minus Zero",
    "fecha": "2026-11-03",
    "poster": "/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-   "fondo": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+   "fondo": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
    "puntaje": 7.6,
    "sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
    "hd": false,
@@ -26984,7 +26998,7 @@
    ],
    "agregada": "2026-11-17",
    "hd_desde": null,
-   "en_play": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -27039,7 +27053,7 @@
    "agregada": "2026-11-17",
    "hd_desde": "2026-11-25",
    "prioridad": true,
-   "en_play": false,
+   "en_play": true,
    "en_cc": false
   },
   {
@@ -27049,7 +27063,7 @@
    "fecha": "2026-10-19",
    "poster": "/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
    "fondo": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-   "puntaje": 7.4,
+   "puntaje": 7.5,
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
    "hd": false,
    "motivo": null,

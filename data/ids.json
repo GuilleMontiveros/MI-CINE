@@ -2237,5 +2237,35 @@
   "fondo": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
   "sinopsis": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
   "fecha": "2026-09-17"
+ },
+ "carte|Ray Gunn": {
+  "id": 940009,
+  "poster": "/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
+  "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+  "sinopsis": "",
+  "fecha": "2026-12-02"
+ },
+ "carte|Shaun, El Cordero: El Monstruos De Mosey Bottom": null,
+ "carte|Puedes Verlo Todo": {
+  "id": 1765072,
+  "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+  "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+  "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
+  "fecha": "2026-10-16"
+ },
+ "carte|Spider-Man: Un Nuevo Día (Versión Extendida)": null,
+ "carte|One Piece: Doble Aventura": {
+  "id": 1858632,
+  "poster": null,
+  "fondo": null,
+  "sinopsis": "",
+  "fecha": "2026-12-03"
+ },
+ "carte|Spider-Man: Un (Nuevo) Nuevo Día": {
+  "id": 969681,
+  "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+  "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+  "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrenta",
+  "fecha": "2026-07-29"
  }
 }

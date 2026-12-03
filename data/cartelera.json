@@ -1,9 +1,136 @@
 {
- "actualizado": "2026-12-02T21:32:51.276333+00:00",
+ "actualizado": "2026-12-03T15:08:02.316735+00:00",
  "play": {
-  "desde": "26/11",
-  "hasta": "02/12",
+  "desde": "03/12",
+  "hasta": "09/12",
   "peliculas": [
+   {
+    "titulo": "Ray Gunn",
+    "clasif": "G",
+    "minutos": 120,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "16:30",
+       "18:40"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_7acb925b7ac53afa9f66b23966147b27.webp",
+    "id": 940009,
+    "poster": "/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
+    "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "sinopsis": "",
+    "fecha": "2026-12-02",
+    "mia": false
+   },
+   {
+    "titulo": "Shaun, El Cordero: El Monstruos De Mosey Bottom",
+    "clasif": "G",
+    "minutos": 80,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "17:30",
+       "19:00"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_5f937e640a33ebd297822410c28d2fe2.webp",
+    "mia": false
+   },
+   {
+    "titulo": "Puedes Verlo Todo",
+    "clasif": "R-17",
+    "minutos": 175,
+    "funciones": [
+     {
+      "formato": "2D sub",
+      "horas": [
+       "20:20",
+       "22:10"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_2d3efdca46723fbb332ad43c2701e400.webp",
+    "id": 1765072,
+    "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+    "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
+    "fecha": "2026-10-16",
+    "mia": true
+   },
+   {
+    "titulo": "La Psicópata",
+    "clasif": "R-17",
+    "minutos": 102,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "21:00",
+       "23:30"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_8a32d08769b438335d2de6445c8ef8e9.webp",
+    "id": 1379486,
+    "poster": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+    "fondo": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+    "sinopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
+    "fecha": "2026-11-11",
+    "mia": false
+   },
+   {
+    "titulo": "Spider-Man: Un Nuevo Día (Versión Extendida)",
+    "clasif": "SP",
+    "minutos": 163,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "17:10",
+       "22:30"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "20:00"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_a46abc65725aa55a1182a989037eb076.webp",
+    "mia": false
+   },
+   {
+    "titulo": "One Piece: Doble Aventura",
+    "clasif": "G",
+    "minutos": 124,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "16:30"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_c696b80e7a87deee51882215f338a02e.webp",
+    "id": 1858632,
+    "poster": null,
+    "fondo": null,
+    "sinopsis": "",
+    "fecha": "2026-12-03",
+    "mia": false
+   },
    {
     "titulo": "La Nueva Focker",
     "clasif": "G",
@@ -12,21 +139,19 @@
      {
       "formato": "2D cast",
       "horas": [
-       "16:40",
-       "18:40",
-       "19:30"
+       "18:30",
+       "20:40"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "21:30",
-       "23:30"
+       "23:10"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_900a8074e1ca6b84ce23e5cc50eabc5b.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_e014494d986b97f1c31ed7e0105f86e3.webp",
     "id": 1400336,
     "poster": "/iU2XxFhMxC5Z2gOPASkRmtuDjJQ.jpg",
     "fondo": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
@@ -42,23 +167,19 @@
      {
       "formato": "2D cast",
       "horas": [
-       "16:30",
-       "17:30",
-       "19:00",
-       "20:20",
-       "22:40"
+       "16:40",
+       "20:10"
       ]
      },
      {
       "formato": "3D cast",
       "horas": [
-       "18:20",
-       "21:10"
+       "18:25"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_d5c210926cbb028bee75a6073660767b.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_45fd1396b0cfe840f4d28a0c12a00167.webp",
     "id": 1538497,
     "poster": "/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
     "fondo": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
@@ -72,15 +193,9 @@
     "minutos": 127,
     "funciones": [
      {
-      "formato": "2D cast",
-      "horas": [
-       "21:00"
-      ]
-     },
-     {
       "formato": "2D sub",
       "horas": [
-       "23:10"
+       "23:00"
       ]
      }
     ],
@@ -101,84 +216,19 @@
      {
       "formato": "2D cast",
       "horas": [
-       "17:00",
-       "19:40"
+       "18:20"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "20:40",
-       "22:20"
+       "20:30",
+       "22:40"
       ]
      }
     ],
     "nota": null,
     "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9512060181d50295a419200939967a0b.webp",
-    "mia": false
-   },
-   {
-    "titulo": "Ebenezer: Los Fantasmas De Navidad",
-    "clasif": "SP - (Supervisión Parental)",
-    "minutos": 115,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "23:20"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_05bdeccb98a233222e8f8ec654be1deb.webp",
-    "id": 1567605,
-    "poster": "/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-    "fondo": "/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-    "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "fecha": "2026-11-11",
-    "mia": false
-   },
-   {
-    "titulo": "Godzilla Minus Zero",
-    "clasif": "R-13",
-    "minutos": 135,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "23:00"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_0854782c774cb488360441a2f5e22bf5.webp",
-    "id": 1381071,
-    "poster": "/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-    "fondo": "/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-    "sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
-    "fecha": "2026-11-03",
-    "mia": true
-   },
-   {
-    "titulo": "El Gato Con Sombrero",
-    "clasif": "G",
-    "minutos": 114,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "17:10",
-       "19:10"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_48745495e8d06864698490bae329e591.webp",
-    "id": 1117898,
-    "poster": "/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-    "fondo": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-    "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-    "fecha": "2026-10-31",
     "mia": false
    }
   ]

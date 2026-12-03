@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T21:32:57.668813+00:00",
+ "actualizado": "2026-12-03T15:08:06.958131+00:00",
  "peliculas": [
   {
    "titulo": "El Gato Con Sombrero",
@@ -7,7 +7,25 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-02": [
+      "2026-12-03": [
+       "17:00"
+      ],
+      "2026-12-04": [
+       "17:00"
+      ],
+      "2026-12-05": [
+       "17:00"
+      ],
+      "2026-12-06": [
+       "17:00"
+      ],
+      "2026-12-07": [
+       "17:00"
+      ],
+      "2026-12-08": [
+       "17:00"
+      ],
+      "2026-12-09": [
        "17:00"
       ]
      }
@@ -26,17 +44,52 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-02": [
-       "16:00",
-       "18:10"
+      "2026-12-03": [
+       "16:10"
+      ],
+      "2026-12-04": [
+       "16:10"
+      ],
+      "2026-12-05": [
+       "16:10"
+      ],
+      "2026-12-06": [
+       "16:10"
+      ],
+      "2026-12-07": [
+       "16:10"
+      ],
+      "2026-12-08": [
+       "16:10"
+      ],
+      "2026-12-09": [
+       "16:10"
       ]
      }
     },
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-02": [
-       "22:20"
+      "2026-12-03": [
+       "21:20"
+      ],
+      "2026-12-04": [
+       "21:20"
+      ],
+      "2026-12-05": [
+       "21:20"
+      ],
+      "2026-12-06": [
+       "21:20"
+      ],
+      "2026-12-07": [
+       "21:20"
+      ],
+      "2026-12-08": [
+       "21:20"
+      ],
+      "2026-12-09": [
+       "21:20"
       ]
      }
     }
@@ -54,7 +107,25 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-02": [
+      "2026-12-03": [
+       "21:30"
+      ],
+      "2026-12-04": [
+       "21:30"
+      ],
+      "2026-12-05": [
+       "21:30"
+      ],
+      "2026-12-06": [
+       "21:30"
+      ],
+      "2026-12-07": [
+       "21:30"
+      ],
+      "2026-12-08": [
+       "21:30"
+      ],
+      "2026-12-09": [
        "21:30"
       ]
      }
@@ -68,51 +139,31 @@
    "mia": true
   },
   {
-   "titulo": "Ebenezer: Los Fantasmas De Navidad",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-02": [
-       "22:00"
-      ]
-     }
-    }
-   ],
-   "id": 1567605,
-   "poster": "/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-   "fondo": "/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-   "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-   "fecha": "2026-11-11",
-   "mia": false
-  },
-  {
-   "titulo": "Yo Soy Rocky",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-02": [
-       "22:10"
-      ]
-     }
-    }
-   ],
-   "id": 1286656,
-   "poster": "/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg",
-   "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-   "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-   "fecha": "2026-11-06",
-   "mia": false
-  },
-  {
    "titulo": "La Asistente De La Morgue",
    "funciones": [
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-02": [
-       "22:50"
+      "2026-12-03": [
+       "22:00"
+      ],
+      "2026-12-04": [
+       "22:00"
+      ],
+      "2026-12-05": [
+       "22:00"
+      ],
+      "2026-12-06": [
+       "22:00"
+      ],
+      "2026-12-07": [
+       "22:00"
+      ],
+      "2026-12-08": [
+       "22:00"
+      ],
+      "2026-12-09": [
+       "22:00"
       ]
      }
     }
@@ -130,8 +181,26 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-02": [
-       "17:50"
+      "2026-12-03": [
+       "22:40"
+      ],
+      "2026-12-04": [
+       "22:40"
+      ],
+      "2026-12-05": [
+       "22:40"
+      ],
+      "2026-12-06": [
+       "22:40"
+      ],
+      "2026-12-07": [
+       "22:40"
+      ],
+      "2026-12-08": [
+       "22:40"
+      ],
+      "2026-12-09": [
+       "22:40"
       ]
      }
     }
@@ -149,15 +218,26 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-02": [
+      "2026-12-03": [
+       "17:10"
+      ],
+      "2026-12-04": [
+       "17:10"
+      ],
+      "2026-12-05": [
+       "17:10",
        "18:00"
-      ]
-     }
-    },
-    {
-     "formato": "3d cast",
-     "dias": {
-      "2026-12-02": [
+      ],
+      "2026-12-06": [
+       "17:10"
+      ],
+      "2026-12-07": [
+       "17:10"
+      ],
+      "2026-12-08": [
+       "17:10"
+      ],
+      "2026-12-09": [
        "17:10"
       ]
      }
@@ -169,46 +249,48 @@
    "sinopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
    "fecha": "2026-11-25",
    "mia": false
-  }
- ],
- "proximos": [
-  {
-   "titulo": "Noche Sin Paz 2",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3615_img2.jpg",
-   "genero": "Comedia",
-   "id": 1078446,
-   "poster": "/bMGudrgP3ZVD9IPF73BYLdnrNSE.jpg",
-   "fondo": "/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-   "sinopsis": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-   "fecha": "2026-12-02",
-   "mia": false
   },
   {
-   "titulo": "La Psicópata",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3616_img2.jpg",
-   "genero": "Thriller",
-   "id": 1379486,
-   "poster": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-   "fondo": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-   "sinopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-   "fecha": "2026-11-11",
-   "mia": false
-  },
-  {
-   "titulo": "Maltratada",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3690_img2.jpg",
-   "genero": "Drama",
-   "id": 1787995,
-   "poster": "/23S8uEmw4Eeqy5fyTTwh8vdG8L.jpg",
-   "fondo": "/lFhCMqvFGLzlMhYXpYzKNSUFO2Y.jpg",
-   "sinopsis": "Florencia, conductora de un exitoso programa de streaming, enfrenta violencia de su pareja, traiciones y heridas familiares. Al límite, deberá mirar su pasado para reconstruirse y recuperar su identidad.",
-   "fecha": "2026-08-27",
-   "mia": false
-  },
-  {
-   "titulo": "Spider Man: Un (Nuevo) Nuevo Día",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3696_img2.jpg",
-   "genero": "Acción",
+   "titulo": "Spider-Man: Un (Nuevo) Nuevo Día",
+   "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-03": [
+       "19:00"
+      ],
+      "2026-12-04": [
+       "19:00"
+      ],
+      "2026-12-05": [
+       "19:00"
+      ],
+      "2026-12-06": [
+       "19:00"
+      ],
+      "2026-12-07": [
+       "19:00"
+      ],
+      "2026-12-08": [
+       "19:00"
+      ],
+      "2026-12-09": [
+       "19:00"
+      ]
+     }
+    },
+    {
+     "formato": "2d sub",
+     "dias": {
+      "2026-12-03": [
+       "22:20"
+      ],
+      "2026-12-06": [
+       "22:20"
+      ]
+     }
+    }
+   ],
    "id": 969681,
    "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
    "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
@@ -218,8 +300,34 @@
   },
   {
    "titulo": "Shaun El Cordero: El Monstruo De Mossy Bottom",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3700_img2.jpg",
-   "genero": "Animación",
+   "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-03": [
+       "18:40"
+      ],
+      "2026-12-04": [
+       "18:40"
+      ],
+      "2026-12-05": [
+       "18:40"
+      ],
+      "2026-12-06": [
+       "18:40"
+      ],
+      "2026-12-07": [
+       "18:40"
+      ],
+      "2026-12-08": [
+       "18:40"
+      ],
+      "2026-12-09": [
+       "18:40"
+      ]
+     }
+    }
+   ],
    "id": 1477104,
    "poster": "/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
    "fondo": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
@@ -227,6 +335,93 @@
    "fecha": "2026-09-17",
    "mia": false
   },
+  {
+   "titulo": "La Psicópata",
+   "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-03": [
+       "22:50"
+      ],
+      "2026-12-04": [
+       "19:30"
+      ],
+      "2026-12-05": [
+       "19:30"
+      ],
+      "2026-12-06": [
+       "22:50"
+      ],
+      "2026-12-07": [
+       "19:30"
+      ],
+      "2026-12-08": [
+       "19:30"
+      ],
+      "2026-12-09": [
+       "19:30"
+      ]
+     }
+    },
+    {
+     "formato": "2d sub",
+     "dias": {
+      "2026-12-03": [
+       "19:30"
+      ],
+      "2026-12-06": [
+       "19:30"
+      ]
+     }
+    }
+   ],
+   "id": 1379486,
+   "poster": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+   "fondo": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+   "sinopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
+   "fecha": "2026-11-11",
+   "mia": false
+  },
+  {
+   "titulo": "Maltratada",
+   "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-03": [
+       "21:50"
+      ],
+      "2026-12-04": [
+       "21:50"
+      ],
+      "2026-12-05": [
+       "21:50"
+      ],
+      "2026-12-06": [
+       "21:50"
+      ],
+      "2026-12-07": [
+       "21:50"
+      ],
+      "2026-12-08": [
+       "21:50"
+      ],
+      "2026-12-09": [
+       "21:50"
+      ]
+     }
+    }
+   ],
+   "id": 1787995,
+   "poster": "/23S8uEmw4Eeqy5fyTTwh8vdG8L.jpg",
+   "fondo": "/lFhCMqvFGLzlMhYXpYzKNSUFO2Y.jpg",
+   "sinopsis": "Florencia, conductora de un exitoso programa de streaming, enfrenta violencia de su pareja, traiciones y heridas familiares. Al límite, deberá mirar su pasado para reconstruirse y recuperar su identidad.",
+   "fecha": "2026-08-27",
+   "mia": false
+  }
+ ],
+ "proximos": [
   {
    "titulo": "El Ángel Guardián",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3688_img2.jpg",
