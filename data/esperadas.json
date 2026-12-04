@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T09:48:18.912246+00:00",
+ "actualizado": "2026-12-04T21:00:18.412050+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -2973,6 +2973,10 @@
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Peacock Premium",
+     "Peacock Premium Plus"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -3103,7 +3107,6 @@
      "Philo",
      "YouTube TV",
      "FXNow",
-     "AMC",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -5876,8 +5879,6 @@
     "flatrate": [
      "fuboTV",
      "HBO Max Amazon Channel",
-     "TBS",
-     "tru TV",
      "HBO Max"
     ],
     "rent": [
@@ -8566,8 +8567,7 @@
     "flatrate": [
      "Paramount Plus Premium",
      "Paramount Plus Essential",
-     "YouTube TV",
-     "AMC"
+     "YouTube TV"
     ],
     "rent": [
      "Amazon Video",
@@ -8978,8 +8978,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Maggie Kang",
-    "Chris Appelhans"
+    "Chris Appelhans",
+    "Maggie Kang"
    ],
    "reparto": [
     "Arden Cho",
@@ -9512,9 +9512,6 @@
      "Amazon Prime Video",
      "HBO Max Amazon Channel",
      "Paramount Plus Essential",
-     "Philo",
-     "AMC Plus Apple TV channel",
-     "AMC+",
      "YouTube TV",
      "MGM Plus",
      "HBO Max",
@@ -9813,8 +9810,8 @@
    },
    "link": "https://www.themoviedb.org/movie/872-singin-in-the-rain/watch?locale=AR",
    "director": [
-    "Gene Kelly",
-    "Stanley Donen"
+    "Stanley Donen",
+    "Gene Kelly"
    ],
    "reparto": [
     "Gene Kelly",
@@ -11554,8 +11551,6 @@
      "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
-     "AMC Plus Apple TV channel",
-     "AMC+",
      "MGM Plus Roku Premium Channel",
      "YouTube TV",
      "MGM Plus"
@@ -13134,8 +13129,8 @@
    },
    "link": "https://www.themoviedb.org/movie/283566-shin-evuangerion-ju-chang-ban/watch?locale=AR",
    "director": [
-    "Kazuya Tsurumaki",
-    "Mahiro Maeda"
+    "中山勝一",
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -13190,9 +13185,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Netflix",
-     "JustWatch TV Plus",
-     "Netflix Standard with Ads"
+     "JustWatch TV Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -15303,7 +15296,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Philo",
      "Starz Apple TV channel"
     ],
     "rent": [
@@ -15384,8 +15376,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Masayuki",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -16204,7 +16196,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Philo",
      "Starz Apple TV channel"
     ],
     "rent": [
@@ -16476,7 +16467,7 @@
    "tipo": "movie",
    "titulo": "Zero Day",
    "fecha": "2003-09-03",
-   "poster": "/xFmFNW8Am3QwS4vCpctWkleWbzj.jpg",
+   "poster": "/dRTrZLIDiVNj83mUApGsK1jnl2k.jpg",
    "fondo": "/ahXtNFVHtFxvjphZN8QlHRVsu9W.jpg",
    "puntaje": 7.5,
    "sinopsis": "Two troubled adolescents chronicle the events that ultimately lead up to a terrifying assault on their school.",
@@ -17039,7 +17030,7 @@
    "titulo": "Érase una vez en América",
    "fecha": "1984-05-23",
    "poster": "/u4VnqaxINtKVscmdldZsBojU6jm.jpg",
-   "fondo": "/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
+   "fondo": "/wD9ljsq3TOnzpebPeupMKkuS5hJ.jpg",
    "puntaje": 8.4,
    "sinopsis": "David Aaronson \"Noodles\", un pobre joven judío, conoce en los suburbios de principios del siglo XX de Manhattan, Nueva York, a Maximilian Bercovicz \"Max\", otro joven de origen hebreo dispuesto a llegar lejos por cualquier método. Entablan una gran amistad y forman, con los 3 colegas de \"Noodles\", Patrick Goldberg \"Patsy\", Philip Stein \"Cockeye\", y Dominic una banda que prospera rápidamente. Desgraciadamente, son perseguidos por Bugsy, el tipo para el que Noodles y sus amigos trabajaban anteriormente, y en uno de sus asaltos, mata a Dominic. Rápidamente Noodles se tira encima suyo y le mata, po",
    "hd": true,
@@ -17689,9 +17680,7 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
-     "AMC+",
-     "YouTube TV",
-     "AMC"
+     "YouTube TV"
     ],
     "rent": [
      "Amazon Video",
@@ -20232,7 +20221,6 @@
      "Amazon Prime Video",
      "fuboTV",
      "MGM+ Amazon Channel",
-     "Philo",
      "MGM Plus Roku Premium Channel",
      "MGM Plus",
      "Amazon Prime Video with Ads"
@@ -20928,7 +20916,7 @@
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
     "Jim Abrahams",
-    "David Zucker"
+    "Jerry Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21418,7 +21406,7 @@
    "fecha": "2010-06-25",
    "poster": "/nR4As438ow96Xa2xl4PzEyiUNfe.jpg",
    "fondo": "/sraqqxwStjlhe82vb0mGx3VuHsD.jpg",
-   "puntaje": 6.7,
+   "puntaje": 6.6,
    "sinopsis": "Sufriendo de insuficiencia renal aguda, el tío Boonmee ha decidido pasar sus últimos días rodeado de sus seres queridos en el campo. Sorprendentemente, el fantasma de su esposa fallecida parece cuidar de él, y su hijo perdido regresa a casa en una forma no humana. Contemplando las razones de su enfermedad, Boonmee camina por la jungla con su familia a una cueva misteriosa : el lugar de nacimiento de su primera vida.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -25538,8 +25526,8 @@
    "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
    "puntaje": 7.5,
    "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-   "hd": true,
-   "motivo": "En digital en EE.UU. (Fandango At Home)",
+   "hd": false,
+   "motivo": null,
    "digital_ar": null,
    "digital_us": "2026-12-29",
    "digital_proximo": "2026-12-29",
@@ -25547,11 +25535,7 @@
    "cine_ar": "2026-10-01",
    "cine_us": "2026-10-02",
    "plataformas": {},
-   "plataformas_us": {
-    "buy": [
-     "Fandango At Home"
-    ]
-   },
+   "plataformas_us": {},
    "link": null,
    "director": [
     "Alejandro González Iñárritu"
@@ -26304,8 +26288,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Vincent Paronnaud",
-    "Marjane Satrapi"
+    "Marjane Satrapi",
+    "Vincent Paronnaud"
    ],
    "reparto": [
     "Chiara Mastroianni",
