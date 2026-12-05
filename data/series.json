@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:00:18.412050+00:00",
+ "actualizado": "2026-12-05T07:41:54.516464+00:00",
  "series": [
   {
    "id": 308007,
@@ -73,13 +73,6 @@
    "estado": "Returning Series",
    "proximos": [
     {
-     "id": 7928205,
-     "fecha": "2026-12-04",
-     "t": 1,
-     "e": 9,
-     "nombre": "Episodio 9"
-    },
-    {
      "id": 7928207,
      "fecha": "2026-12-11",
      "t": 1,
@@ -103,18 +96,18 @@
    ],
    "temporadas": 1,
    "ultimo": {
-    "id": 7928204,
-    "fecha": "2026-11-27",
-    "t": 1,
-    "e": 8,
-    "nombre": "Guardaespaldas"
-   },
-   "proximo": {
     "id": 7928205,
     "fecha": "2026-12-04",
     "t": 1,
     "e": 9,
     "nombre": "Episodio 9"
+   },
+   "proximo": {
+    "id": 7928207,
+    "fecha": "2026-12-11",
+    "t": 1,
+    "e": 10,
+    "nombre": "Episodio 10"
    },
    "plataformas": {
     "flatrate": [
@@ -126,7 +119,7 @@
    "manual": true,
    "progreso": null,
    "prioridad": false,
-   "resumen": "Próximo: T1 E9"
+   "resumen": "Próximo: T1 E10"
   },
   {
    "id": 207347,
