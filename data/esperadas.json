@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:43:03.801798+00:00",
+ "actualizado": "2026-12-07T08:07:02.420459+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -8969,8 +8969,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Chris Appelhans",
-    "Maggie Kang"
+    "Maggie Kang",
+    "Chris Appelhans"
    ],
    "reparto": [
     "Arden Cho",
@@ -19561,7 +19561,7 @@
    "id": 1421903,
    "tipo": "movie",
    "titulo": "Licantropo",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "poster": "/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
    "fondo": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
    "puntaje": 0.0,
@@ -19592,7 +19592,7 @@
    "duracion": 120,
    "generos": [
     "Terror",
-    "Fantasía"
+    "Drama"
    ],
    "agregada": "2026-06-30",
    "hd_desde": null,
@@ -20911,7 +20911,7 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jim Abrahams",
+    "Jerry Zucker",
     "David Zucker"
    ],
    "reparto": [
@@ -21131,8 +21131,8 @@
    "plataformas_us": {},
    "link": null,
    "director": [
-    "Joe Russo",
-    "Anthony Russo"
+    "Anthony Russo",
+    "Joe Russo"
    ],
    "reparto": [
     "Robert Downey Jr.",
@@ -25384,8 +25384,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Evan Goldberg",
-    "Seth Rogen"
+    "Seth Rogen",
+    "Evan Goldberg"
    ],
    "reparto": [
     "James Franco",
@@ -26284,8 +26284,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Vincent Paronnaud",
-    "Marjane Satrapi"
+    "Marjane Satrapi",
+    "Vincent Paronnaud"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -26585,7 +26585,7 @@
    "fecha": "2026-10-16",
    "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
    "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-   "puntaje": 8.4,
+   "puntaje": 8.3,
    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
    "hd": true,
    "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Fandango At Home)",
@@ -26638,7 +26638,7 @@
    "titulo": "Clayface",
    "fecha": "2026-10-19",
    "poster": "/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-   "fondo": "/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+   "fondo": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "puntaje": 7.6,
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
    "hd": false,

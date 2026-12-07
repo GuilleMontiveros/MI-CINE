@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:43:03.801798+00:00",
+ "actualizado": "2026-12-07T08:07:02.420459+00:00",
  "series": [
   {
    "id": 308007,
@@ -56,7 +56,7 @@
    "fecha": "2026-10-09",
    "poster": "/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
    "fondo": "/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
-   "puntaje": 8.9,
+   "puntaje": 8.8,
    "sinopsis": "En la era Meiji, Satoko Kirigaya, una joven aristócrata con una esperanza de vida limitada, sueña con casarse con un noble y convertirse en el orgullo de su familia. Cuando una conspiración la pone al borde de la muerte, se ve obligada a aceptar la ayuda de Shinpei Goto, un asesino que acaba obsesionándose con ella.",
    "director": [],
    "reparto": [
@@ -100,7 +100,7 @@
     "fecha": "2026-12-04",
     "t": 1,
     "e": 9,
-    "nombre": "Episodio 9"
+    "nombre": "Cómo matar a un rival"
    },
    "proximo": {
     "id": 7928207,
@@ -146,13 +146,6 @@
    "estado": "Returning Series",
    "proximos": [
     {
-     "id": 7906181,
-     "fecha": "2026-12-06",
-     "t": 1,
-     "e": 34,
-     "nombre": "Episodio 34"
-    },
-    {
      "id": 7906182,
      "fecha": "2026-12-13",
      "t": 1,
@@ -176,18 +169,18 @@
    ],
    "temporadas": 1,
    "ultimo": {
-    "id": 7906179,
-    "fecha": "2026-11-29",
-    "t": 1,
-    "e": 33,
-    "nombre": "4 de enero"
-   },
-   "proximo": {
     "id": 7906181,
     "fecha": "2026-12-06",
     "t": 1,
     "e": 34,
     "nombre": "Episodio 34"
+   },
+   "proximo": {
+    "id": 7906182,
+    "fecha": "2026-12-13",
+    "t": 1,
+    "e": 35,
+    "nombre": "Episodio 35"
    },
    "plataformas": {
     "flatrate": [
@@ -198,7 +191,7 @@
    "manual": true,
    "progreso": null,
    "prioridad": false,
-   "resumen": "Próximo: T1 E34"
+   "resumen": "Próximo: T1 E35"
   },
   {
    "id": 105248,
