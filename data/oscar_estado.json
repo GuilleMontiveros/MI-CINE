@@ -8,7 +8,7 @@
    "titulo": "La Odisea",
    "fecha": "2026-07-15",
    "poster": "/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
-   "fondo": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+   "fondo": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
    "puntaje": 8.0,
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
    "hd": true,
@@ -119,7 +119,7 @@
    "puntaje": 7.8,
    "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Netflix, Netflix Standard with Ads)",
+   "motivo": "En digital en EE.UU. (Netflix)",
    "digital_ar": null,
    "digital_us": "2026-12-02",
    "digital_proximo": null,
@@ -129,8 +129,7 @@
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
-     "Netflix",
-     "Netflix Standard with Ads"
+     "Netflix"
     ]
    },
    "link": null,
@@ -280,7 +279,7 @@
    "tipo": "movie",
    "titulo": "La invitación",
    "fecha": "2026-06-25",
-   "poster": "/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
+   "poster": "/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
    "fondo": "/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
    "puntaje": 7.2,
    "sinopsis": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
@@ -464,7 +463,7 @@
   {
    "id": 1599230,
    "tipo": "movie",
-   "titulo": "Elsinore",
+   "titulo": "Elsinor",
    "fecha": "2026-11-20",
    "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
    "fondo": "/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
@@ -508,8 +507,8 @@
    "fondo": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
    "puntaje": 8.0,
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "hd": true,
-   "motivo": "En digital en EE.UU. (Fandango At Home)",
+   "hd": false,
+   "motivo": null,
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -517,11 +516,7 @@
    "cine_ar": null,
    "cine_us": "2026-11-06",
    "plataformas": {},
-   "plataformas_us": {
-    "buy": [
-     "Fandango At Home"
-    ]
-   },
+   "plataformas_us": {},
    "link": null,
    "director": [
     "Jordan Firstman"
@@ -643,8 +638,7 @@
      "Apple TV Store",
      "Google Play Movies",
      "YouTube",
-     "Fandango At Home",
-     "Plex"
+     "Fandango At Home"
     ],
     "buy": [
      "Amazon Video",

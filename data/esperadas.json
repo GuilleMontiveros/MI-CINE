@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T08:07:02.420459+00:00",
+ "actualizado": "2026-12-08T02:16:51.718940+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -4812,7 +4812,6 @@
      "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
-     "AMC Plus Apple TV channel",
      "AMC+ Amazon Channel",
      "AMC+",
      "MGM Plus Roku Premium Channel",
@@ -8103,6 +8102,7 @@
     "flatrate": [
      "fuboTV",
      "Brew",
+     "Screambox Amazon Channel",
      "FlixFling",
      "Eternal Family",
      "Kino Film Collection",
@@ -8969,8 +8969,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Maggie Kang",
-    "Chris Appelhans"
+    "Chris Appelhans",
+    "Maggie Kang"
    ],
    "reparto": [
     "Arden Cho",
@@ -10064,7 +10064,6 @@
     "flatrate": [
      "Hulu",
      "fuboTV",
-     "Philo",
      "YouTube TV",
      "AMC"
     ],
@@ -12979,7 +12978,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "MovieSphere+ Amazon Channel"
     ],
     "rent": [
@@ -13120,8 +13118,8 @@
    },
    "link": "https://www.themoviedb.org/movie/283566-shin-evuangerion-ju-chang-ban/watch?locale=AR",
    "director": [
-    "Kazuya Tsurumaki",
-    "Mahiro Maeda"
+    "中山勝一",
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -17223,7 +17221,7 @@
    "titulo": "Cocoon: Aru Natsu no Shoujo-tachi Yori",
    "fecha": "2026-09-04",
    "poster": "/1ZFqOu1JoZgyWmZTOvgeAfdYzTA.jpg",
-   "fondo": "/bvi7QguV3scShBGABC2eUkaBoi6.jpg",
+   "fondo": "/wXXWli79iaN3p6Jn0I2L69mYr7.jpg",
    "puntaje": 7.5,
    "sinopsis": "San estudia en una prestigiosa escuela femenina en Okinawa, pero con el avance de la Segunda Guerra Mundial, ella y sus compañeras son reclutadas como enfermeras del ejército imperial japonés, enfrentando una dura y cruel realidad.",
    "hd": true,
@@ -17260,7 +17258,7 @@
    ],
    "trailer": null,
    "lema": "",
-   "duracion": 60,
+   "duracion": 63,
    "generos": [
     "Animación",
     "Drama",
@@ -17622,8 +17620,8 @@
     "Jake Gyllenhaal",
     "Jamie Foxx",
     "Peter Sarsgaard",
-    "Scott MacDonald",
-    "Chris Cooper"
+    "Lucas Black",
+    "Brian Geraghty"
    ],
    "trailer": "F1mE7gmNNhk",
    "lema": "",
@@ -19320,7 +19318,8 @@
    "cine_us": "2026-09-25",
    "plataformas": {
     "rent": [
-     "Apple TV Store"
+     "Apple TV Store",
+     "Amazon Video"
     ],
     "buy": [
      "Apple TV Store",
@@ -20009,7 +20008,7 @@
    "tipo": "movie",
    "titulo": "Leviticus",
    "fecha": "2026-06-17",
-   "poster": "/zXvwSBe2kwtwO9S2OZwUVWKAVOp.jpg",
+   "poster": "/q4C2Kbc1eGOTCUdMetsjvhxUhMV.jpg",
    "fondo": "/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
    "puntaje": 6.8,
    "sinopsis": "Dos adolescentes en un pequeño pueblo rural son atormentados por una violenta entidad sobrenatural que adopta la forma de la persona que más desean.",
@@ -20911,8 +20910,8 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jerry Zucker",
-    "David Zucker"
+    "Jim Abrahams",
+    "Jerry Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21131,8 +21130,8 @@
    "plataformas_us": {},
    "link": null,
    "director": [
-    "Anthony Russo",
-    "Joe Russo"
+    "Joe Russo",
+    "Anthony Russo"
    ],
    "reparto": [
     "Robert Downey Jr.",
@@ -21156,7 +21155,7 @@
   {
    "id": 911916,
    "tipo": "movie",
-   "titulo": "Spider-Man: Beyond the Spider-Verse",
+   "titulo": "Spider-Man: Más allá del universo",
    "fecha": "2027-06-16",
    "poster": "/dugSuLJimdiiKyPeo3ZjCt4A43g.jpg",
    "fondo": "/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
@@ -21169,7 +21168,7 @@
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": "2027-06-17",
-   "cine_us": "2027-06-18",
+   "cine_us": "2027-06-16",
    "plataformas": {},
    "plataformas_us": {},
    "link": null,
@@ -21179,14 +21178,14 @@
    ],
    "reparto": [
     "Shameik Moore",
-    "Hailee Steinfeld",
+    "Jharrel Jerome",
+    "Brian Tyree Henry",
     "Oscar Isaac",
-    "Jason Schwartzman",
-    "Jake Johnson"
+    "Hailee Steinfeld"
    ],
-   "trailer": null,
+   "trailer": "pvaN4JAY9lk",
    "lema": "",
-   "duracion": 0,
+   "duracion": 160,
    "generos": [
     "Animación",
     "Acción",
@@ -21668,9 +21667,7 @@
    "cine_us": "1960-06-21",
    "plataformas": {
     "flatrate": [
-     "MGM+ Apple TV Channel",
-     "MUBI Amazon Channel",
-     "MGM Plus Amazon Channel"
+     "Amazon Prime Video"
     ],
     "rent": [
      "Apple TV Store",
@@ -21683,7 +21680,13 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "YouTube TV"
+     "Amazon Prime Video",
+     "fuboTV",
+     "MGM+ Amazon Channel",
+     "MGM Plus Roku Premium Channel",
+     "YouTube TV",
+     "MGM Plus",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -23872,7 +23875,7 @@
    "puntaje": 7.4,
    "sinopsis": "En clave neorrealista, pero sin apartarse del texto bíblico, el polémico Pasolini realiza un cercano retrato de Jesús de Nazaret.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Criterion Channel, Fandor Amazon Channel, Amazon Video)",
+   "motivo": "En digital en EE.UU. (JustWatch TV Plus, Criterion Channel, Fandor Amazon Channel)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -23882,6 +23885,7 @@
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
+     "JustWatch TV Plus",
      "Criterion Channel",
      "Fandor Amazon Channel"
     ],
@@ -25384,8 +25388,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -25959,7 +25963,7 @@
    "titulo": "Resident Evil",
    "fecha": "2026-09-16",
    "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "fondo": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
    "puntaje": 7.5,
    "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.",
    "hd": true,
@@ -26284,8 +26288,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Marjane Satrapi",
-    "Vincent Paronnaud"
+    "Vincent Paronnaud",
+    "Marjane Satrapi"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -26641,17 +26645,24 @@
    "fondo": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
    "puntaje": 7.6,
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": "2026-12-08",
    "digital_proximo": "2026-12-08",
    "digital_sin_confirmar": null,
    "cine_ar": "2026-10-22",
    "cine_us": "2026-10-23",
-   "plataformas": {},
+   "plataformas": {
+    "rent": [
+     "Amazon Video"
+    ],
+    "buy": [
+     "Amazon Video"
+    ]
+   },
    "plataformas_us": {},
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/1400940-clayface/watch?locale=AR",
    "director": [
     "James Watkins"
    ],
@@ -26671,7 +26682,7 @@
     "Ciencia ficción"
    ],
    "agregada": "2026-11-17",
-   "hd_desde": null,
+   "hd_desde": "2026-12-07",
    "prioridad": true,
    "en_play": false
   },
@@ -26681,7 +26692,7 @@
    "titulo": "Vengadores: Doomsday",
    "fecha": "2026-12-16",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "fondo": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
    "puntaje": 0.0,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
