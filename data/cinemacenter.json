@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T10:55:23.663910+00:00",
+ "actualizado": "2026-12-09T03:49:51.962317+00:00",
  "peliculas": [
   {
    "titulo": "El Gato Con Sombrero",
@@ -7,9 +7,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "17:00"
-      ],
       "2026-12-09": [
        "17:00"
       ]
@@ -29,9 +26,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "16:10"
-      ],
       "2026-12-09": [
        "16:10"
       ]
@@ -40,9 +34,6 @@
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-08": [
-       "21:20"
-      ],
       "2026-12-09": [
        "21:20"
       ]
@@ -62,9 +53,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "21:30"
-      ],
       "2026-12-09": [
        "21:30"
       ]
@@ -79,36 +67,11 @@
    "mia": true
   },
   {
-   "titulo": "La Asistente De La Morgue",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-08": [
-       "22:00"
-      ],
-      "2026-12-09": [
-       "22:00"
-      ]
-     }
-    }
-   ],
-   "id": 1470130,
-   "poster": "/6wVW8SnkRhIAPPk8QqFuf45kRt8.jpg",
-   "fondo": "/gM1kQRPwOVW1Eos5tVWqcYmHR5S.jpg",
-   "sinopsis": "Rebecca Owens, una licenciada en ciencias mortuorias, acepta un trabajo nocturno en la funeraria River Fields. Lo que comienza como un trabajo rutinario pronto se vuelve siniestro al enfrentarse a terroríficas fuerzas sobrenaturales.",
-   "fecha": "2026-02-13",
-   "mia": false
-  },
-  {
    "titulo": "La Nueva Focker",
    "funciones": [
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "22:40"
-      ],
       "2026-12-09": [
        "22:40"
       ]
@@ -128,9 +91,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "17:10"
-      ],
       "2026-12-09": [
        "17:10"
       ]
@@ -150,9 +110,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "19:00"
-      ],
       "2026-12-09": [
        "19:00"
       ]
@@ -172,9 +129,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "18:40"
-      ],
       "2026-12-09": [
        "18:40"
       ]
@@ -194,9 +148,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "19:30"
-      ],
       "2026-12-09": [
        "19:30"
       ]
@@ -216,9 +167,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-08": [
-       "21:50"
-      ],
       "2026-12-09": [
        "21:50"
       ]
