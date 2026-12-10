@@ -2267,5 +2267,35 @@
   "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
   "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrenta",
   "fecha": "2026-07-29"
- }
+ },
+ "carte|La Última Entrega": {
+  "id": 1609583,
+  "poster": "/pGMOTN5bGEgbXDKYjnGsCngyl5x.jpg",
+  "fondo": null,
+  "sinopsis": "",
+  "fecha": "1993-01-01"
+ },
+ "carte|Reestreno Duna Y Duna Parte 2": null,
+ "carte|Duna: Parte Tres": {
+  "id": 1170608,
+  "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+  "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+  "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+  "fecha": "2026-12-15"
+ },
+ "carte|Avengers Doomsday": {
+  "id": 1003596,
+  "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+  "fondo": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+  "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+  "fecha": "2026-12-15"
+ },
+ "carte|Realmente Amor": {
+  "id": 508,
+  "poster": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+  "fondo": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+  "sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+  "fecha": "2003-09-07"
+ },
+ "carte|La Última Entrega 2D Cast": null
 }

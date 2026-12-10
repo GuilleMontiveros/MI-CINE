@@ -1,63 +1,188 @@
 {
- "actualizado": "2026-12-10T03:15:51.069805+00:00",
+ "actualizado": "2026-12-10T14:27:01.649707+00:00",
  "play": {
-  "desde": "03/12",
-  "hasta": "09/12",
+  "desde": "10/12",
+  "hasta": "16/12",
   "peliculas": [
    {
-    "titulo": "Ray Gunn",
-    "clasif": "G",
-    "minutos": 120,
+    "titulo": "Avengers: Doomsday",
+    "clasif": "R-13",
+    "minutos": 180,
     "funciones": [
+     {
+      "formato": "2D sub",
+      "horas": [
+       "00:10"
+      ]
+     },
      {
       "formato": "2D cast",
       "horas": [
-       "16:30",
+       "16:00",
+       "19:10",
+       "21:10",
+       "22:20",
+       "23:00"
+      ]
+     },
+     {
+      "formato": "3D cast",
+      "horas": [
+       "15:20",
        "18:40"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "16:40",
+       "18:00",
+       "19:50",
+       "21:45"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_7acb925b7ac53afa9f66b23966147b27.webp",
-    "id": 940009,
-    "poster": "/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
-    "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "img_cine": null,
+    "id": 1003596,
+    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+    "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+    "sinopsis": "Quinta entrega de la saga 'Vengadores' incluida en el Universo Cinematográfico Marvel (UCM). Sinopsis desconocido.",
+    "fecha": "2026-12-16",
+    "mia": true
+   },
+   {
+    "titulo": "La Última Entrega",
+    "clasif": "R-13",
+    "minutos": 99,
+    "funciones": [],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9842eab4e4b3a614bca14b6600fc8b4a.webp",
+    "id": 1609583,
+    "poster": "/pGMOTN5bGEgbXDKYjnGsCngyl5x.jpg",
+    "fondo": null,
     "sinopsis": "",
-    "fecha": "2026-12-02",
+    "fecha": "1993-01-01",
     "mia": false
    },
    {
-    "titulo": "Shaun, El Cordero: El Monstruos De Mosey Bottom",
-    "clasif": "G",
-    "minutos": 80,
+    "titulo": "Reestreno Duna Y Duna Parte 2",
+    "clasif": "R-13",
+    "minutos": 165,
     "funciones": [
      {
       "formato": "2D cast",
       "horas": [
-       "17:30",
-       "19:00"
+       "20:00"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:40"
+      ]
+     },
+     {
+      "formato": "2D cast",
+      "horas": [
+       "19:40"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:30"
+      ]
+     },
+     {
+      "formato": "2D cast",
+      "horas": [
+       "20:00"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:40"
+      ]
+     },
+     {
+      "formato": "2D cast",
+      "horas": [
+       "19:40"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:30"
+      ]
+     },
+     {
+      "formato": "2D cast",
+      "horas": [
+       "19:40"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:30"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_5f937e640a33ebd297822410c28d2fe2.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_230cef1af0e3117a9a1f25abc48cfb4f.webp",
     "mia": false
+   },
+   {
+    "titulo": "Duna: Parte Tres",
+    "clasif": "R-13",
+    "minutos": 167,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "19:20"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:30"
+      ]
+     },
+     {
+      "formato": "2D cast",
+      "horas": [
+       "15:10",
+       "16:30",
+       "19:20"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:30"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_6e62d1d225e670ec8ba6380035afbde6.webp",
+    "id": 1170608,
+    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "fecha": "2026-12-15",
+    "mia": true
    },
    {
     "titulo": "Puedes Verlo Todo",
     "clasif": "R-17",
     "minutos": 175,
-    "funciones": [
-     {
-      "formato": "2D sub",
-      "horas": [
-       "20:20",
-       "22:10"
-      ]
-     }
-    ],
+    "funciones": [],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_2d3efdca46723fbb332ad43c2701e400.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_161b98e707cc37a1543c56df1d5fe612.webp",
     "id": 1765072,
     "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
     "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
@@ -73,13 +198,12 @@
      {
       "formato": "2D cast",
       "horas": [
-       "21:00",
        "23:30"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_8a32d08769b438335d2de6445c8ef8e9.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9c2b28a3918fa0f966c6ffc59ee5a322.webp",
     "id": 1379486,
     "poster": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
     "fondo": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
@@ -95,25 +219,18 @@
      {
       "formato": "2D cast",
       "horas": [
-       "17:10",
-       "22:30"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "20:00"
+       "19:00"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_a46abc65725aa55a1182a989037eb076.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_095e4b9f2ba019f313b2f204959b8613.webp",
     "mia": false
    },
    {
-    "titulo": "One Piece: Doble Aventura",
+    "titulo": "Shaun, El Cordero: El Monstruos De Mosey Bottom",
     "clasif": "G",
-    "minutos": 124,
+    "minutos": 80,
     "funciones": [
      {
       "formato": "2D cast",
@@ -123,12 +240,7 @@
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_c696b80e7a87deee51882215f338a02e.webp",
-    "id": 1858632,
-    "poster": null,
-    "fondo": null,
-    "sinopsis": "",
-    "fecha": "2026-12-03",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_5a4d3000c1b81500386ac6ae35a38e1f.webp",
     "mia": false
    },
    {
@@ -139,8 +251,8 @@
      {
       "formato": "2D cast",
       "horas": [
-       "18:30",
-       "20:40"
+       "17:10",
+       "20:30"
       ]
      },
      {
@@ -168,13 +280,9 @@
       "formato": "2D cast",
       "horas": [
        "16:40",
-       "20:10"
-      ]
-     },
-     {
-      "formato": "3D cast",
-      "horas": [
-       "18:25"
+       "17:30",
+       "18:30",
+       "19:30"
       ]
      }
     ],
@@ -188,27 +296,6 @@
     "mia": false
    },
    {
-    "titulo": "Yo Soy Rocky",
-    "clasif": "SP - (Supervisión Parental)",
-    "minutos": 127,
-    "funciones": [
-     {
-      "formato": "2D sub",
-      "horas": [
-       "23:00"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_fc3064173b35fcde2065210babdf6179.webp",
-    "id": 1286656,
-    "poster": "/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg",
-    "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-    "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-    "fecha": "2026-11-06",
-    "mia": false
-   },
-   {
     "titulo": "Los Juesgo Del Hambre: Amanecer En La Cosecha",
     "clasif": "R-13",
     "minutos": 158,
@@ -216,14 +303,15 @@
      {
       "formato": "2D cast",
       "horas": [
-       "18:20"
+       "17:40",
+       "19:20"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "20:30",
-       "22:40"
+       "20:40",
+       "22:20"
       ]
      }
     ],

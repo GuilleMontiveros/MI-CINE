@@ -1,13 +1,101 @@
 {
- "actualizado": "2026-12-09T03:49:51.962317+00:00",
+ "actualizado": "2026-12-10T14:27:07.359001+00:00",
  "peliculas": [
+  {
+   "titulo": "Duna: Parte Tres",
+   "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-15": [
+       "17:10"
+      ],
+      "2026-12-16": [
+       "22:20"
+      ]
+     }
+    },
+    {
+     "formato": "2d sub",
+     "dias": {
+      "2026-12-15": [
+       "20:30"
+      ],
+      "2026-12-16": [
+       "19:00"
+      ]
+     }
+    }
+   ],
+   "id": 1170608,
+   "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+   "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+   "fecha": "2026-12-15",
+   "mia": true
+  },
+  {
+   "titulo": "Avengers Doomsday",
+   "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-15": [
+       "00:00"
+      ],
+      "2026-12-16": [
+       "15:00",
+       "16:00",
+       "17:30"
+      ]
+     }
+    },
+    {
+     "formato": "3d cast",
+     "dias": {
+      "2026-12-16": [
+       "17:00"
+      ]
+     }
+    },
+    {
+     "formato": "2d sub",
+     "dias": {
+      "2026-12-16": [
+       "19:20"
+      ]
+     }
+    }
+   ],
+   "id": 1003596,
+   "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "fondo": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+   "fecha": "2026-12-15",
+   "mia": true
+  },
   {
    "titulo": "El Gato Con Sombrero",
    "funciones": [
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
+      "2026-12-10": [
+       "17:00"
+      ],
+      "2026-12-11": [
+       "17:00"
+      ],
+      "2026-12-12": [
+       "17:00"
+      ],
+      "2026-12-13": [
+       "17:00"
+      ],
+      "2026-12-14": [
+       "17:00"
+      ],
+      "2026-12-15": [
        "17:00"
       ]
      }
@@ -26,7 +114,25 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
+      "2026-12-15": [
+       "16:10"
+      ],
+      "2026-12-16": [
+       "16:30"
+      ],
+      "2026-12-10": [
+       "16:10"
+      ],
+      "2026-12-11": [
+       "16:10"
+      ],
+      "2026-12-12": [
+       "16:10"
+      ],
+      "2026-12-13": [
+       "16:10"
+      ],
+      "2026-12-14": [
        "16:10"
       ]
      }
@@ -34,7 +140,22 @@
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-09": [
+      "2026-12-10": [
+       "21:20"
+      ],
+      "2026-12-11": [
+       "21:20"
+      ],
+      "2026-12-12": [
+       "21:20"
+      ],
+      "2026-12-13": [
+       "21:20"
+      ],
+      "2026-12-14": [
+       "21:20"
+      ],
+      "2026-12-15": [
        "21:20"
       ]
      }
@@ -53,8 +174,23 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
-       "21:30"
+      "2026-12-10": [
+       "20:30"
+      ],
+      "2026-12-11": [
+       "20:30"
+      ],
+      "2026-12-12": [
+       "20:30"
+      ],
+      "2026-12-13": [
+       "20:30"
+      ],
+      "2026-12-14": [
+       "20:30"
+      ],
+      "2026-12-15": [
+       "20:20"
       ]
      }
     }
@@ -72,8 +208,26 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
-       "22:40"
+      "2026-12-10": [
+       "19:30"
+      ],
+      "2026-12-11": [
+       "19:30"
+      ],
+      "2026-12-12": [
+       "19:30"
+      ],
+      "2026-12-13": [
+       "19:30"
+      ],
+      "2026-12-14": [
+       "19:30"
+      ],
+      "2026-12-15": [
+       "19:30"
+      ],
+      "2026-12-16": [
+       "22:10"
       ]
      }
     }
@@ -91,8 +245,26 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
-       "17:10"
+      "2026-12-10": [
+       "17:20"
+      ],
+      "2026-12-11": [
+       "17:20"
+      ],
+      "2026-12-12": [
+       "17:20"
+      ],
+      "2026-12-13": [
+       "17:20"
+      ],
+      "2026-12-14": [
+       "17:20"
+      ],
+      "2026-12-15": [
+       "17:20"
+      ],
+      "2026-12-16": [
+       "18:50"
       ]
      }
     }
@@ -110,8 +282,23 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
-       "19:00"
+      "2026-12-10": [
+       "21:50"
+      ],
+      "2026-12-11": [
+       "21:50"
+      ],
+      "2026-12-12": [
+       "21:50"
+      ],
+      "2026-12-13": [
+       "21:50"
+      ],
+      "2026-12-14": [
+       "21:50"
+      ],
+      "2026-12-15": [
+       "21:50"
       ]
      }
     }
@@ -129,8 +316,23 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
+      "2026-12-10": [
        "18:40"
+      ],
+      "2026-12-11": [
+       "18:40"
+      ],
+      "2026-12-12": [
+       "18:40"
+      ],
+      "2026-12-13": [
+       "18:40"
+      ],
+      "2026-12-14": [
+       "18:40"
+      ],
+      "2026-12-15": [
+       "18:30"
       ]
      }
     }
@@ -143,62 +345,75 @@
    "mia": false
   },
   {
-   "titulo": "La Psicópata",
+   "titulo": "Realmente Amor",
    "funciones": [
+    {
+     "formato": "2d sub",
+     "dias": {
+      "2026-12-10": [
+       "22:00"
+      ],
+      "2026-12-13": [
+       "22:00"
+      ]
+     }
+    },
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-09": [
-       "19:30"
+      "2026-12-11": [
+       "22:00"
+      ],
+      "2026-12-12": [
+       "22:00"
+      ],
+      "2026-12-14": [
+       "22:00"
+      ],
+      "2026-12-15": [
+       "22:00"
       ]
      }
     }
    ],
-   "id": 1379486,
-   "poster": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-   "fondo": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-   "sinopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-   "fecha": "2026-11-11",
+   "id": 508,
+   "poster": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+   "fondo": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+   "sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+   "fecha": "2003-09-07",
    "mia": false
   },
   {
-   "titulo": "Maltratada",
+   "titulo": "La Última Entrega 2D Cast",
    "funciones": [
     {
-     "formato": "2d cast",
+     "formato": "",
      "dias": {
-      "2026-12-09": [
-       "21:50"
+      "2026-12-10": [
+       "23:00"
+      ],
+      "2026-12-11": [
+       "23:00"
+      ],
+      "2026-12-12": [
+       "23:00"
+      ],
+      "2026-12-13": [
+       "23:00"
+      ],
+      "2026-12-14": [
+       "23:00"
+      ],
+      "2026-12-15": [
+       "23:00"
       ]
      }
     }
    ],
-   "id": 1787995,
-   "poster": "/23S8uEmw4Eeqy5fyTTwh8vdG8L.jpg",
-   "fondo": "/lFhCMqvFGLzlMhYXpYzKNSUFO2Y.jpg",
-   "sinopsis": "Florencia, conductora de un exitoso programa de streaming, enfrenta violencia de su pareja, traiciones y heridas familiares. Al límite, deberá mirar su pasado para reconstruirse y recuperar su identidad.",
-   "fecha": "2026-08-27",
    "mia": false
   }
  ],
  "proximos": [
-  {
-   "titulo": "El Ángel Guardián",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3688_img2.jpg",
-   "genero": "Acción",
-   "id": 1562642,
-   "poster": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
-   "fondo": "/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
-   "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
-   "fecha": "2026-11-06",
-   "mia": false
-  },
-  {
-   "titulo": "Realmente Amor (Re)",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3692_img2.jpg",
-   "genero": "Comedia Romántica",
-   "mia": false
-  },
   {
    "titulo": "Avengers: Doomsday",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
