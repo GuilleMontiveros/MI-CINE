@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T05:58:53.202156+00:00",
+ "actualizado": "2026-12-11T09:20:49.284960+00:00",
  "pelis_hoy": [
   {
    "id": 1003596,
@@ -8,7 +8,7 @@
    "fecha": "2026-12-15",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "puntaje": 8.3,
+   "puntaje": 8.4,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha."
   },
   {
@@ -22,6 +22,16 @@
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
   },
   {
+   "id": 1625106,
+   "tipo": "movie",
+   "titulo": "Permafrost",
+   "fecha": "2026-12-10",
+   "poster": "/hZOwusCEIrynmSh8gCWxEWTtWv5.jpg",
+   "fondo": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel."
+  },
+  {
    "id": 1400940,
    "tipo": "movie",
    "titulo": "Clayface",
@@ -30,16 +40,6 @@
    "fondo": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
    "puntaje": 7.7,
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo."
-  },
-  {
-   "id": 791523,
-   "tipo": "movie",
-   "titulo": "Wildwood: El Bosque Salvaje",
-   "fecha": "2026-10-22",
-   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
-   "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
   },
   {
    "id": 1437511,
@@ -52,6 +52,16 @@
    "sinopsis": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales."
   },
   {
+   "id": 791523,
+   "tipo": "movie",
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "fecha": "2026-10-22",
+   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+   "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
+  },
+  {
    "id": 1401586,
    "tipo": "movie",
    "titulo": "Sonic 4: La película",
@@ -60,16 +70,6 @@
    "fondo": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
    "puntaje": 0.0,
    "sinopsis": "Sonic el Erizo, acompañado por una nueva heroína llamada Amy, se enfrenta a un nuevo némesis tecnológico conocido como Metal Sonic."
-  },
-  {
-   "id": 1625106,
-   "tipo": "movie",
-   "titulo": "Permafrost",
-   "fecha": "2026-12-10",
-   "poster": "/hZOwusCEIrynmSh8gCWxEWTtWv5.jpg",
-   "fondo": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-   "puntaje": 6.0,
-   "sinopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel."
   },
   {
    "id": 969681,
@@ -90,6 +90,16 @@
    "fondo": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
    "puntaje": 5.9,
    "sinopsis": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto."
+  },
+  {
+   "id": 1248832,
+   "tipo": "movie",
+   "titulo": "Digger",
+   "fecha": "2026-09-28",
+   "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
   },
   {
    "id": 1368337,
@@ -112,14 +122,14 @@
    "sinopsis": "La segunda adaptación de acción real de la trilogía animada. Argumento por anunciar."
   },
   {
-   "id": 1248832,
+   "id": 1137888,
    "tipo": "movie",
-   "titulo": "Digger",
-   "fecha": "2026-09-28",
-   "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
+   "titulo": "En busca del saco mágico",
+   "fecha": "2026-12-02",
+   "poster": "/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+   "fondo": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "puntaje": 6.5,
+   "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas."
   },
   {
    "id": 1765072,
@@ -132,14 +142,14 @@
    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
   },
   {
-   "id": 1137888,
+   "id": 1339713,
    "tipo": "movie",
-   "titulo": "En busca del saco mágico",
-   "fecha": "2026-12-02",
-   "poster": "/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-   "fondo": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "puntaje": 6.5,
-   "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas."
+   "titulo": "Obsession",
+   "fecha": "2026-05-13",
+   "poster": "/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
+   "fondo": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla."
   },
   {
    "id": 1300968,
@@ -152,6 +162,16 @@
    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy."
   },
   {
+   "id": 1423191,
+   "tipo": "movie",
+   "titulo": "Resident Evil",
+   "fecha": "2026-09-16",
+   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "fondo": "/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
+  },
+  {
    "id": 1306322,
    "tipo": "movie",
    "titulo": "La loca historia de las galaxias: La nueva",
@@ -162,44 +182,24 @@
    "sinopsis": "Cuarenta años después de los acontecimientos de la primera *Spaceballs*, la galaxia se encuentra de nuevo bajo amenaza. Una amenaza tan malvada, tan imparable y tan absolutamente carente de ideas originales, que ha jurado traer de vuelta el pasado... hasta el último detalle. Con Lone Starr escondido, la reina Vespa en el trono y «la Schwartz» más diluida que una franquicia que estrena episodios televisivos en los cines, la única esperanza para la galaxia reside en el indisciplinado hijo de Vespa, el príncipe Starburst, y en una misteriosa consejera de palacio llamada Destiny. Juntos, deberán e"
   },
   {
-   "id": 1339713,
+   "id": 1379537,
    "tipo": "movie",
-   "titulo": "Obsession",
-   "fecha": "2026-05-13",
-   "poster": "/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
-   "fondo": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla."
+   "titulo": "The Gallerist",
+   "fecha": "2026-12-04",
+   "poster": "/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
+   "fondo": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+   "puntaje": 6.1,
+   "sinopsis": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama."
   },
   {
-   "id": 1755291,
+   "id": 1078446,
    "tipo": "movie",
-   "titulo": "NAZA",
-   "fecha": "2026-09-25",
-   "poster": "/urM4MnCGIsCxowqDnwExSUtVKAg.jpg",
-   "fondo": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Rodada por la noche en los tejados de Tel Aviv, el documental revela con todo detalle los mecanismos que hay detrás del asesinato en masa y deliberado de civiles palestinos en Gaza por parte de las tropas de Israel. Naza es la palabra utilizada por el ejército israelí para denominar a las víctimas civiles como 'daños colaterales'."
-  },
-  {
-   "id": 1389765,
-   "tipo": "movie",
-   "titulo": "Batman: Knightfall Part 2: Knightquest",
-   "fecha": "2026-12-14",
-   "poster": "/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg",
-   "fondo": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-   "puntaje": 0.0,
-   "sinopsis": ""
-  },
-  {
-   "id": 1422041,
-   "tipo": "movie",
-   "titulo": "La bola negra",
-   "fecha": "2026-09-25",
-   "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-   "fondo": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-   "puntaje": 7.8,
-   "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia."
+   "titulo": "Noche de paz 2",
+   "fecha": "2026-12-02",
+   "poster": "/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+   "fondo": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "puntaje": 6.7,
+   "sinopsis": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus."
   }
  ],
  "pelis_semana": [
@@ -210,7 +210,7 @@
    "fecha": "2026-12-15",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "puntaje": 8.3,
+   "puntaje": 7.9,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha."
   },
   {
@@ -220,7 +220,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 5.4,
+   "puntaje": 5.2,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
   },
   {
@@ -234,16 +234,6 @@
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo."
   },
   {
-   "id": 791523,
-   "tipo": "movie",
-   "titulo": "Wildwood: El Bosque Salvaje",
-   "fecha": "2026-10-22",
-   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
-   "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
-  },
-  {
    "id": 1437511,
    "tipo": "movie",
    "titulo": "Cómo robar un banco",
@@ -254,12 +244,32 @@
    "sinopsis": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales."
   },
   {
+   "id": 791523,
+   "tipo": "movie",
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "fecha": "2026-10-22",
+   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+   "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
+  },
+  {
+   "id": 1137888,
+   "tipo": "movie",
+   "titulo": "En busca del saco mágico",
+   "fecha": "2026-12-02",
+   "poster": "/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+   "fondo": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "puntaje": 6.5,
+   "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas."
+  },
+  {
    "id": 1368337,
    "tipo": "movie",
    "titulo": "La Odisea",
    "fecha": "2026-07-15",
    "poster": "/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
-   "fondo": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+   "fondo": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
    "puntaje": 8.0,
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
   },
@@ -274,16 +284,6 @@
    "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrenta"
   },
   {
-   "id": 1137888,
-   "tipo": "movie",
-   "titulo": "En busca del saco mágico",
-   "fecha": "2026-12-02",
-   "poster": "/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-   "fondo": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "puntaje": 6.5,
-   "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas."
-  },
-  {
    "id": 1379537,
    "tipo": "movie",
    "titulo": "The Gallerist",
@@ -294,26 +294,6 @@
    "sinopsis": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama."
   },
   {
-   "id": 1765072,
-   "tipo": "movie",
-   "titulo": "Puedes verlo todo",
-   "fecha": "2026-10-16",
-   "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
-   "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
-  },
-  {
-   "id": 1401586,
-   "tipo": "movie",
-   "titulo": "Sonic 4: La película",
-   "fecha": "2027-03-11",
-   "poster": "/aLoqASeEmDdx8XHXJeWpY5M2ou3.jpg",
-   "fondo": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "Sonic el Erizo, acompañado por una nueva heroína llamada Amy, se enfrenta a un nuevo némesis tecnológico conocido como Metal Sonic."
-  },
-  {
    "id": 858035,
    "tipo": "movie",
    "titulo": "Klara y el Sol",
@@ -322,6 +302,16 @@
    "fondo": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
    "puntaje": 5.9,
    "sinopsis": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto."
+  },
+  {
+   "id": 1625106,
+   "tipo": "movie",
+   "titulo": "Permafrost",
+   "fecha": "2026-12-10",
+   "poster": "/hZOwusCEIrynmSh8gCWxEWTtWv5.jpg",
+   "fondo": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel."
   },
   {
    "id": 1255833,
@@ -344,6 +334,26 @@
    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy."
   },
   {
+   "id": 1402181,
+   "tipo": "movie",
+   "titulo": "La escena del crimen",
+   "fecha": "2026-11-05",
+   "poster": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+   "fondo": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+   "puntaje": 7.6,
+   "sinopsis": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar."
+  },
+  {
+   "id": 1401586,
+   "tipo": "movie",
+   "titulo": "Sonic 4: La película",
+   "fecha": "2027-03-11",
+   "poster": "/aLoqASeEmDdx8XHXJeWpY5M2ou3.jpg",
+   "fondo": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Sonic el Erizo, acompañado por una nueva heroína llamada Amy, se enfrenta a un nuevo némesis tecnológico conocido como Metal Sonic."
+  },
+  {
    "id": 1078446,
    "tipo": "movie",
    "titulo": "Noche de paz 2",
@@ -352,16 +362,6 @@
    "fondo": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
    "puntaje": 6.7,
    "sinopsis": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus."
-  },
-  {
-   "id": 1058424,
-   "tipo": "movie",
-   "titulo": "Hope",
-   "fecha": "2026-07-15",
-   "poster": "/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
-   "fondo": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-   "puntaje": 7.0,
-   "sinopsis": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas."
   },
   {
    "id": 1422041,
@@ -374,14 +374,24 @@
    "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia."
   },
   {
-   "id": 911916,
+   "id": 1765072,
    "tipo": "movie",
-   "titulo": "Spider-Man: Más allá del universo",
-   "fecha": "2027-06-16",
-   "poster": "/dugSuLJimdiiKyPeo3ZjCt4A43g.jpg",
-   "fondo": "/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "La historia continua de Miles Morales y los muchos otros Spider-People de diferentes realidades."
+   "titulo": "Puedes verlo todo",
+   "fecha": "2026-10-16",
+   "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+   "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
+  },
+  {
+   "id": 1248832,
+   "tipo": "movie",
+   "titulo": "Digger",
+   "fecha": "2026-09-28",
+   "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
   },
   {
    "id": 1339713,
@@ -392,16 +402,6 @@
    "fondo": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
    "puntaje": 8.1,
    "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla."
-  },
-  {
-   "id": 1423191,
-   "tipo": "movie",
-   "titulo": "Resident Evil",
-   "fecha": "2026-09-16",
-   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "fondo": "/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
   }
  ],
  "series_hoy": [
@@ -426,16 +426,6 @@
    "sinopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado."
   },
   {
-   "id": 338215,
-   "tipo": "tv",
-   "titulo": "Motín",
-   "fecha": "2026-12-09",
-   "poster": "/yi2ED8VP41XabB860wr4JVXciAc.jpg",
-   "fondo": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-   "puntaje": 6.4,
-   "sinopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres."
-  },
-  {
    "id": 64840,
    "tipo": "tv",
    "titulo": "Señal",
@@ -456,6 +446,16 @@
    "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
   },
   {
+   "id": 338215,
+   "tipo": "tv",
+   "titulo": "Motín",
+   "fecha": "2026-12-09",
+   "poster": "/yi2ED8VP41XabB860wr4JVXciAc.jpg",
+   "fondo": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+   "puntaje": 6.4,
+   "sinopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres."
+  },
+  {
    "id": 331480,
    "tipo": "tv",
    "titulo": "Who the Hell Is Hamish?",
@@ -463,16 +463,6 @@
    "poster": "/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
    "fondo": "/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
    "puntaje": 5.5,
-   "sinopsis": ""
-  },
-  {
-   "id": 310818,
-   "tipo": "tv",
-   "titulo": "云初令",
-   "fecha": "2026-12-09",
-   "poster": "/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
-   "fondo": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
-   "puntaje": 7.0,
    "sinopsis": ""
   },
   {
@@ -486,36 +476,6 @@
    "sinopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York."
   },
   {
-   "id": 259909,
-   "tipo": "tv",
-   "titulo": "Dexter: Resurrección",
-   "fecha": "2025-07-13",
-   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "puntaje": 8.5,
-   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
-  },
-  {
-   "id": 124364,
-   "tipo": "tv",
-   "titulo": "From",
-   "fecha": "2022-02-20",
-   "poster": "/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-   "fondo": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "puntaje": 8.5,
-   "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
-  },
-  {
-   "id": 153312,
-   "tipo": "tv",
-   "titulo": "Tulsa King",
-   "fecha": "2022-11-13",
-   "poster": "/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
-  },
-  {
    "id": 295778,
    "tipo": "tv",
    "titulo": "Scrubs (2026)",
@@ -526,54 +486,14 @@
    "sinopsis": "Los viejos amigos JD y Turk se reúnen por primera vez en mucho tiempo y descubren que la medicina ha cambiado, los internos han cambiado, pero su amistad ha resistido la prueba del tiempo."
   },
   {
-   "id": 291507,
+   "id": 310818,
    "tipo": "tv",
-   "titulo": "El cuerpo",
-   "fecha": "2026-11-11",
-   "poster": "/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-   "fondo": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-   "puntaje": 8.0,
-   "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
-  },
-  {
-   "id": 319022,
-   "tipo": "tv",
-   "titulo": "刺灯",
-   "fecha": "2026-12-10",
-   "poster": "/xY7CKnKoD35Mtu22RBYBvfSALb6.jpg",
-   "fondo": "/bfgW3lVbJ9tbCVLtOXvJDJE45OX.jpg",
-   "puntaje": 0.0,
+   "titulo": "云初令",
+   "fecha": "2026-12-09",
+   "poster": "/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
+   "fondo": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
+   "puntaje": 7.0,
    "sinopsis": ""
-  },
-  {
-   "id": 224377,
-   "tipo": "tv",
-   "titulo": "Harry Potter",
-   "fecha": "2026-12-25",
-   "poster": "/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-   "fondo": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
-  },
-  {
-   "id": 330613,
-   "tipo": "tv",
-   "titulo": "กฎหลังเที่ยงคืน",
-   "fecha": "2026-10-28",
-   "poster": "/kCg4qUkikRPhjutwb3Y4TuGZDrJ.jpg",
-   "fondo": "/VgW1XPEFiwEZgYuR2Wl204DxGL.jpg",
-   "puntaje": 9.0,
-   "sinopsis": ""
-  },
-  {
-   "id": 456,
-   "tipo": "tv",
-   "titulo": "Los Simpson",
-   "fecha": "1989-12-17",
-   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
-   "fondo": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-   "puntaje": 8.0,
-   "sinopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel."
   },
   {
    "id": 256726,
@@ -586,24 +506,104 @@
    "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
   },
   {
-   "id": 171802,
+   "id": 259909,
    "tipo": "tv",
-   "titulo": "Blade Runner 2099",
-   "fecha": "2026-11-24",
-   "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-   "fondo": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-   "puntaje": 6.3,
-   "sinopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad."
+   "titulo": "Dexter: Resurrección",
+   "fecha": "2025-07-13",
+   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "puntaje": 8.5,
+   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
   },
   {
-   "id": 338562,
+   "id": 292741,
    "tipo": "tv",
-   "titulo": "La ley de Alicia",
+   "titulo": "Nocturno",
+   "fecha": "2026-10-29",
+   "poster": "/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+   "fondo": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+   "puntaje": 7.6,
+   "sinopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino."
+  },
+  {
+   "id": 291507,
+   "tipo": "tv",
+   "titulo": "El cuerpo",
    "fecha": "2026-11-11",
-   "poster": "/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg",
-   "fondo": "/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
-   "puntaje": 6.9,
-   "sinopsis": "Alicia retoma la abogacía tras ver que su vida se desmorona, y entonces comprende que, mientras rehace su carrera, se redefine a sí misma."
+   "poster": "/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
+   "fondo": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
+  },
+  {
+   "id": 224377,
+   "tipo": "tv",
+   "titulo": "Harry Potter",
+   "fecha": "2026-12-25",
+   "poster": "/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+   "fondo": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+  },
+  {
+   "id": 343253,
+   "tipo": "tv",
+   "titulo": "Timberlake",
+   "fecha": "2026-12-10",
+   "poster": "/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+   "fondo": "/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Tras 30 años de éxito sin parangón sometido al escrutinio público, Justin Timberlake habla de su vida actual y recuerda los dramas, los titulares y el precio de no parar nunca."
+  },
+  {
+   "id": 153312,
+   "tipo": "tv",
+   "titulo": "Tulsa King",
+   "fecha": "2022-11-13",
+   "poster": "/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
+  },
+  {
+   "id": 124364,
+   "tipo": "tv",
+   "titulo": "From",
+   "fecha": "2022-02-20",
+   "poster": "/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+   "fondo": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "puntaje": 8.5,
+   "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
+  },
+  {
+   "id": 330613,
+   "tipo": "tv",
+   "titulo": "กฎหลังเที่ยงคืน",
+   "fecha": "2026-10-28",
+   "poster": "/kCg4qUkikRPhjutwb3Y4TuGZDrJ.jpg",
+   "fondo": "/VgW1XPEFiwEZgYuR2Wl204DxGL.jpg",
+   "puntaje": 9.0,
+   "sinopsis": ""
+  },
+  {
+   "id": 37854,
+   "tipo": "tv",
+   "titulo": "One Piece",
+   "fecha": "1999-10-20",
+   "poster": "/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+   "fondo": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+   "puntaje": 8.8,
+   "sinopsis": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece."
+  },
+  {
+   "id": 456,
+   "tipo": "tv",
+   "titulo": "Los Simpson",
+   "fecha": "1989-12-17",
+   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+   "fondo": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel."
   }
  ],
  "series_semana": [
@@ -618,16 +618,6 @@
    "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
   },
   {
-   "id": 270596,
-   "tipo": "tv",
-   "titulo": "El asesinato de JonBenét Ramsey",
-   "fecha": "2026-12-10",
-   "poster": "/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
-   "fondo": "/1iXlTdOWpMeCHftkMFwUAG3w02s.jpg",
-   "puntaje": 6.8,
-   "sinopsis": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación."
-  },
-  {
    "id": 258862,
    "tipo": "tv",
    "titulo": "Joya sagrada",
@@ -636,16 +626,6 @@
    "fondo": "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
    "puntaje": 6.3,
    "sinopsis": "En 1258, ante la inminente derrota tras casi 30 años de guerra contra los mongoles, el emperador de Goryeo ordena recuperar la Joya Sagrada de Avalokitesvara. Una unidad de élite parte en busca de esta última esperanza, atravesando tierras desoladas mientras elude a las fuerzas mongolas. Al llegar al continente, se encuentran un Goryeo devastado y pronto los persigue la unidad mongola más letal."
-  },
-  {
-   "id": 107113,
-   "tipo": "tv",
-   "titulo": "Solo asesinatos en el edificio",
-   "fecha": "2021-08-31",
-   "poster": "/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
-   "fondo": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-   "puntaje": 8.4,
-   "sinopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York."
   },
   {
    "id": 259909,
@@ -658,44 +638,24 @@
    "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
   },
   {
-   "id": 171802,
+   "id": 256726,
    "tipo": "tv",
-   "titulo": "Blade Runner 2099",
-   "fecha": "2026-11-24",
-   "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-   "fondo": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-   "puntaje": 6.3,
-   "sinopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad."
+   "titulo": "A paso lento e intenso",
+   "fecha": "2026-12-11",
+   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+   "fondo": "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+   "puntaje": 10.0,
+   "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
   },
   {
-   "id": 336108,
+   "id": 270596,
    "tipo": "tv",
-   "titulo": "Ciberestafadores",
-   "fecha": "2026-12-09",
-   "poster": "/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
-   "fondo": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-   "puntaje": 2.0,
-   "sinopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado."
-  },
-  {
-   "id": 250670,
-   "tipo": "tv",
-   "titulo": "Maxton Hall: Un mundo entre nosotros",
-   "fecha": "2024-05-09",
-   "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-   "fondo": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
-  },
-  {
-   "id": 288672,
-   "tipo": "tv",
-   "titulo": "Orgullo y prejuicio",
-   "fecha": "2026-12-03",
-   "poster": "/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-   "fondo": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-   "puntaje": 5.7,
-   "sinopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy."
+   "titulo": "El asesinato de JonBenét Ramsey",
+   "fecha": "2026-12-10",
+   "poster": "/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+   "fondo": "/1iXlTdOWpMeCHftkMFwUAG3w02s.jpg",
+   "puntaje": 6.8,
+   "sinopsis": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación."
   },
   {
    "id": 291507,
@@ -708,14 +668,34 @@
    "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
   },
   {
-   "id": 153312,
+   "id": 107113,
    "tipo": "tv",
-   "titulo": "Tulsa King",
-   "fecha": "2022-11-13",
-   "poster": "/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "titulo": "Solo asesinatos en el edificio",
+   "fecha": "2021-08-31",
+   "poster": "/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
+   "fondo": "/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+   "puntaje": 8.4,
+   "sinopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York."
+  },
+  {
+   "id": 250670,
+   "tipo": "tv",
+   "titulo": "Maxton Hall: Un mundo entre nosotros",
+   "fecha": "2024-05-09",
+   "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+   "fondo": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
    "puntaje": 8.3,
-   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
+   "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
+  },
+  {
+   "id": 254630,
+   "tipo": "tv",
+   "titulo": "12 12 12",
+   "fecha": "2026-11-12",
+   "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+   "fondo": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+   "puntaje": 6.1,
+   "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
   },
   {
    "id": 224377,
@@ -728,34 +708,24 @@
    "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
   },
   {
-   "id": 310818,
-   "tipo": "tv",
-   "titulo": "云初令",
-   "fecha": "2026-12-09",
-   "poster": "/c3vQmkd9ZI2zunuZVwTau82Qtxs.jpg",
-   "fondo": "/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
-   "puntaje": 7.0,
-   "sinopsis": ""
-  },
-  {
-   "id": 84773,
-   "tipo": "tv",
-   "titulo": "El Señor de los Anillos: Los Anillos de Poder",
-   "fecha": "2022-09-01",
-   "poster": "/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-   "fondo": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-   "puntaje": 7.2,
-   "sinopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición."
-  },
-  {
    "id": 292741,
    "tipo": "tv",
    "titulo": "Nocturno",
    "fecha": "2026-10-29",
    "poster": "/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
    "fondo": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-   "puntaje": 7.5,
+   "puntaje": 7.6,
    "sinopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino."
+  },
+  {
+   "id": 153312,
+   "tipo": "tv",
+   "titulo": "Tulsa King",
+   "fecha": "2022-11-13",
+   "poster": "/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
   },
   {
    "id": 294607,
@@ -768,36 +738,6 @@
    "sinopsis": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial."
   },
   {
-   "id": 124364,
-   "tipo": "tv",
-   "titulo": "From",
-   "fecha": "2022-02-20",
-   "poster": "/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-   "fondo": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "puntaje": 8.5,
-   "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
-  },
-  {
-   "id": 213375,
-   "tipo": "tv",
-   "titulo": "VisionQuest",
-   "fecha": "2026-10-13",
-   "poster": "/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-   "fondo": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio q"
-  },
-  {
-   "id": 338215,
-   "tipo": "tv",
-   "titulo": "Motín",
-   "fecha": "2026-12-09",
-   "poster": "/yi2ED8VP41XabB860wr4JVXciAc.jpg",
-   "fondo": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-   "puntaje": 6.4,
-   "sinopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres."
-  },
-  {
    "id": 302987,
    "tipo": "tv",
    "titulo": "El Don",
@@ -806,6 +746,66 @@
    "fondo": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
    "puntaje": 6.0,
    "sinopsis": "¿Qué puede llevar a la gloria a un equipo de béisbol de instituto en apuros?\n\nUn entrenador con el don de ver el potencial de cada jugador como si fuera un cromo."
+  },
+  {
+   "id": 37854,
+   "tipo": "tv",
+   "titulo": "One Piece",
+   "fecha": "1999-10-20",
+   "poster": "/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+   "fondo": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
+   "puntaje": 8.8,
+   "sinopsis": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece."
+  },
+  {
+   "id": 171802,
+   "tipo": "tv",
+   "titulo": "Blade Runner 2099",
+   "fecha": "2026-11-24",
+   "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+   "fondo": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+   "puntaje": 6.3,
+   "sinopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad."
+  },
+  {
+   "id": 103540,
+   "tipo": "tv",
+   "titulo": "Percy Jackson y los dioses del Olimpo",
+   "fecha": "2023-12-19",
+   "poster": "/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+   "fondo": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino."
+  },
+  {
+   "id": 84773,
+   "tipo": "tv",
+   "titulo": "El Señor de los Anillos: Los Anillos de Poder",
+   "fecha": "2022-09-01",
+   "poster": "/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+   "fondo": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+   "puntaje": 7.2,
+   "sinopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición."
+  },
+  {
+   "id": 336108,
+   "tipo": "tv",
+   "titulo": "Ciberestafadores",
+   "fecha": "2026-12-09",
+   "poster": "/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
+   "fondo": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+   "puntaje": 2.0,
+   "sinopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado."
+  },
+  {
+   "id": 288672,
+   "tipo": "tv",
+   "titulo": "Orgullo y prejuicio",
+   "fecha": "2026-12-03",
+   "poster": "/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+   "fondo": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+   "puntaje": 5.7,
+   "sinopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy."
   }
  ],
  "hoy": [
@@ -816,7 +816,7 @@
    "fecha": "2026-12-15",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "puntaje": 8.3,
+   "puntaje": 7.9,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha."
   },
   {
@@ -826,8 +826,18 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 5.4,
+   "puntaje": 5.2,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
+  },
+  {
+   "id": 1625106,
+   "tipo": "movie",
+   "titulo": "Permafrost",
+   "fecha": "2026-12-10",
+   "poster": "/hZOwusCEIrynmSh8gCWxEWTtWv5.jpg",
+   "fondo": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel."
   },
   {
    "id": 270596,
@@ -850,16 +860,6 @@
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo."
   },
   {
-   "id": 791523,
-   "tipo": "movie",
-   "titulo": "Wildwood: El Bosque Salvaje",
-   "fecha": "2026-10-22",
-   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
-   "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
-  },
-  {
    "id": 1437511,
    "tipo": "movie",
    "titulo": "Cómo robar un banco",
@@ -870,14 +870,14 @@
    "sinopsis": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales."
   },
   {
-   "id": 1625106,
+   "id": 791523,
    "tipo": "movie",
-   "titulo": "Permafrost",
-   "fecha": "2026-12-10",
-   "poster": "/hZOwusCEIrynmSh8gCWxEWTtWv5.jpg",
-   "fondo": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-   "puntaje": 6.0,
-   "sinopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel."
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "fecha": "2026-10-22",
+   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+   "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
   },
   {
    "id": 1401586,
@@ -888,6 +888,16 @@
    "fondo": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
    "puntaje": 0.0,
    "sinopsis": "Sonic el Erizo, acompañado por una nueva heroína llamada Amy, se enfrenta a un nuevo némesis tecnológico conocido como Metal Sonic."
+  },
+  {
+   "id": 858035,
+   "tipo": "movie",
+   "titulo": "Klara y el Sol",
+   "fecha": "2026-10-21",
+   "poster": "/3SqUP1VhwQJXMokXn346cR8Wi0a.jpg",
+   "fondo": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+   "puntaje": 5.9,
+   "sinopsis": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto."
   },
   {
    "id": 969681,
@@ -910,24 +920,24 @@
    "sinopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado."
   },
   {
+   "id": 1248832,
+   "tipo": "movie",
+   "titulo": "Digger",
+   "fecha": "2026-09-28",
+   "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
+  },
+  {
    "id": 1368337,
    "tipo": "movie",
    "titulo": "La Odisea",
    "fecha": "2026-07-15",
    "poster": "/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
-   "fondo": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+   "fondo": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
    "puntaje": 8.0,
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
-  },
-  {
-   "id": 858035,
-   "tipo": "movie",
-   "titulo": "Klara y el Sol",
-   "fecha": "2026-10-21",
-   "poster": "/3SqUP1VhwQJXMokXn346cR8Wi0a.jpg",
-   "fondo": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-   "puntaje": 5.9,
-   "sinopsis": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto."
   },
   {
    "id": 64840,
@@ -950,16 +960,6 @@
    "sinopsis": "La segunda adaptación de acción real de la trilogía animada. Argumento por anunciar."
   },
   {
-   "id": 1248832,
-   "tipo": "movie",
-   "titulo": "Digger",
-   "fecha": "2026-09-28",
-   "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
-  },
-  {
    "id": 250670,
    "tipo": "tv",
    "titulo": "Maxton Hall: Un mundo entre nosotros",
@@ -970,24 +970,24 @@
    "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
   },
   {
+   "id": 1137888,
+   "tipo": "movie",
+   "titulo": "En busca del saco mágico",
+   "fecha": "2026-12-02",
+   "poster": "/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+   "fondo": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+   "puntaje": 6.5,
+   "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas."
+  },
+  {
    "id": 338215,
    "tipo": "tv",
    "titulo": "Motín",
    "fecha": "2026-12-09",
    "poster": "/yi2ED8VP41XabB860wr4JVXciAc.jpg",
    "fondo": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-   "puntaje": 6.4,
+   "puntaje": 6.9,
    "sinopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres."
-  },
-  {
-   "id": 1765072,
-   "tipo": "movie",
-   "titulo": "Puedes verlo todo",
-   "fecha": "2026-10-16",
-   "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
-   "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
   },
   {
    "id": 331480,
@@ -1000,14 +1000,14 @@
    "sinopsis": ""
   },
   {
-   "id": 1137888,
-   "tipo": "movie",
-   "titulo": "En busca del saco mágico",
-   "fecha": "2026-12-02",
-   "poster": "/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-   "fondo": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-   "puntaje": 6.5,
-   "sinopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas."
+   "id": 256726,
+   "tipo": "tv",
+   "titulo": "A paso lento e intenso",
+   "fecha": "2026-12-11",
+   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+   "fondo": "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+   "puntaje": 10.0,
+   "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
   }
  ]
 }
