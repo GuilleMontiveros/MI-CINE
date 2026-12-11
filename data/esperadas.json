@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T14:27:07.359887+00:00",
+ "actualizado": "2026-12-11T05:58:53.202156+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -756,8 +756,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Valerie Faris",
-    "Jonathan Dayton"
+    "Jonathan Dayton",
+    "Valerie Faris"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -6459,8 +6459,8 @@
    },
    "link": "https://www.themoviedb.org/movie/77338-intouchables/watch?locale=AR",
    "director": [
-    "Olivier Nakache",
-    "Éric Toledano"
+    "Éric Toledano",
+    "Olivier Nakache"
    ],
    "reparto": [
     "François Cluzet",
@@ -9935,8 +9935,8 @@
    },
    "link": "https://www.themoviedb.org/movie/872-singin-in-the-rain/watch?locale=AR",
    "director": [
-    "Gene Kelly",
-    "Stanley Donen"
+    "Stanley Donen",
+    "Gene Kelly"
    ],
    "reparto": [
     "Gene Kelly",
@@ -17921,7 +17921,6 @@
      "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
-     "Philo",
      "Paramount+ Amazon Channel",
      "YouTube TV"
     ],
@@ -19869,9 +19868,8 @@
    "lema": "No temas a la oscuridad. Abrázala.",
    "duracion": 120,
    "generos": [
-    "Terror",
-    "Drama",
-    "Misterio"
+    "Fantasía",
+    "Terror"
    ],
    "agregada": "2026-06-30",
    "hd_desde": null,
@@ -21209,7 +21207,7 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jim Abrahams",
+    "Jerry Zucker",
     "David Zucker"
    ],
    "reparto": [
@@ -21376,7 +21374,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 4.1,
+   "puntaje": 5.7,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,
@@ -25839,8 +25837,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -26669,7 +26667,7 @@
    "tipo": "movie",
    "titulo": "Wildwood: El Bosque Salvaje",
    "fecha": "2026-10-22",
-   "poster": "/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
    "fondo": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
    "puntaje": 8.3,
    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
@@ -27084,10 +27082,10 @@
    "id": 1003596,
    "tipo": "movie",
    "titulo": "Vengadores: Doomsday",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-15",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "fondo": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-   "puntaje": 0.0,
+   "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "puntaje": 8.8,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
    "motivo": null,
