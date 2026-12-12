@@ -428,7 +428,7 @@
    "fecha": "2026-12-10",
    "poster": "/heJUue5EBWExxsLs2q37RNent8f.jpg",
    "fondo": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-   "puntaje": 6.9,
+   "puntaje": 6.1,
    "sinopsis": "Cuando Mona Friedman consigue un papel menor en un pequeño teatro comunitario, se transforma de una ama de casa tímida y discreta en una actriz entregada al método, dispuesta a todo para proteger la integridad artística de su papel secundario, incluso si eso implica librar una guerra contra el director autoritario de la obra.",
    "hd": false,
    "motivo": null,
@@ -585,8 +585,8 @@
    "fondo": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
    "puntaje": 5.0,
    "sinopsis": "Amy es una trabajadora social entregada que pone el corazón y el alma en su labor de cuidar a quienes lo necesitan. Sin embargo, en casa se enfrenta a nuevos desafíos cuando su querido padre empieza a mostrar los primeros signos de demencia, obligándola a ella y a su madre a aceptar su nueva realidad. En medio de todo esto, Amy encuentra consuelo, perspectiva y muchas risas compartiendo una copa de vino con Rosie, su amiga de toda la vida; la calidez y el ingenio de Rosie se convierten en un apoyo fundamental mientras ambas transitan por los cambios propios de la llegada a la mediana edad.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "En digital en EE.UU. (Fandango At Home)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -594,7 +594,11 @@
    "cine_ar": null,
    "cine_us": "2026-12-11",
    "plataformas": {},
-   "plataformas_us": {},
+   "plataformas_us": {
+    "buy": [
+     "Fandango At Home"
+    ]
+   },
    "link": null,
    "director": [
     "Mike Leigh"
