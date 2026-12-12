@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:00:44.346901+00:00",
+ "actualizado": "2026-12-12T05:56:44.786147+00:00",
  "series": [
   {
    "id": 308007,
@@ -8,7 +8,7 @@
    "fecha": "2026-11-19",
    "poster": "/iRFLTlydFocAEWN2yIoBWGTXyFe.jpg",
    "fondo": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-   "puntaje": 6.4,
+   "puntaje": 6.3,
    "sinopsis": "Jóvenes, idealistas y, de repente, multimillonarios. Intentaron hacer el bien, pero sacaron lo peor el uno del otro. Una historia de amor tóxico inspirada en un fraude real.",
    "director": [
     "Graham Moore"
@@ -73,13 +73,6 @@
    "estado": "Returning Series",
    "proximos": [
     {
-     "id": 7928207,
-     "fecha": "2026-12-11",
-     "t": 1,
-     "e": 10,
-     "nombre": "Episodio 10"
-    },
-    {
      "id": 7928209,
      "fecha": "2026-12-18",
      "t": 1,
@@ -96,18 +89,18 @@
    ],
    "temporadas": 1,
    "ultimo": {
-    "id": 7928205,
-    "fecha": "2026-12-04",
-    "t": 1,
-    "e": 9,
-    "nombre": "Cómo matar a un rival"
-   },
-   "proximo": {
     "id": 7928207,
     "fecha": "2026-12-11",
     "t": 1,
     "e": 10,
     "nombre": "Episodio 10"
+   },
+   "proximo": {
+    "id": 7928209,
+    "fecha": "2026-12-18",
+    "t": 1,
+    "e": 11,
+    "nombre": "Episodio 11"
    },
    "plataformas": {
     "flatrate": [
@@ -119,7 +112,7 @@
    "manual": true,
    "progreso": null,
    "prioridad": false,
-   "resumen": "Próximo: T1 E10"
+   "resumen": "Próximo: T1 E11"
   },
   {
    "id": 207347,

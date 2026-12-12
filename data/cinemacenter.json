@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:00:44.346132+00:00",
+ "actualizado": "2026-12-12T05:56:44.785580+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
@@ -80,9 +80,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "17:00"
-      ],
       "2026-12-12": [
        "17:00"
       ],
@@ -117,9 +114,6 @@
       "2026-12-16": [
        "16:30"
       ],
-      "2026-12-11": [
-       "16:10"
-      ],
       "2026-12-12": [
        "16:10"
       ],
@@ -134,9 +128,6 @@
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-11": [
-       "21:20"
-      ],
       "2026-12-12": [
        "21:20"
       ],
@@ -165,9 +156,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "20:30"
-      ],
       "2026-12-12": [
        "20:30"
       ],
@@ -196,9 +184,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "19:30"
-      ],
       "2026-12-12": [
        "19:30"
       ],
@@ -230,9 +215,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "17:20"
-      ],
       "2026-12-12": [
        "17:20"
       ],
@@ -264,9 +246,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "21:50"
-      ],
       "2026-12-12": [
        "21:50"
       ],
@@ -295,9 +274,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "18:40"
-      ],
       "2026-12-12": [
        "18:40"
       ],
@@ -334,9 +310,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-11": [
-       "22:00"
-      ],
       "2026-12-12": [
        "22:00"
       ],
@@ -362,9 +335,6 @@
     {
      "formato": "",
      "dias": {
-      "2026-12-11": [
-       "23:00"
-      ],
       "2026-12-12": [
        "23:00"
       ],
@@ -547,6 +517,12 @@
    "fondo": "/e0pOcLgfYVDfeGDB1oEv8JUlc41.jpg",
    "sinopsis": "Hace trece años, la detective de la ciudad de Nueva York Julie Miller puso fin al reinado de terror del asesino en serie satánico conocido como «Padre Sunday». El caso la convirtió en una heroína y, desde entonces, ella se ha volcado por completo en su trabajo. Ahora, un nuevo asesino escribe su nombre con la sangre de un monaguillo en las paredes de la cripta de una iglesia, arrastrándola de vuelta a la oscuridad que ella creía haber enterrado junto a él.",
    "fecha": "2027-03-10",
+   "mia": false
+  },
+  {
+   "titulo": "The Chosen: La Crucifixion",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3709_img2.jpg",
+   "genero": "Drama",
    "mia": false
   }
  ]

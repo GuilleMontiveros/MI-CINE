@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:00:38.894443+00:00",
+ "actualizado": "2026-12-12T05:56:37.002704+00:00",
  "play": {
   "desde": "10/12",
   "hasta": "16/12",
@@ -296,7 +296,7 @@
     "mia": false
    },
    {
-    "titulo": "Los Juesgo Del Hambre: Amanecer En La Cosecha",
+    "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
     "clasif": "R-13",
     "minutos": 158,
     "funciones": [
@@ -317,6 +317,11 @@
     ],
     "nota": null,
     "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9512060181d50295a419200939967a0b.webp",
+    "id": 1300968,
+    "poster": "/nijGyrqQbDhSGss4uugQokvBAsG.jpg",
+    "fondo": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la siega de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+    "fecha": "2026-11-18",
     "mia": false
    }
   ]
