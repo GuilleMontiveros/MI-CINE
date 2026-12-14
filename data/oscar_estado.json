@@ -8,7 +8,7 @@
    "titulo": "La Odisea",
    "fecha": "2026-07-15",
    "poster": "/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
-   "fondo": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+   "fondo": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
    "puntaje": 8.0,
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
    "hd": true,
@@ -293,6 +293,9 @@
    "cine_ar": "2026-08-06",
    "cine_us": "2026-06-26",
    "plataformas": {
+    "flatrate": [
+     "Amazon Prime Video"
+    ],
     "rent": [
      "Apple TV Store",
      "Amazon Video"
@@ -386,7 +389,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 5.2,
+   "puntaje": 5.7,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,
@@ -428,7 +431,7 @@
    "fecha": "2026-12-10",
    "poster": "/heJUue5EBWExxsLs2q37RNent8f.jpg",
    "fondo": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-   "puntaje": 6.1,
+   "puntaje": 6.6,
    "sinopsis": "Cuando Mona Friedman consigue un papel menor en un pequeño teatro comunitario, se transforma de una ama de casa tímida y discreta en una actriz entregada al método, dispuesta a todo para proteger la integridad artística de su papel secundario, incluso si eso implica librar una guerra contra el director autoritario de la obra.",
    "hd": false,
    "motivo": null,
@@ -505,7 +508,7 @@
    "titulo": "Club Kid",
    "fecha": "2026-11-04",
    "poster": "/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "fondo": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+   "fondo": "/megaft44gjiiDm7KD074VsjXY4Q.jpg",
    "puntaje": 7.9,
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
    "hd": false,
@@ -622,7 +625,7 @@
   {
    "id": 1401459,
    "tipo": "movie",
-   "titulo": "Fiordo",
+   "titulo": "Fjord",
    "fecha": "2026-06-13",
    "poster": "/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
    "fondo": "/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
