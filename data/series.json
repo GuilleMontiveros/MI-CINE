@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T03:53:38.234264+00:00",
+ "actualizado": "2026-12-14T14:02:27.160854+00:00",
  "series": [
   {
    "id": 308007,
@@ -155,18 +155,18 @@
    ],
    "temporadas": 1,
    "ultimo": {
-    "id": 7906181,
-    "fecha": "2026-12-06",
-    "t": 1,
-    "e": 34,
-    "nombre": "Mantengámoslo en secreto"
-   },
-   "proximo": {
     "id": 7906182,
     "fecha": "2026-12-13",
     "t": 1,
     "e": 35,
     "nombre": "Episodio 35"
+   },
+   "proximo": {
+    "id": 7906184,
+    "fecha": "2026-12-20",
+    "t": 1,
+    "e": 36,
+    "nombre": "Episodio 36"
    },
    "plataformas": {
     "flatrate": [
@@ -177,7 +177,7 @@
    "manual": true,
    "progreso": null,
    "prioridad": false,
-   "resumen": "Próximo: T1 E35"
+   "resumen": "Próximo: T1 E36"
   },
   {
    "id": 105248,
