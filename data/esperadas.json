@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T10:08:53.321589+00:00",
+ "actualizado": "2026-12-15T19:30:53.181609+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -755,8 +755,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Jonathan Dayton",
-    "Valerie Faris"
+    "Valerie Faris",
+    "Jonathan Dayton"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -12763,7 +12763,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
      "YouTube TV",
      "HBO Max",
@@ -15592,8 +15591,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Masayuki",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -17213,14 +17212,12 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Netflix",
      "fuboTV",
      "Philo",
      "AMC Plus Apple TV channel",
      "AMC+ Amazon Channel",
      "AMC+",
-     "YouTube TV",
-     "Netflix Standard with Ads"
+     "YouTube TV"
     ],
     "rent": [
      "Amazon Video",
@@ -18574,8 +18571,8 @@
    },
    "link": null,
    "director": [
-    "Michael Powell",
-    "Emeric Pressburger"
+    "Emeric Pressburger",
+    "Michael Powell"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -19620,8 +19617,7 @@
      "JustWatch TV Store",
      "Google Play Movies",
      "YouTube",
-     "Fandango At Home",
-     "Plex"
+     "Fandango At Home"
     ],
     "buy": [
      "Amazon Video",
@@ -21220,7 +21216,7 @@
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
     "Jim Abrahams",
-    "Jerry Zucker"
+    "David Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21386,7 +21382,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 5.4,
+   "puntaje": 5.8,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,
@@ -25625,7 +25621,6 @@
      "fuboTV",
      "MGM+ Amazon Channel",
      "Philo",
-     "MGM Plus Roku Premium Channel",
      "MGM Plus",
      "Amazon Prime Video with Ads"
     ],
@@ -26037,14 +26032,21 @@
    "puntaje": 6.2,
    "sinopsis": "Agustina encontró las cintas de video que su padre Jaime grabó antes del accidente que le quitó la vida. Los secretos familiares que su historia y la de Jaime la empujarán a involucrarse en una búsqueda que revelará una historia marcada la sexualidad y el activismo político.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (GuideDoc, DocAlliance Films, DocAlliance Films)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": null,
-   "plataformas": {},
+   "plataformas": {
+    "flatrate": [
+     "DocAlliance Films"
+    ],
+    "rent": [
+     "DocAlliance Films"
+    ]
+   },
    "plataformas_us": {
     "flatrate": [
      "GuideDoc",
@@ -26054,7 +26056,7 @@
      "DocAlliance Films"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/518776-el-silencio-es-un-cuerpo-que-cae/watch?locale=AR",
    "director": [
     "Agustina Comedi"
    ],
@@ -26651,8 +26653,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Vincent Paronnaud",
-    "Marjane Satrapi"
+    "Marjane Satrapi",
+    "Vincent Paronnaud"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -27094,10 +27096,10 @@
    "id": 1003596,
    "tipo": "movie",
    "titulo": "Vengadores: Doomsday",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "fondo": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.4,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
    "motivo": null,
@@ -27105,7 +27107,7 @@
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
-   "cine_ar": "2026-12-15",
+   "cine_ar": "2026-12-16",
    "cine_us": "2026-12-18",
    "plataformas": {},
    "plataformas_us": {},

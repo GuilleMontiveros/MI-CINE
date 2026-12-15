@@ -2305,5 +2305,12 @@
   "sinopsis": "Ahora, convertido en un hombre buscado por la justicia, el exasesino del gobierno Adam Clay continúa su venganza contra quienes le hicieron daño.",
   "fecha": "2027-01-13"
  },
- "carte|The Chosen: La Crucifixion": null
+ "carte|The Chosen: La Crucifixion": null,
+ "carte|El Tiempo Que Nos Queda": {
+  "id": 1550223,
+  "poster": "/vuACwlwsDzsm55QFkN2fmFcx8y3.jpg",
+  "fondo": "/OCNoxTB6sqZXmiazkZYyUA6Iz7.jpg",
+  "sinopsis": "Tras una serie de muertes, una mujer mayor rememora su romance con un amante misterioso y atemporal mientras un inspector está cada vez más cerca de descubrir su oscuro secreto.",
+  "fecha": "2025-10-15"
+ }
 }

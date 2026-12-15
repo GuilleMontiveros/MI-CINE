@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T10:08:53.320114+00:00",
+ "actualizado": "2026-12-15T19:30:53.179947+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
@@ -172,7 +172,7 @@
      "formato": "2d cast",
      "dias": {
       "2026-12-15": [
-       "18:10"
+       "17:20"
       ],
       "2026-12-16": [
        "18:50"
@@ -346,6 +346,17 @@
    "fondo": "/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
    "sinopsis": "Una alocada aventura repleta de dinosaurios y lava lleva a Manny, Sid, Diego, Ellie, Buck, al obsesionado con las bellotas Scrat —acompañado esta vez por el bebé Scrat y el enorme Scrat jurásico— y al resto de la manada a visitar rincones nunca antes vistos del traicionero Mundo Perdido.",
    "fecha": "2027-01-28",
+   "mia": false
+  },
+  {
+   "titulo": "El Tiempo Que Nos Queda",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3711_img2.jpg",
+   "genero": "Drama",
+   "id": 1550223,
+   "poster": "/vuACwlwsDzsm55QFkN2fmFcx8y3.jpg",
+   "fondo": "/OCNoxTB6sqZXmiazkZYyUA6Iz7.jpg",
+   "sinopsis": "Tras una serie de muertes, una mujer mayor rememora su romance con un amante misterioso y atemporal mientras un inspector está cada vez más cerca de descubrir su oscuro secreto.",
+   "fecha": "2025-10-15",
    "mia": false
   },
   {
