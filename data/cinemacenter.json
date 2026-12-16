@@ -1,9 +1,17 @@
 {
- "actualizado": "2026-12-16T08:41:55.688285+00:00",
+ "actualizado": "2026-12-16T21:11:17.688272+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
    "funciones": [
+    {
+     "formato": "2d cast",
+     "dias": {
+      "2026-12-16": [
+       "22:20"
+      ]
+     }
+    },
     {
      "formato": "2d sub",
      "dias": {
@@ -27,9 +35,9 @@
      "formato": "2d cast",
      "dias": {
       "2026-12-16": [
-       "15:00",
        "16:00",
-       "17:30"
+       "17:30",
+       "18:20"
       ]
      }
     },
@@ -74,25 +82,6 @@
    "fondo": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la siega de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
    "fecha": "2026-11-18",
-   "mia": false
-  },
-  {
-   "titulo": "La Nueva Focker",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-16": [
-       "22:10"
-      ]
-     }
-    }
-   ],
-   "id": 1400336,
-   "poster": "/iU2XxFhMxC5Z2gOPASkRmtuDjJQ.jpg",
-   "fondo": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-   "sinopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-   "fecha": "2026-11-21",
    "mia": false
   },
   {
@@ -180,6 +169,12 @@
    "fondo": "/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
    "sinopsis": "Ahora, convertido en un hombre buscado por la justicia, el exasesino del gobierno Adam Clay continúa su venganza contra quienes le hicieron daño.",
    "fecha": "2027-01-13",
+   "mia": false
+  },
+  {
+   "titulo": "Río: No Escucharán Tus Gritos",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3712_img2.jpg",
+   "genero": "Terror",
    "mia": false
   },
   {
@@ -285,6 +280,94 @@
    "titulo": "The Chosen: La Crucifixion",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3709_img2.jpg",
    "genero": "Drama",
+   "mia": false
+  },
+  {
+   "titulo": "Sonic 4: La Pelicula",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3714_img2.jpg",
+   "genero": "Ciencia Ficción",
+   "id": 1401586,
+   "poster": "/aLoqASeEmDdx8XHXJeWpY5M2ou3.jpg",
+   "fondo": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+   "sinopsis": "Sonic el Erizo, acompañado por una nueva heroína llamada Amy, se enfrenta a un nuevo némesis tecnológico conocido como Metal Sonic.",
+   "fecha": "2027-03-11",
+   "mia": false
+  },
+  {
+   "titulo": "Godzilla Y Kong: Supernova",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3713_img2.jpg",
+   "genero": "Ciencia Ficción",
+   "id": 1288438,
+   "poster": "/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+   "fondo": "/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
+   "sinopsis": "Cuando una fuerza cósmica cataclísmica despierta para drenar la energía del núcleo del planeta, la frágil paz de la Tierra se hace añicos. Godzilla y Kong deben navegar por un nuevo paisaje peligroso para sobrevivir a una pesadilla cósmica.",
+   "fecha": "2027-03-24",
+   "mia": false
+  },
+  {
+   "titulo": "Pánico Controlado",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3716_img2.jpg",
+   "genero": "Thriller",
+   "id": 1397972,
+   "poster": "/exbodr3LyqFahihI2r2PeaITHhb.jpg",
+   "fondo": "/6a0iDH5kuGyY6LtpFdotiWzChnf.jpg",
+   "sinopsis": "",
+   "fecha": "2027-04-07",
+   "mia": false
+  },
+  {
+   "titulo": "Conectados",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3715_img2.jpg",
+   "genero": "Animación",
+   "id": 501929,
+   "poster": "/w1eq7A9NArBbwZP9YYVJEZ2pvY.jpg",
+   "fondo": "/vsZLf5uog08pAnfsMuDWrsLWUUF.jpg",
+   "sinopsis": "Cuando Katie es aceptada en la escuela de cine de sus sueños, su familia entera decide acompañarla. Su viaje es interrumpido por una revolución tecnológica.",
+   "fecha": "2021-04-22",
+   "mia": false
+  },
+  {
+   "titulo": "Star Wars: Starfighter",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3702_img2.jpg",
+   "genero": "Ciencia Ficción",
+   "id": 1417668,
+   "poster": "/1YgSWj8f6URLs3gcAV1ThmvHMgt.jpg",
+   "fondo": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
+   "sinopsis": "Kade Auberon, un tipo cínico y solitario, se enfrenta a su pasado y se ve arrastrado a una peligrosa aventura por toda la galaxia que lo llevará a encontrarse cara a cara con su destino.",
+   "fecha": "2027-05-26",
+   "mia": false
+  },
+  {
+   "titulo": "Cómo Entrenar A Tu Dragón 2",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3718_img2.jpg",
+   "genero": "Familiar",
+   "id": 82702,
+   "poster": "/bXcRw7FL8QzUZOvY2fZdwDv5ymQ.jpg",
+   "fondo": "/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
+   "sinopsis": "Han pasado cinco años desde que Hipo empezó a entrenar a su dragón, rompiendo la tradición vikinga de cazarlos. Astrid y el resto de la pandilla han conseguido difundir en la isla un nuevo deporte: las carreras de dragones. Mientras realizan una carrera, atraviesan los cielos llegando a territorios inhóspitos, donde nadie antes ha estado. Durante un viaje descubren una cueva cubierta de hielo que resulta ser el refugio de cientos de dragones salvajes, a los que cuida un misterioso guardián. Hipo y los suyos se unen al guardián para proteger a los dragones de las fuerzas malignas que quieren ac",
+   "fecha": "2014-06-05",
+   "mia": false
+  },
+  {
+   "titulo": "Spiderman: Más Allá Del Spider-Verso",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3706_img2.jpg",
+   "genero": "Acción",
+   "id": 911916,
+   "poster": "/dugSuLJimdiiKyPeo3ZjCt4A43g.jpg",
+   "fondo": "/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+   "sinopsis": "La historia continua de Miles Morales y los muchos otros Spider-People de diferentes realidades.",
+   "fecha": "2027-06-16",
+   "mia": true
+  },
+  {
+   "titulo": "Bluey: La Pelicula",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3717_img2.jpg",
+   "genero": "Animación",
+   "id": 1403836,
+   "poster": "/eT4IYvk55KUbc61Ku3rsFxrSFKP.jpg",
+   "fondo": "/jUpYhGiBcFEEa9gCALfACW9fkHk.jpg",
+   "sinopsis": "¡Hurra! Bluey, la película llega a la gran pantalla el 6 de agosto de 2027. La película de animación digital se basa en la entrañable serie sobre Bluey, una perrita pastora australiana incombustible que vive con sus padres y con su hermana pequeña, Bingo. La historia transcurre en un día lleno de acción en el que una gran sorpresa les cambia la vida a Bluey y a su familia.",
+   "fecha": "2027-08-04",
    "mia": false
   }
  ]
