@@ -1,26 +1,12 @@
 {
- "actualizado": "2026-12-15T19:30:53.179947+00:00",
+ "actualizado": "2026-12-16T06:00:37.703528+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
    "funciones": [
     {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-15": [
-       "17:10"
-      ],
-      "2026-12-16": [
-       "22:20"
-      ]
-     }
-    },
-    {
      "formato": "2d sub",
      "dias": {
-      "2026-12-15": [
-       "20:30"
-      ],
       "2026-12-16": [
        "19:00"
       ]
@@ -40,10 +26,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-15": [
-       "00:00",
-       "00:10"
-      ],
       "2026-12-16": [
        "15:00",
        "16:00",
@@ -76,43 +58,13 @@
    "mia": true
   },
   {
-   "titulo": "El Gato Con Sombrero",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-15": [
-       "17:00"
-      ]
-     }
-    }
-   ],
-   "id": 1117898,
-   "poster": "/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-   "fondo": "/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-   "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-   "fecha": "2026-10-31",
-   "mia": false
-  },
-  {
    "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
    "funciones": [
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-15": [
-       "16:10"
-      ],
       "2026-12-16": [
        "16:30"
-      ]
-     }
-    },
-    {
-     "formato": "2d sub",
-     "dias": {
-      "2026-12-15": [
-       "21:20"
       ]
      }
     }
@@ -125,33 +77,11 @@
    "mia": false
   },
   {
-   "titulo": "El Agua Nunca Dolió",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-15": [
-       "20:20"
-      ]
-     }
-    }
-   ],
-   "id": 1526844,
-   "poster": "/u7pVncqI37dgP6UYzOiE6spekLI.jpg",
-   "fondo": "/6ckXqK1aGe8XEhQu0n0P5gKMeJK.jpg",
-   "sinopsis": "El agua nunca dolió cuenta la historia de Juana, una niña de 9 años que, tras haber sufrido un grave accidente, es intervenida quirúrgicamente sin su consentimiento. Perdiendo la posibilidad de caminar, Juana comienza una búsqueda por recuperar su autonomía, encontrando en el agua un medio para salir adelante.",
-   "fecha": "2026-11-12",
-   "mia": true
-  },
-  {
    "titulo": "La Nueva Focker",
    "funciones": [
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-15": [
-       "19:30"
-      ],
       "2026-12-16": [
        "22:10"
       ]
@@ -171,9 +101,6 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-15": [
-       "17:20"
-      ],
       "2026-12-16": [
        "18:50"
       ]
@@ -185,77 +112,6 @@
    "fondo": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
    "sinopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
    "fecha": "2026-11-25",
-   "mia": false
-  },
-  {
-   "titulo": "Spider-Man: Un (Nuevo) Nuevo Día",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-15": [
-       "21:50"
-      ]
-     }
-    }
-   ],
-   "id": 969681,
-   "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-   "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-   "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrenta",
-   "fecha": "2026-07-29",
-   "mia": false
-  },
-  {
-   "titulo": "Shaun El Cordero: El Monstruo De Mossy Bottom",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-15": [
-       "18:30"
-      ]
-     }
-    }
-   ],
-   "id": 1477104,
-   "poster": "/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-   "fondo": "/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
-   "sinopsis": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
-   "fecha": "2026-09-17",
-   "mia": false
-  },
-  {
-   "titulo": "Realmente Amor",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-15": [
-       "22:00"
-      ]
-     }
-    }
-   ],
-   "id": 508,
-   "poster": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-   "fondo": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-   "sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-   "fecha": "2003-09-07",
-   "mia": false
-  },
-  {
-   "titulo": "La Última Entrega 2D Cast",
-   "funciones": [
-    {
-     "formato": "",
-     "dias": {
-      "2026-12-15": [
-       "23:00"
-      ]
-     }
-    }
-   ],
    "mia": false
   }
  ],
@@ -368,17 +224,6 @@
    "fondo": "/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
    "sinopsis": "Cuando Tate Gordon, un arquitecto retraído, se muda a un pequeño pueblo costero para completar su último proyecto, conoce a una joven cautivadora que lo saca de su encierro y lo arrastra al centro de un misterio mortal que se cierne sobre la localidad.",
    "fecha": "2027-02-03",
-   "mia": false
-  },
-  {
-   "titulo": "El Nacimiento De Cristo",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3654_img2.jpg",
-   "genero": "Drama",
-   "id": 1408207,
-   "poster": "/wTlKaVl85SvxBCgKSdBSa5ZY7EJ.jpg",
-   "fondo": "/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-   "sinopsis": "",
-   "fecha": "2026-12-03",
    "mia": false
   },
   {
