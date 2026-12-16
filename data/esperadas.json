@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T06:00:37.703949+00:00",
+ "actualizado": "2026-12-16T08:41:55.688933+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -67,6 +67,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -135,6 +136,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -204,6 +206,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -279,6 +282,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -358,6 +362,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -429,6 +434,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -505,6 +511,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -569,6 +576,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -640,6 +648,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -703,6 +712,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -745,8 +755,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Valerie Faris",
-    "Jonathan Dayton"
+    "Jonathan Dayton",
+    "Valerie Faris"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -764,6 +774,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -842,6 +853,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -851,7 +863,7 @@
    "fecha": "2016-10-21",
    "poster": "/4911T5FbJ9eD2Faz5Z8cT3SUhU3.jpg",
    "fondo": "/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
-   "puntaje": 7.3,
+   "puntaje": 7.4,
    "sinopsis": "Chiron es un joven afroamericano con una difícil infancia y adolescencia, que crece en una zona conflictiva de Miami. A medida que pasan los años, el joven se descubre a sí mismo intentando sobrevivir en diferentes situaciones. Durante todo ese tiempo, Chirón tendrá que hacer frente a la drogadicción de su madre y al violento ambiente de su colegio y su barrio.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -917,6 +929,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -988,6 +1001,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1065,6 +1079,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1131,6 +1146,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1218,6 +1234,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1294,6 +1311,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1383,6 +1401,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1450,6 +1469,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1527,6 +1547,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1602,6 +1623,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1679,6 +1701,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1753,6 +1776,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1820,6 +1844,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1890,6 +1915,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -1968,6 +1994,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2040,6 +2067,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2107,6 +2135,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2184,6 +2213,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2255,6 +2285,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2329,6 +2360,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2407,6 +2439,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2489,6 +2522,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2567,6 +2601,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2637,6 +2672,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2717,6 +2753,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2781,6 +2818,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2848,6 +2886,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -2934,6 +2973,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3012,6 +3052,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3073,6 +3114,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3142,6 +3184,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3213,6 +3256,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3283,6 +3327,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3353,6 +3398,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3420,6 +3466,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3479,6 +3526,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3538,6 +3586,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3609,6 +3658,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3675,6 +3725,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3742,6 +3793,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3812,6 +3864,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3881,6 +3934,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -3955,6 +4009,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4028,6 +4083,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4112,6 +4168,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4189,6 +4246,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4255,6 +4313,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4326,6 +4385,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4389,6 +4449,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4464,6 +4525,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4537,6 +4599,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4620,6 +4683,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4694,6 +4758,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4772,6 +4837,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4852,6 +4918,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4917,6 +4984,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -4994,6 +5062,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5067,6 +5136,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5116,6 +5186,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5188,6 +5259,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5263,6 +5335,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5342,6 +5415,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5419,6 +5493,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5486,6 +5561,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5556,6 +5632,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5630,6 +5707,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5692,6 +5770,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5760,6 +5839,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5833,6 +5913,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5908,6 +5989,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -5977,6 +6059,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6053,6 +6136,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6127,6 +6211,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6195,6 +6280,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6262,6 +6348,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6325,6 +6412,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6391,6 +6479,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6456,6 +6545,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6507,6 +6597,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6570,6 +6661,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6632,6 +6724,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6704,6 +6797,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6777,6 +6871,7 @@
    ],
    "agregada": "2024-06-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6850,6 +6945,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -6922,6 +7018,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7001,6 +7098,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7075,6 +7173,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7140,6 +7239,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7204,6 +7304,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7270,6 +7371,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7343,6 +7445,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7407,6 +7510,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7478,6 +7582,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7551,6 +7656,7 @@
    ],
    "agregada": "2025-04-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7611,6 +7717,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7675,6 +7782,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7732,6 +7840,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7797,6 +7906,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7865,6 +7975,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -7944,6 +8055,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8014,6 +8126,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8074,6 +8187,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8143,6 +8257,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8192,6 +8307,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8249,6 +8365,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8321,6 +8438,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8397,6 +8515,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8439,6 +8558,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8515,6 +8635,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8595,6 +8716,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8665,6 +8787,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8707,6 +8830,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8781,6 +8905,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8855,6 +8980,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8934,6 +9060,7 @@
    ],
    "agregada": "2025-07-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -8986,6 +9113,7 @@
    ],
    "agregada": "2026-04-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9051,6 +9179,7 @@
    ],
    "agregada": "2026-04-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9117,6 +9246,7 @@
    ],
    "agregada": "2026-04-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9182,6 +9312,7 @@
    ],
    "agregada": "2026-04-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9254,6 +9385,7 @@
    ],
    "agregada": "2026-04-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9326,6 +9458,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9391,6 +9524,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9462,6 +9596,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9539,6 +9674,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9603,6 +9739,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9672,6 +9809,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9742,6 +9880,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9816,6 +9955,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9881,6 +10021,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -9940,6 +10081,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10023,6 +10165,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10102,6 +10245,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10156,6 +10300,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10217,6 +10362,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10263,6 +10409,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10321,6 +10468,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10379,6 +10527,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10449,6 +10598,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10511,6 +10661,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10582,6 +10733,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10661,6 +10813,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10717,6 +10870,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10795,6 +10949,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10869,6 +11024,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10921,6 +11077,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -10988,6 +11145,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11053,6 +11211,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11126,6 +11285,7 @@
    ],
    "agregada": "2026-04-22",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11199,6 +11359,7 @@
    ],
    "agregada": "2026-05-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11271,6 +11432,7 @@
    ],
    "agregada": "2026-05-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11346,6 +11508,7 @@
    ],
    "agregada": "2026-05-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11428,6 +11591,7 @@
    ],
    "agregada": "2026-05-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11499,6 +11663,7 @@
    ],
    "agregada": "2026-05-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11580,6 +11745,7 @@
    ],
    "agregada": "2026-05-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11656,6 +11822,7 @@
    ],
    "agregada": "2026-05-20",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11724,6 +11891,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11791,6 +11959,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11862,6 +12031,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11926,6 +12096,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -11999,6 +12170,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12075,6 +12247,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12151,6 +12324,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12237,6 +12411,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12296,6 +12471,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12328,6 +12504,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12411,6 +12588,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12485,6 +12663,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12549,6 +12728,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12625,6 +12805,7 @@
    ],
    "agregada": "2026-05-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12687,6 +12868,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12737,6 +12919,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12810,6 +12993,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12860,6 +13044,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -12940,6 +13125,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13014,6 +13200,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13073,6 +13260,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13136,6 +13324,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13210,6 +13399,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13285,6 +13475,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13352,6 +13543,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13413,6 +13605,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13474,6 +13667,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13541,6 +13735,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13616,6 +13811,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13665,6 +13861,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13732,6 +13929,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13801,6 +13999,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13860,6 +14059,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -13934,6 +14134,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14008,6 +14209,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14084,6 +14286,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14141,6 +14344,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14199,6 +14403,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14273,6 +14478,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14348,6 +14554,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14419,6 +14626,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14490,6 +14698,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14559,6 +14768,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14633,6 +14843,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14679,6 +14890,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14757,6 +14969,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14804,6 +15017,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14847,6 +15061,7 @@
    "agregada": "2026-05-23",
    "hd_desde": null,
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14897,6 +15112,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14951,6 +15167,7 @@
    ],
    "agregada": "2026-05-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -14998,6 +15215,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15038,6 +15256,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15113,6 +15332,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15181,6 +15401,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15251,6 +15472,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15326,6 +15548,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15388,6 +15611,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15466,6 +15690,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15534,6 +15759,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15595,6 +15821,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15667,6 +15894,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15737,6 +15965,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15801,6 +16030,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15875,6 +16105,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -15938,6 +16169,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16016,6 +16248,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16077,6 +16310,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16150,6 +16384,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16223,6 +16458,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16300,6 +16536,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16374,6 +16611,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16450,6 +16688,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16491,6 +16730,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16555,6 +16795,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16618,6 +16859,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16688,6 +16930,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16729,6 +16972,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16799,6 +17043,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16863,6 +17108,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -16932,6 +17178,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17008,6 +17255,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17073,6 +17321,7 @@
    ],
    "agregada": "2026-05-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17132,6 +17381,7 @@
    ],
    "agregada": "2026-05-28",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17204,6 +17454,7 @@
    ],
    "agregada": "2026-05-29",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17257,6 +17508,7 @@
    ],
    "agregada": "2026-05-31",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17298,6 +17550,7 @@
    ],
    "agregada": "2026-05-31",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17370,6 +17623,7 @@
    ],
    "agregada": "2026-06-04",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17430,6 +17684,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17502,6 +17757,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17551,6 +17807,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17623,6 +17880,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17707,6 +17965,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17745,6 +18004,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17810,6 +18070,7 @@
    ],
    "agregada": "2026-06-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17891,6 +18152,7 @@
    ],
    "agregada": "2026-06-06",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -17969,6 +18231,7 @@
    ],
    "agregada": "2026-06-06",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18043,6 +18306,7 @@
    ],
    "agregada": "2026-06-06",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18105,6 +18369,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18160,6 +18425,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18201,6 +18467,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18260,6 +18527,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18322,6 +18590,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18390,6 +18659,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18461,6 +18731,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18529,6 +18800,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18589,6 +18861,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18651,6 +18924,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18711,6 +18985,7 @@
    ],
    "agregada": "2026-06-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18762,6 +19037,7 @@
    ],
    "agregada": "2026-06-09",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18811,6 +19087,7 @@
    ],
    "agregada": "2026-06-09",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18875,6 +19152,7 @@
    ],
    "agregada": "2026-06-09",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18934,6 +19212,7 @@
    ],
    "agregada": "2026-06-09",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -18999,6 +19278,7 @@
    ],
    "agregada": "2026-06-09",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19077,6 +19357,7 @@
    ],
    "agregada": "2026-06-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19154,6 +19435,7 @@
    ],
    "agregada": "2026-06-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19233,6 +19515,7 @@
    ],
    "agregada": "2026-06-10",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19296,6 +19579,7 @@
    "agregada": "2026-06-13",
    "hd_desde": "2026-11-25",
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19364,6 +19648,7 @@
    "agregada": "2026-06-13",
    "hd_desde": "2026-11-16",
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19414,6 +19699,7 @@
    ],
    "agregada": "2026-06-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19487,6 +19773,7 @@
    ],
    "agregada": "2026-06-20",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19553,6 +19840,7 @@
    ],
    "agregada": "2026-06-20",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19593,6 +19881,7 @@
    ],
    "agregada": "2026-06-30",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19655,6 +19944,7 @@
    ],
    "agregada": "2026-07-02",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19736,6 +20026,7 @@
    ],
    "agregada": "2026-07-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19807,6 +20098,7 @@
    ],
    "agregada": "2026-07-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19885,6 +20177,7 @@
    ],
    "agregada": "2026-07-15",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19935,6 +20228,7 @@
    ],
    "agregada": "2026-07-15",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -19999,6 +20293,7 @@
    ],
    "agregada": "2026-07-15",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20063,6 +20358,7 @@
    ],
    "agregada": "2026-07-15",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20135,6 +20431,7 @@
    ],
    "agregada": "2026-07-19",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20177,6 +20474,7 @@
    ],
    "agregada": "2026-07-21",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20255,6 +20553,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20330,6 +20629,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20399,6 +20699,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20470,6 +20771,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20528,6 +20830,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20597,6 +20900,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20657,6 +20961,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20696,6 +21001,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20775,6 +21081,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20850,6 +21157,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20907,7 +21215,7 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jim Abrahams",
+    "Jerry Zucker",
     "David Zucker"
    ],
    "reparto": [
@@ -20925,6 +21233,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -20986,6 +21295,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21062,6 +21372,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21071,7 +21382,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 6.6,
+   "puntaje": 6.8,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,
@@ -21104,6 +21415,7 @@
    "agregada": "2026-07-23",
    "hd_desde": null,
    "prioridad": true,
+   "en_play": true,
    "en_cc": true
   },
   {
@@ -21147,6 +21459,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21190,6 +21503,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21234,6 +21548,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21267,8 +21582,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -21287,6 +21602,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21346,6 +21662,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21389,6 +21706,7 @@
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21452,6 +21770,7 @@
    ],
    "agregada": "2026-07-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21508,6 +21827,7 @@
    ],
    "agregada": "2026-07-28",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21567,6 +21887,7 @@
    ],
    "agregada": "2026-07-28",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21645,6 +21966,7 @@
    ],
    "agregada": "2026-07-29",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21726,6 +22048,7 @@
    ],
    "agregada": "2026-07-29",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21796,6 +22119,7 @@
    ],
    "agregada": "2026-07-29",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21873,6 +22197,7 @@
    ],
    "agregada": "2026-07-29",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -21941,6 +22266,7 @@
    ],
    "agregada": "2026-07-29",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22021,6 +22347,7 @@
    ],
    "agregada": "2026-07-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22084,6 +22411,7 @@
    ],
    "agregada": "2026-07-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22151,6 +22479,7 @@
    ],
    "agregada": "2026-08-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22215,6 +22544,7 @@
    ],
    "agregada": "2026-08-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22292,6 +22622,7 @@
    ],
    "agregada": "2026-08-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22333,6 +22664,7 @@
    ],
    "agregada": "2026-08-02",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22397,6 +22729,7 @@
    ],
    "agregada": "2026-08-02",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22468,6 +22801,7 @@
    ],
    "agregada": "2026-08-02",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22547,6 +22881,7 @@
    ],
    "agregada": "2026-08-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22607,6 +22942,7 @@
    ],
    "agregada": "2026-08-05",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22677,6 +23013,7 @@
    ],
    "agregada": "2026-08-07",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22719,6 +23056,7 @@
    ],
    "agregada": "2026-08-07",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22782,6 +23120,7 @@
    ],
    "agregada": "2026-08-07",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22836,6 +23175,7 @@
    "agregada": "2026-08-07",
    "hd_desde": "2026-11-16",
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22914,6 +23254,7 @@
    ],
    "agregada": "2026-08-11",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -22951,6 +23292,7 @@
    ],
    "agregada": "2026-08-12",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23008,6 +23350,7 @@
    ],
    "agregada": "2026-08-12",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23076,6 +23419,7 @@
    ],
    "agregada": "2026-08-14",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23127,6 +23471,7 @@
    ],
    "agregada": "2026-08-21",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23197,6 +23542,7 @@
    ],
    "agregada": "2026-08-25",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23267,6 +23613,7 @@
    ],
    "agregada": "2026-08-26",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23325,6 +23672,7 @@
    ],
    "agregada": "2026-08-26",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23385,6 +23733,7 @@
    ],
    "agregada": "2026-08-26",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23451,6 +23800,7 @@
    ],
    "agregada": "2026-08-26",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23524,6 +23874,7 @@
    ],
    "agregada": "2026-08-26",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23597,6 +23948,7 @@
    ],
    "agregada": "2026-08-26",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23639,6 +23991,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23694,6 +24047,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23753,6 +24107,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23794,6 +24149,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23861,6 +24217,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23921,6 +24278,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -23983,6 +24341,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24038,6 +24397,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24098,6 +24458,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24161,6 +24522,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24221,6 +24583,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24288,6 +24651,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24345,6 +24709,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24414,6 +24779,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24485,6 +24851,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24543,6 +24910,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24584,6 +24952,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24643,6 +25012,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24703,6 +25073,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24761,6 +25132,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24801,6 +25173,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24842,6 +25215,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24908,6 +25282,7 @@
    ],
    "agregada": "2026-08-30",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -24970,6 +25345,7 @@
    ],
    "agregada": "2026-09-01",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25034,6 +25410,7 @@
    ],
    "agregada": "2026-09-02",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25099,6 +25476,7 @@
    ],
    "agregada": "2026-09-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25141,6 +25519,7 @@
    ],
    "agregada": "2026-09-05",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25203,6 +25582,7 @@
    ],
    "agregada": "2026-09-07",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25280,6 +25660,7 @@
    ],
    "agregada": "2026-09-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25331,6 +25712,7 @@
    ],
    "agregada": "2026-09-08",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25404,6 +25786,7 @@
    ],
    "agregada": "2026-09-11",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25460,8 +25843,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -25479,6 +25862,7 @@
    ],
    "agregada": "2026-09-11",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25521,6 +25905,7 @@
    ],
    "agregada": "2026-09-13",
    "hd_desde": "2026-12-02",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25566,6 +25951,7 @@
    ],
    "agregada": "2026-09-15",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25633,6 +26019,7 @@
    ],
    "agregada": "2026-09-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25687,6 +26074,7 @@
    ],
    "agregada": "2026-09-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25744,6 +26132,7 @@
    ],
    "agregada": "2026-09-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25809,6 +26198,7 @@
    ],
    "agregada": "2026-09-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25870,6 +26260,7 @@
    ],
    "agregada": "2026-09-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25919,6 +26310,7 @@
    ],
    "agregada": "2026-09-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -25987,6 +26379,7 @@
    "agregada": "2026-09-19",
    "hd_desde": "2026-11-16",
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26045,6 +26438,7 @@
    ],
    "agregada": "2026-09-20",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26084,6 +26478,7 @@
    ],
    "agregada": "2026-09-26",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26144,6 +26539,7 @@
    ],
    "agregada": "2026-10-03",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26208,6 +26604,7 @@
    ],
    "agregada": "2026-10-16",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26256,8 +26653,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Marjane Satrapi",
-    "Vincent Paronnaud"
+    "Vincent Paronnaud",
+    "Marjane Satrapi"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -26275,6 +26672,7 @@
    ],
    "agregada": "2026-10-20",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26333,6 +26731,7 @@
    "agregada": "2026-10-24",
    "hd_desde": "2026-12-10",
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26410,6 +26809,7 @@
    ],
    "agregada": "2026-10-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26479,6 +26879,7 @@
    ],
    "agregada": "2026-10-24",
    "hd_desde": "2026-11-16",
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26522,6 +26923,7 @@
    "agregada": "2026-11-17",
    "hd_desde": null,
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26564,6 +26966,7 @@
    ],
    "agregada": "2026-11-17",
    "hd_desde": null,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26617,6 +27020,7 @@
    "agregada": "2026-11-17",
    "hd_desde": "2026-11-25",
    "prioridad": true,
+   "en_play": true,
    "en_cc": false
   },
   {
@@ -26685,6 +27089,7 @@
    "agregada": "2026-11-17",
    "hd_desde": "2026-12-07",
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   },
   {
@@ -26694,7 +27099,7 @@
    "fecha": "2026-12-16",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "fondo": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-   "puntaje": 7.2,
+   "puntaje": 6.9,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
    "motivo": null,
@@ -26728,6 +27133,7 @@
    ],
    "hd_desde": null,
    "prioridad": true,
+   "en_play": true,
    "en_cc": true
   },
   {
@@ -26768,6 +27174,7 @@
    ],
    "hd_desde": null,
    "prioridad": true,
+   "en_play": false,
    "en_cc": false
   }
  ]
