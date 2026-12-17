@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T05:52:17.499872+00:00",
+ "actualizado": "2026-12-17T18:00:27.301152+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -94,7 +94,6 @@
    "plataformas_us": {
     "flatrate": [
      "Netflix",
-     "Disney Plus",
      "fuboTV",
      "YouTube TV",
      "FXNow",
@@ -156,7 +155,6 @@
    "cine_us": "2014-10-03",
    "plataformas": {
     "flatrate": [
-     "Disney Plus",
      "MovistarTV"
     ]
    },
@@ -391,7 +389,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "YouTube TV",
      "MovieSphere+ Amazon Channel"
     ],
@@ -517,18 +514,14 @@
    "puntaje": 7.8,
    "sinopsis": "Un astuto zorro llamado Fox (voz original de George Clooney) parece llevar una vida idílica con su esposa (Meryl Streep) y con su hijo Ash (Jason Schwartzman). Pero, por las noches, el señor Fox se dedica a robar gallinas, patos y pavos en las granjas vecinas. Los granjeros deciden acabar con la situación cazando a Mr. Fox. Basada en el famoso libro para niños de Roald Dahl.",
    "hd": true,
-   "motivo": "Disponible en Argentina",
+   "motivo": "En digital en EE.UU. (Disney Plus, Amazon Video, Apple TV Store)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "2009-11-13",
-   "plataformas": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
+   "plataformas": {},
    "plataformas_us": {
     "flatrate": [
      "Disney Plus"
@@ -548,7 +541,7 @@
      "Fandango At Home"
     ]
    },
-   "link": "https://www.themoviedb.org/movie/10315-fantastic-mr-fox/watch?locale=AR",
+   "link": null,
    "director": [
     "Wes Anderson"
    ],
@@ -1091,7 +1084,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu",
      "fuboTV",
      "YouTube TV",
@@ -1227,7 +1219,7 @@
    "fecha": "2023-10-27",
    "poster": "/aZj21Kcmazecm6VDBn4bYU4evi3.jpg",
    "fondo": "/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-   "puntaje": 7.7,
+   "puntaje": 7.6,
    "sinopsis": "A nadie le gusta el profesor Paul Hunham (Giamatti), ni a sus alumnos, ni a sus compañeros, ni al director de la escuela secundaria donde trabaja, a todos les resulta exasperante su pomposidad y rigidez. Sin familia y sin ningún lugar a donde ir durante las vacaciones de Navidad de 1970, Paul se queda en la escuela para supervisar a los estudiantes que no han podido viajar a casa. Después de unos días, solo queda allí un estudiante: un problemático chico de 15 años llamado Angus, un buen estudiante cuyo mal comportamiento siempre amenaza con expulsarlo. Junto a Paul y Angus está la cocinera Ma",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -1333,7 +1325,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "fuboTV",
      "MGM+ Amazon Channel",
      "Paramount Plus Premium",
@@ -1781,9 +1772,9 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu",
-     "fuboTV"
+     "fuboTV",
+     "FXNow"
     ],
     "rent": [
      "Amazon Video",
@@ -2887,7 +2878,6 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
-     "Disney Plus",
      "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
@@ -3101,7 +3091,6 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
-     "Disney Plus",
      "Hulu",
      "fuboTV",
      "YouTube TV",
@@ -3636,7 +3625,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu"
     ],
     "rent": [
@@ -6153,7 +6141,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu",
      "fuboTV",
      "YouTube TV",
@@ -6287,9 +6274,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Disney Plus"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -7101,7 +7085,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Peacock Premium",
      "Peacock Premium Plus"
     ],
@@ -7166,7 +7149,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu"
     ],
     "rent": [
@@ -7230,7 +7212,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu",
      "YouTube TV"
     ],
@@ -7369,7 +7350,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu"
     ],
     "rent": [
@@ -7823,7 +7803,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "HBO Max Amazon Channel",
      "Cinemax Amazon Channel",
      "HBO Max",
@@ -8966,8 +8945,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Maggie Kang",
-    "Chris Appelhans"
+    "Chris Appelhans",
+    "Maggie Kang"
    ],
    "reparto": [
     "Arden Cho",
@@ -9799,8 +9778,8 @@
    },
    "link": "https://www.themoviedb.org/movie/872-singin-in-the-rain/watch?locale=AR",
    "director": [
-    "Gene Kelly",
-    "Stanley Donen"
+    "Stanley Donen",
+    "Gene Kelly"
    ],
    "reparto": [
     "Gene Kelly",
@@ -9844,7 +9823,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu"
     ],
     "rent": [
@@ -12191,7 +12169,6 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
-     "Disney Plus",
      "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
@@ -12775,6 +12752,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "VIX ",
      "ViX Premium Amazon Channel"
     ],
     "rent": [
@@ -13316,7 +13294,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu",
      "fuboTV",
      "YouTube TV",
@@ -13583,9 +13560,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Disney Plus"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -13887,7 +13861,6 @@
    "plataformas": {
     "flatrate": [
      "Netflix",
-     "Amazon Prime Video",
      "MovistarTV",
      "HBO Max"
     ],
@@ -14790,7 +14763,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Kazuya Tsurumaki"
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -15497,7 +15470,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
@@ -15551,18 +15523,14 @@
    "puntaje": 6.9,
    "sinopsis": "Es la búsqueda emprendida por Tommy (Hugh Jackman) para salvar a Isabel (Rachel Weisz), la mujer de la que está enamorado. Isabel escritora, lleva meses trabajando en un relato fantástico en el que un vasallo, llamado como él, Tomas, busca el elixir de la inmortalidad. Solo bebiendo del árbol de la vida vivirá eternamente.  Inspirado en la historia que ella ha escrito, se sumerge en el ficticio mundo para investigar y crear un medicamento que cure el cáncer terminal que día a día mata a su amada.  Tommy se verá envuelto en ambos mundos, real y fantástico, hasta aceptar en el que tiene que vivi",
    "hd": true,
-   "motivo": "Disponible en Argentina",
+   "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Google Play Movies)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "2006-11-22",
-   "plataformas": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
+   "plataformas": {},
    "plataformas_us": {
     "rent": [
      "Amazon Video",
@@ -15579,7 +15547,7 @@
      "Fandango At Home"
     ]
    },
-   "link": "https://www.themoviedb.org/movie/1381-the-fountain/watch?locale=AR",
+   "link": null,
    "director": [
     "Darren Aronofsky"
    ],
@@ -16190,7 +16158,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "Starz Apple TV channel"
     ],
     "rent": [
@@ -16700,7 +16667,7 @@
    "tipo": "movie",
    "titulo": "Y tu mamá también",
    "fecha": "2001-06-08",
-   "poster": "/a87k2dfqhJi7QbOWOiQWTThyDYK.jpg",
+   "poster": "/izw41PkE8y891yraO6fN1tCNmOG.jpg",
    "fondo": "/orIxqUMEcU3DT7qCs16Si8KWjBO.jpg",
    "puntaje": 7.5,
    "sinopsis": "Las vidas de Julio y Tenoch, dos jóvenes mexicanos de 17 años, están regidas por su apetito sexual, su amistad, y por su deseo de alcanzar la madurez. Durante una festiva tarde de boda con sus familias, conocen a Luisa, una española de 28 años.",
@@ -17034,7 +17001,6 @@
    "cine_us": "1984-06-01",
    "plataformas": {
     "flatrate": [
-     "Disney Plus",
      "MovistarTV"
     ]
    },
@@ -17934,7 +17900,6 @@
      "Paramount Plus Premium",
      "Paramount Plus Essential",
      "Paramount+ Amazon Channel",
-     "MGM Plus",
      "Paramount+ Roku Premium Channel"
     ],
     "rent": [
@@ -18060,18 +18025,14 @@
    "puntaje": 6.6,
    "sinopsis": "Henry (Ryan Gosling), un joven mentalmente perturbado, le anuncia a Sam Forster, su psiquiatra (Ewan McGregor), que piensa suicidarse en un plazo de tres días, cosa que el psiquiatra intentará evitar. Por su parte, Henry se dedica a enturbiar la relación de Sam con su novia Lila (Naomi Watts), pintora y antigua paciente suya. Poco a poco, la sólida y arraigada racionalidad de Sam empieza a tambalearse. Sometido a situaciones cada vez más surrealistas, llega un momento en que ya no puede distinguir entre realidad y ficción, y su yo y el de Henry se confunden.",
    "hd": true,
-   "motivo": "Disponible en Argentina",
+   "motivo": "En digital en EE.UU. (Amazon Prime Video, Amazon Prime Video with Ads, Indie Club Amazon Channel)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "2005-10-21",
-   "plataformas": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
+   "plataformas": {},
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
@@ -18089,7 +18050,7 @@
      "Apple TV Store"
     ]
    },
-   "link": "https://www.themoviedb.org/movie/8066-stay/watch?locale=AR",
+   "link": null,
    "director": [
     "Marc Forster"
    ],
@@ -18546,18 +18507,14 @@
    "puntaje": 7.7,
    "sinopsis": "En un extraño y deprimente universo futurista donde reinan las máquinas, una mosca cae dentro de un ordenador y cambia el apellido del guerrillero Harry Tuttle por el del tranquilo padre de familia Harry Buttle, que es detenido y asesinado por el aparato represor del Estado. El tranquilo burócrata Sam Lowry es el encargado de devolver un talón a la familia de la víctima, circunstancia que le permite conocer a Jill Layton, la mujer de sus sueños. Y, mientras la persigue, hace amistad con Harry Tuttle y se convierte en su cómplice.",
    "hd": true,
-   "motivo": "Disponible en Argentina",
+   "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Google Play Movies)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": "1985-05-20",
    "cine_us": "1985-12-18",
-   "plataformas": {
-    "flatrate": [
-     "Disney Plus"
-    ]
-   },
+   "plataformas": {},
    "plataformas_us": {
     "rent": [
      "Amazon Video",
@@ -18574,7 +18531,7 @@
      "Fandango At Home"
     ]
    },
-   "link": "https://www.themoviedb.org/movie/68-brazil/watch?locale=AR",
+   "link": null,
    "director": [
     "Terry Gilliam"
    ],
@@ -19916,7 +19873,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "Hulu"
     ]
    },
@@ -19965,9 +19921,6 @@
     ]
    },
    "plataformas_us": {
-    "flatrate": [
-     "Disney Plus"
-    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -20913,7 +20866,7 @@
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
     "Jim Abrahams",
-    "Jerry Zucker"
+    "David Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -21076,7 +21029,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 7.0,
+   "puntaje": 7.1,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,
@@ -21117,7 +21070,7 @@
    "titulo": "Vengadores: Secret Wars",
    "fecha": "2027-12-15",
    "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-   "fondo": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+   "fondo": "/w9nI03Ptjp0rY3Zy0tGxT1bkNto.jpg",
    "puntaje": 0.0,
    "sinopsis": "Segunda de las dos películas de Los Vengadores para la Fase 6 del MCU.",
    "hd": false,
@@ -21132,8 +21085,8 @@
    "plataformas_us": {},
    "link": null,
    "director": [
-    "Anthony Russo",
-    "Joe Russo"
+    "Joe Russo",
+    "Anthony Russo"
    ],
    "reparto": [
     "Robert Downey Jr.",
@@ -21272,8 +21225,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -22480,7 +22433,7 @@
    "fecha": "1955-07-26",
    "poster": "/fpRmDxRLAKCSW3HiJSz3RnBb5GI.jpg",
    "fondo": "/7cVEnb4Pth3STa7YfVOk9RtzDLB.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.8,
    "sinopsis": "Tras realizar un atraco en el que han muerto dos personas, Ben Harper regresa a su casa y esconde el botín confiando el secreto a sus hijos. En la cárcel, antes de ser ejecutado, comparte celda con Harry Powell y en sueños habla del dinero. Tras ser puesto en libertad, Powell, obsesionado por apoderarse del botín, va al pueblo de Harper, enamora a su viuda y se casa con ella.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -23152,7 +23105,6 @@
    "plataformas": {
     "flatrate": [
      "Amazon Prime Video",
-     "Disney Plus",
      "MovistarTV"
     ]
    },
@@ -24999,7 +24951,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "YouTube TV"
     ],
     "rent": [
@@ -25063,7 +25014,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
      "fuboTV",
      "YouTube TV",
      "FXNow"
@@ -25648,21 +25598,14 @@
    "puntaje": 6.2,
    "sinopsis": "Agustina encontró las cintas de video que su padre Jaime grabó antes del accidente que le quitó la vida. Los secretos familiares que su historia y la de Jaime la empujarán a involucrarse en una búsqueda que revelará una historia marcada la sexualidad y el activismo político.",
    "hd": true,
-   "motivo": "Disponible en Argentina",
+   "motivo": "En digital en EE.UU. (GuideDoc, DocAlliance Films, DocAlliance Films)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": null,
-   "plataformas": {
-    "flatrate": [
-     "DocAlliance Films"
-    ],
-    "rent": [
-     "DocAlliance Films"
-    ]
-   },
+   "plataformas": {},
    "plataformas_us": {
     "flatrate": [
      "GuideDoc",
@@ -25672,7 +25615,7 @@
      "DocAlliance Films"
     ]
    },
-   "link": "https://www.themoviedb.org/movie/518776-el-silencio-es-un-cuerpo-que-cae/watch?locale=AR",
+   "link": null,
    "director": [
     "Agustina Comedi"
    ],
@@ -25943,9 +25886,7 @@
    "cine_us": "2026-09-18",
    "plataformas": {
     "rent": [
-     "Apple TV Store",
-     "MovistarTV",
-     "Amazon Video"
+     "MovistarTV"
     ],
     "buy": [
      "Apple TV Store",
@@ -26259,8 +26200,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Vincent Paronnaud",
-    "Marjane Satrapi"
+    "Marjane Satrapi",
+    "Vincent Paronnaud"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -26620,7 +26561,7 @@
    "agregada": "2026-11-17",
    "hd_desde": "2026-11-25",
    "prioridad": true,
-   "en_play": true
+   "en_play": false
   },
   {
    "id": 1400940,
@@ -26697,7 +26638,7 @@
    "fecha": "2026-12-16",
    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "puntaje": 6.9,
+   "puntaje": 6.8,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
    "motivo": null,

@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T05:49:06.474663+00:00",
+ "actualizado": "2026-12-17T17:57:16.569866+00:00",
  "play": {
-  "desde": "10/12",
-  "hasta": "16/12",
+  "desde": "17/12",
+  "hasta": "23/12",
   "peliculas": [
    {
     "titulo": "Avengers: Doomsday",
@@ -10,35 +10,25 @@
     "minutos": 180,
     "funciones": [
      {
-      "formato": "2D sub",
+      "formato": "2D cast",
       "horas": [
-       "00:10"
+       "17:00",
+       "18:10",
+       "20:05",
+       "21:20"
       ]
      },
      {
-      "formato": "2D cast",
+      "formato": "2D sub",
       "horas": [
-       "16:00",
-       "19:10",
-       "21:10",
-       "22:20",
-       "23:00"
+       "21:45"
       ]
      },
      {
       "formato": "3D cast",
       "horas": [
-       "15:20",
+       "15:30",
        "18:40"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "16:40",
-       "18:00",
-       "19:50",
-       "21:45"
       ]
      }
     ],
@@ -52,90 +42,6 @@
     "mia": true
    },
    {
-    "titulo": "La Última Entrega",
-    "clasif": "R-13",
-    "minutos": 99,
-    "funciones": [],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9842eab4e4b3a614bca14b6600fc8b4a.webp",
-    "id": 1609583,
-    "poster": "/pGMOTN5bGEgbXDKYjnGsCngyl5x.jpg",
-    "fondo": null,
-    "sinopsis": "",
-    "fecha": "1993-01-01",
-    "mia": false
-   },
-   {
-    "titulo": "Reestreno Duna Y Duna Parte 2",
-    "clasif": "R-13",
-    "minutos": 165,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "20:00"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "22:40"
-      ]
-     },
-     {
-      "formato": "2D cast",
-      "horas": [
-       "19:40"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "22:30"
-      ]
-     },
-     {
-      "formato": "2D cast",
-      "horas": [
-       "20:00"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "22:40"
-      ]
-     },
-     {
-      "formato": "2D cast",
-      "horas": [
-       "19:40"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "22:30"
-      ]
-     },
-     {
-      "formato": "2D cast",
-      "horas": [
-       "19:40"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "22:30"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_230cef1af0e3117a9a1f25abc48cfb4f.webp",
-    "mia": false
-   },
-   {
     "titulo": "Duna: Parte Tres",
     "clasif": "R-13",
     "minutos": 167,
@@ -143,105 +49,25 @@
      {
       "formato": "2D cast",
       "horas": [
-       "19:20"
+       "14:10",
+       "18:45"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "22:30"
-      ]
-     },
-     {
-      "formato": "2D cast",
-      "horas": [
-       "15:10",
-       "16:30",
-       "19:20"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "22:30"
+       "23:10"
       ]
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_6e62d1d225e670ec8ba6380035afbde6.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_ffbcac1f581d99afc2323ec3445e6e30.webp",
     "id": 1170608,
     "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
     "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
     "fecha": "2026-12-15",
     "mia": true
-   },
-   {
-    "titulo": "Puedes Verlo Todo",
-    "clasif": "R-17",
-    "minutos": 175,
-    "funciones": [],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_161b98e707cc37a1543c56df1d5fe612.webp",
-    "id": 1765072,
-    "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
-    "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-    "fecha": "2026-10-16",
-    "mia": true
-   },
-   {
-    "titulo": "La Psicópata",
-    "clasif": "R-17",
-    "minutos": 102,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "23:30"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9c2b28a3918fa0f966c6ffc59ee5a322.webp",
-    "id": 1379486,
-    "poster": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-    "fondo": "/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-    "sinopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-    "fecha": "2026-11-11",
-    "mia": false
-   },
-   {
-    "titulo": "Spider-Man: Un Nuevo Día (Versión Extendida)",
-    "clasif": "SP",
-    "minutos": 163,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "19:00"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_095e4b9f2ba019f313b2f204959b8613.webp",
-    "mia": false
-   },
-   {
-    "titulo": "Shaun, El Cordero: El Monstruos De Mosey Bottom",
-    "clasif": "G",
-    "minutos": 80,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "16:30"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_5a4d3000c1b81500386ac6ae35a38e1f.webp",
-    "mia": false
    },
    {
     "titulo": "La Nueva Focker",
@@ -251,14 +77,7 @@
      {
       "formato": "2D cast",
       "horas": [
-       "17:10",
-       "20:30"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "23:10"
+       "21:40"
       ]
      }
     ],
@@ -279,10 +98,8 @@
      {
       "formato": "2D cast",
       "horas": [
-       "16:40",
-       "17:30",
-       "18:30",
-       "19:30"
+       "14:30",
+       "16:10"
       ]
      }
     ],
@@ -303,15 +120,13 @@
      {
       "formato": "2D cast",
       "horas": [
-       "17:40",
-       "19:20"
+       "16:00"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "20:40",
-       "22:20"
+       "23:30"
       ]
      }
     ],
