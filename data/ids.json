@@ -2369,5 +2369,26 @@
   "fondo": "/jUpYhGiBcFEEa9gCALfACW9fkHk.jpg",
   "sinopsis": "¡Hurra! Bluey, la película llega a la gran pantalla el 6 de agosto de 2027. La película de animación digital se basa en la entrañable serie sobre Bluey, una perrita pastora australiana incombustible que vive con sus padres y con su hermana pequeña, Bingo. La historia transcurre en un día lleno de acción en el que una gran sorpresa les cambia la vida a Bluey y a su familia.",
   "fecha": "2027-08-04"
+ },
+ "carte|Twice This Is For...You": {
+  "id": 1821892,
+  "poster": null,
+  "fondo": "/dUrv1DlZIYnioF3JmUYSlSUneC4.jpg",
+  "sinopsis": "",
+  "fecha": "2027-02-03"
+ },
+ "carte|Ruiseñor": {
+  "id": 595,
+  "poster": "/elLuuNim93XReUc6vvpC9B6IBGJ.jpg",
+  "fondo": "/wYRpVySPCC7wA28p54yAaoMT478.jpg",
+  "sinopsis": "En la época de la Gran Depresión, en una población sureña, Atticus Finch es un abogado que defiende a un hombre negro acusado de haber violado a una mujer blanca. Aunque la inocencia del hombre resulta evidente, el veredicto del jurado es tan previsible que ningún abogado aceptaría el caso, excepto Atticus Finch, el ciudadano más respetable de la ciudad. Su compasiva y valiente defensa de un inocente le granjea enemistades, pero le otorga el respeto y la admiración de sus dos hijos, huérfanos de madre.  Adaptación cinematográfica de la novela homónima de Harper Lee.",
+  "fecha": "1962-12-20"
+ },
+ "carte|La Pasión De Cristo": {
+  "id": 615,
+  "poster": "/qPSyfz3yzTHXh1s8KRNy5YMNQJL.jpg",
+  "fondo": "/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+  "sinopsis": "Año 33 de nuestra era. En la provincia romana de Judea, un misterioso carpintero llamado Jesús de Nazareth comienza a anunciar la llegada del \"reino de Dios\" y se rodea de un grupo de humildes pescadores: los Apóstoles. Durante siglos, el pueblo judío había esperado la llegada del Mesías - personaje providencial que liberaría su sagrada patria e instauraría un nuevo orden basado en la justicia-. Las enseñanzas de Jesús atraen a una gran multitud de seguidores que lo reconocen como el Mesías. Alarmado por la situación, el Sanedrín, con la ayuda de Judas Iscariote, uno de los doce Apóstoles, arr",
+  "fecha": "2004-02-25"
  }
 }

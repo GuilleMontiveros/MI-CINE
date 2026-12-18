@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:11:17.688272+00:00",
+ "actualizado": "2026-12-18T05:17:31.492232+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
@@ -7,16 +7,31 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-16": [
-       "22:20"
+      "2026-12-18": [
+       "19:10"
+      ],
+      "2026-12-19": [
+       "15:10"
+      ],
+      "2026-12-20": [
+       "15:10"
+      ],
+      "2026-12-21": [
+       "18:10"
+      ],
+      "2026-12-22": [
+       "18:10"
+      ],
+      "2026-12-23": [
+       "18:10"
       ]
      }
     },
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-16": [
-       "19:00"
+      "2026-12-20": [
+       "22:20"
       ]
      }
     }
@@ -34,26 +49,44 @@
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-16": [
+      "2026-12-18": [
+       "15:00",
        "16:00",
-       "17:30",
-       "18:20"
-      ]
-     }
-    },
-    {
-     "formato": "3d cast",
-     "dias": {
-      "2026-12-16": [
-       "17:00"
+       "16:20"
+      ],
+      "2026-12-19": [
+       "15:00",
+       "15:20",
+       "16:00"
+      ],
+      "2026-12-20": [
+       "15:00",
+       "15:20",
+       "16:00"
+      ],
+      "2026-12-21": [
+       "15:00",
+       "16:00",
+       "16:20"
+      ],
+      "2026-12-22": [
+       "15:00",
+       "16:00",
+       "16:20"
+      ],
+      "2026-12-23": [
+       "15:00",
+       "16:00",
+       "16:20"
       ]
      }
     },
     {
      "formato": "2d sub",
      "dias": {
-      "2026-12-16": [
-       "19:20"
+      "2026-12-20": [
+       "19:20",
+       "21:40"
       ]
      }
     }
@@ -66,32 +99,28 @@
    "mia": true
   },
   {
-   "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-   "funciones": [
-    {
-     "formato": "2d cast",
-     "dias": {
-      "2026-12-16": [
-       "16:30"
-      ]
-     }
-    }
-   ],
-   "id": 1300968,
-   "poster": "/nijGyrqQbDhSGss4uugQokvBAsG.jpg",
-   "fondo": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-   "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la siega de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-   "fecha": "2026-11-18",
-   "mia": false
-  },
-  {
    "titulo": "Hechizo: Bienvenidos A Hexe",
    "funciones": [
     {
      "formato": "2d cast",
      "dias": {
-      "2026-12-16": [
-       "18:50"
+      "2026-12-18": [
+       "16:40"
+      ],
+      "2026-12-19": [
+       "16:40"
+      ],
+      "2026-12-20": [
+       "16:40"
+      ],
+      "2026-12-21": [
+       "16:40"
+      ],
+      "2026-12-22": [
+       "16:40"
+      ],
+      "2026-12-23": [
+       "16:40"
       ]
      }
     }
@@ -105,28 +134,6 @@
   }
  ],
  "proximos": [
-  {
-   "titulo": "Avengers: Doomsday",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3440_img2.jpg",
-   "genero": "Ciencia Ficción",
-   "id": 1003596,
-   "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-   "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-   "sinopsis": "Quinta entrega de la saga 'Vengadores' incluida en el Universo Cinematográfico Marvel (UCM). Sinopsis desconocido.",
-   "fecha": "2026-12-16",
-   "mia": true
-  },
-  {
-   "titulo": "Duna: Parte 3",
-   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3521_img2.jpg",
-   "genero": "Acción",
-   "id": 1170608,
-   "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-   "fondo": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-   "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "fecha": "2026-12-15",
-   "mia": true
-  },
   {
    "titulo": "Jumanji: En El Mundo Real",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3672_img2.jpg",
@@ -222,6 +229,17 @@
    "mia": false
   },
   {
+   "titulo": "Twice This Is For...You",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3720_img2.jpg",
+   "genero": "Recital",
+   "id": 1821892,
+   "poster": null,
+   "fondo": "/dUrv1DlZIYnioF3JmUYSlSUneC4.jpg",
+   "sinopsis": "",
+   "fecha": "2027-02-03",
+   "mia": false
+  },
+  {
    "titulo": "Rastro Mortal",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3663_img2.jpg",
    "genero": "Acción",
@@ -294,6 +312,17 @@
    "mia": false
   },
   {
+   "titulo": "Ruiseñor",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3719_img2.jpg",
+   "genero": "Drama",
+   "id": 595,
+   "poster": "/elLuuNim93XReUc6vvpC9B6IBGJ.jpg",
+   "fondo": "/wYRpVySPCC7wA28p54yAaoMT478.jpg",
+   "sinopsis": "En la época de la Gran Depresión, en una población sureña, Atticus Finch es un abogado que defiende a un hombre negro acusado de haber violado a una mujer blanca. Aunque la inocencia del hombre resulta evidente, el veredicto del jurado es tan previsible que ningún abogado aceptaría el caso, excepto Atticus Finch, el ciudadano más respetable de la ciudad. Su compasiva y valiente defensa de un inocente le granjea enemistades, pero le otorga el respeto y la admiración de sus dos hijos, huérfanos de madre.  Adaptación cinematográfica de la novela homónima de Harper Lee.",
+   "fecha": "1962-12-20",
+   "mia": false
+  },
+  {
    "titulo": "Godzilla Y Kong: Supernova",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3713_img2.jpg",
    "genero": "Ciencia Ficción",
@@ -302,6 +331,17 @@
    "fondo": "/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
    "sinopsis": "Cuando una fuerza cósmica cataclísmica despierta para drenar la energía del núcleo del planeta, la frágil paz de la Tierra se hace añicos. Godzilla y Kong deben navegar por un nuevo paisaje peligroso para sobrevivir a una pesadilla cósmica.",
    "fecha": "2027-03-24",
+   "mia": false
+  },
+  {
+   "titulo": "La Pasión De Cristo",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3721_img2.jpg",
+   "genero": "Drama",
+   "id": 615,
+   "poster": "/qPSyfz3yzTHXh1s8KRNy5YMNQJL.jpg",
+   "fondo": "/4840rkbpsiuow5ew155oVKcqJwj.jpg",
+   "sinopsis": "Año 33 de nuestra era. En la provincia romana de Judea, un misterioso carpintero llamado Jesús de Nazareth comienza a anunciar la llegada del \"reino de Dios\" y se rodea de un grupo de humildes pescadores: los Apóstoles. Durante siglos, el pueblo judío había esperado la llegada del Mesías - personaje providencial que liberaría su sagrada patria e instauraría un nuevo orden basado en la justicia-. Las enseñanzas de Jesús atraen a una gran multitud de seguidores que lo reconocen como el Mesías. Alarmado por la situación, el Sanedrín, con la ayuda de Judas Iscariote, uno de los doce Apóstoles, arr",
+   "fecha": "2004-02-25",
    "mia": false
   },
   {
