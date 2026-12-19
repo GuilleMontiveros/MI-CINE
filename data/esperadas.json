@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T05:07:55.545081+00:00",
+ "actualizado": "2026-12-19T17:10:18.367551+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -748,8 +748,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Jonathan Dayton",
-    "Valerie Faris"
+    "Valerie Faris",
+    "Jonathan Dayton"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -8189,6 +8189,9 @@
    "plataformas": {
     "flatrate": [
      "Artiflix"
+    ],
+    "rent": [
+     "Pijama Films"
     ]
    },
    "plataformas_us": {
@@ -8207,7 +8210,8 @@
      "Google Play Movies",
      "YouTube",
      "Fandango At Home",
-     "FlixFling"
+     "FlixFling",
+     "Pijama Films"
     ],
     "buy": [
      "Amazon Video",
@@ -8817,7 +8821,7 @@
    "tipo": "movie",
    "titulo": "Vivarium",
    "fecha": "2019-09-07",
-   "poster": "/cWO9yPLhInkrLANC4KwKgFGedP8.jpg",
+   "poster": "/qu9HouJra16036NZgD8bupBmZzO.jpg",
    "fondo": "/zLa8fA7boGtNoNH7n6iYi9UqoaH.jpg",
    "puntaje": 6.1,
    "sinopsis": "Una joven y su prometido buscan el hogar perfecto para empezar. Después de seguir a un misterioso agente de bienes raíces a un nuevo desarrollo de viviendas, la pareja se encuentra atrapada en un laberinto de casas idénticas y obligada a criar a un niño de otro mundo.",
@@ -10030,6 +10034,7 @@
    "plataformas_us": {
     "flatrate": [
      "Fandor",
+     "Screambox",
      "Fandor Amazon Channel",
      "Screambox Amazon Channel",
      "Midnight Pulp Amazon Channel"
@@ -10289,7 +10294,7 @@
    "titulo": "Los siete samuráis",
    "fecha": "1954-04-26",
    "poster": "/zr4DkzWIMjaWtj6hlsbN6dnNeTX.jpg",
-   "fondo": "/qvZ91FwMq6O47VViAr8vZNQz3WI.jpg",
+   "fondo": "/h4qelr0ZuCLoXZZSgaSa28z2fBO.jpg",
    "puntaje": 8.5,
    "sinopsis": "Una banda de forajidos atemorizan a los habitantes de un pequeño pueblo, saqueándolos periódicamente sin piedad. Para repeler estos ataques, los aldeanos deciden contratar a mercenarios. Finalmente, consiguen los servicios de 7 guerreros, 7 samurais dispuestos a defenderlos a cambio, tan solo, de cobijo y comida.",
    "hd": true,
@@ -13265,10 +13270,15 @@
    "cine_us": "2022-12-06",
    "plataformas": {
     "flatrate": [
+     "Netflix",
      "MovistarTV"
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -13287,8 +13297,8 @@
    },
    "link": "https://www.themoviedb.org/movie/283566-shin-evuangerion-ju-chang-ban/watch?locale=AR",
    "director": [
-    "中山勝一",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Mahiro Maeda"
    ],
    "reparto": [
     "緒方恵美",
@@ -13676,6 +13686,7 @@
      "Fandor",
      "MUBI",
      "MUBI Amazon Channel",
+     "Screambox",
      "Fandor Amazon Channel",
      "Screambox Amazon Channel",
      "Midnight Pulp Amazon Channel",
@@ -14007,6 +14018,7 @@
    "plataformas_us": {
     "flatrate": [
      "Fandor",
+     "Screambox",
      "Fandor Amazon Channel",
      "Screambox Amazon Channel",
      "Midnight Pulp Amazon Channel"
@@ -14969,10 +14981,16 @@
    "cine_us": "2014-01-10",
    "plataformas": {
     "flatrate": [
+     "Netflix",
      "MovistarTV"
     ]
    },
-   "plataformas_us": {},
+   "plataformas_us": {
+    "flatrate": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ]
+   },
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
@@ -15547,10 +15565,15 @@
    "cine_us": null,
    "plataformas": {
     "flatrate": [
+     "Netflix",
      "MovistarTV"
     ]
    },
    "plataformas_us": {
+    "flatrate": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ],
     "rent": [
      "Amazon Video",
      "Apple TV Store",
@@ -16975,6 +16998,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "Howdy Amazon Channel"
     ],
     "rent": [
@@ -17528,7 +17552,7 @@
    "tipo": "movie",
    "titulo": "Hokum",
    "fecha": "2026-04-29",
-   "poster": "/hzOJEzqrOtwXbPw1U5nZMvTaljQ.jpg",
+   "poster": "/2QWNAVN9TQH70V9gLnk5ECC8v3J.jpg",
    "fondo": "/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
    "puntaje": 6.8,
    "sinopsis": "Un escritor especializado en historias de terror decide viajar a una posada de Irlanda con la intención de esparcir en la zona las cenizas de sus difuntos padres. Lo que no sabe es que la posada es un lugar maldito habitado por una bruja. O eso cuentan los lugareños que viven cerca del lugar...",
@@ -18537,8 +18561,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -21343,8 +21367,8 @@
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "puntaje": 7.3,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "En digital en EE.UU. (Fandango At Home)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -21352,7 +21376,11 @@
    "cine_ar": "2026-12-17",
    "cine_us": "2026-12-18",
    "plataformas": {},
-   "plataformas_us": {},
+   "plataformas_us": {
+    "buy": [
+     "Fandango At Home"
+    ]
+   },
    "link": null,
    "director": [
     "Denis Villeneuve"
@@ -21372,7 +21400,7 @@
     "Aventura"
    ],
    "agregada": "2026-07-23",
-   "hd_desde": null,
+   "hd_desde": "2026-12-19",
    "prioridad": true,
    "en_play": true,
    "en_cc": true
@@ -21541,8 +21569,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -21742,7 +21770,7 @@
    "puntaje": 6.8,
    "sinopsis": "Refleja una sociedad en la que los diseñadores de juegos son venerados como ídolos y los jugadores pueden entrar orgánicamente en los juegos. Alegra Geller es la autora eXistenZ, el juego más original, que impide a los usuarios distinguir los límites entre la realidad y la fantasía.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Howdy Amazon Channel, Amazon Video, Apple TV Store)",
+   "motivo": "En digital en EE.UU. (Eternal Family, Howdy Amazon Channel, Amazon Video)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -21752,6 +21780,7 @@
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
+     "Eternal Family",
      "Howdy Amazon Channel"
     ],
     "rent": [
@@ -23960,7 +23989,7 @@
    "puntaje": 6.5,
    "sinopsis": "54 chicas se tiran a las vías del tren. Este suceso es sólo el principio de una serie de suicidios en cadena que se extiende por todo Japón. ¿Tendrá algo que ver el nuevo grupo musical Desert? El detective Kuroda intentará encontrar la respuesta, que no será tan sencilla como él desearía...",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Screambox Amazon Channel, Midnight Pulp, Midnight Pulp Amazon Channel)",
+   "motivo": "En digital en EE.UU. (Screambox, Screambox Amazon Channel, Midnight Pulp)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -23970,6 +23999,7 @@
    "plataformas": {},
    "plataformas_us": {
     "flatrate": [
+     "Screambox",
      "Screambox Amazon Channel",
      "Midnight Pulp",
      "Midnight Pulp Amazon Channel",
@@ -24562,6 +24592,9 @@
    "plataformas": {
     "flatrate": [
      "Artiflix"
+    ],
+    "rent": [
+     "Pijama Films"
     ]
    },
    "plataformas_us": {
@@ -24577,7 +24610,8 @@
      "Apple TV Store",
      "Google Play Movies",
      "YouTube",
-     "Fandango At Home"
+     "Fandango At Home",
+     "Pijama Films"
     ],
     "buy": [
      "Amazon Video",
@@ -24820,14 +24854,18 @@
    "puntaje": 7.5,
    "sinopsis": "Anna, una rica joven romana, su novio y Claudia, su mejor amiga, se embarcan en un crucero veraniego entre las escarpadas islas sicilianas...",
    "hd": true,
-   "motivo": "En digital en EE.UU. (HBO Max Amazon Channel, Criterion Channel, HBO Max)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "1961-03-04",
-   "plataformas": {},
+   "plataformas": {
+    "rent": [
+     "Pijama Films"
+    ]
+   },
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
@@ -24837,7 +24875,8 @@
     "rent": [
      "Amazon Video",
      "Apple TV Store",
-     "Fandango At Home"
+     "Fandango At Home",
+     "Pijama Films"
     ],
     "buy": [
      "Amazon Video",
@@ -24845,7 +24884,7 @@
      "Fandango At Home"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/5165-l-avventura/watch?locale=AR",
    "director": [
     "Michelangelo Antonioni"
    ],
@@ -26223,7 +26262,7 @@
    "fecha": "2026-09-23",
    "poster": "/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
    "fondo": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-   "puntaje": 7.2,
+   "puntaje": 7.3,
    "sinopsis": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -26284,6 +26323,9 @@
    "cine_ar": "2026-09-17",
    "cine_us": "2026-09-18",
    "plataformas": {
+    "flatrate": [
+     "HBO Max"
+    ],
     "rent": [
      "MovistarTV"
     ],
@@ -26517,6 +26559,7 @@
      "Fandor",
      "Night Flight Plus",
      "OVID",
+     "Screambox",
      "Fandor Amazon Channel",
      "Screambox Amazon Channel",
      "Midnight Pulp",
