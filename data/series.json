@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T17:24:00.176758+00:00",
+ "actualizado": "2026-12-21T05:38:42.166417+00:00",
  "series": [
   {
    "id": 308007,
@@ -86,7 +86,7 @@
     "fecha": "2026-12-18",
     "t": 1,
     "e": 11,
-    "nombre": "Episodio 11"
+    "nombre": "Querido Shinpei"
    },
    "proximo": {
     "id": 7928211,
@@ -132,13 +132,6 @@
    "estado": "Returning Series",
    "proximos": [
     {
-     "id": 7906184,
-     "fecha": "2026-12-20",
-     "t": 1,
-     "e": 36,
-     "nombre": "Episodio 36"
-    },
-    {
      "id": 7906187,
      "fecha": "2026-12-27",
      "t": 1,
@@ -159,7 +152,7 @@
     "fecha": "2026-12-20",
     "t": 1,
     "e": 36,
-    "nombre": "Episodio 36"
+    "nombre": "El tiempo todo lo cura"
    },
    "plataformas": {
     "flatrate": [
