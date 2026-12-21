@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T05:38:42.166417+00:00",
+ "actualizado": "2026-12-21T21:11:40.390651+00:00",
  "series": [
   {
    "id": 308007,
@@ -141,18 +141,18 @@
    ],
    "temporadas": 1,
    "ultimo": {
-    "id": 7906182,
-    "fecha": "2026-12-13",
-    "t": 1,
-    "e": 35,
-    "nombre": "Los dos solos"
-   },
-   "proximo": {
     "id": 7906184,
     "fecha": "2026-12-20",
     "t": 1,
     "e": 36,
     "nombre": "El tiempo todo lo cura"
+   },
+   "proximo": {
+    "id": 7906187,
+    "fecha": "2026-12-27",
+    "t": 1,
+    "e": 37,
+    "nombre": "Episodio 37"
    },
    "plataformas": {
     "flatrate": [
@@ -163,7 +163,7 @@
    "manual": true,
    "progreso": null,
    "prioridad": false,
-   "resumen": "Próximo: T1 E36"
+   "resumen": "Próximo: T1 E37"
   },
   {
    "id": 105248,

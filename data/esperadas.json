@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T05:38:42.166417+00:00",
+ "actualizado": "2026-12-21T21:11:40.390651+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -2669,6 +2669,7 @@
      "fuboTV",
      "Paramount Plus Premium",
      "Paramount Plus Essential",
+     "Philo",
      "Paramount+ Amazon Channel",
      "Paramount+ Roku Premium Channel"
     ],
@@ -5882,10 +5883,10 @@
    ],
    "reparto": [
     "Judy Garland",
+    "Frank Morgan",
     "Ray Bolger",
-    "Jack Haley",
     "Bert Lahr",
-    "Frank Morgan"
+    "Jack Haley"
    ],
    "trailer": null,
    "lema": "GAIETY! GLORY! GLAMOUR!",
@@ -8951,8 +8952,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Maggie Kang",
-    "Chris Appelhans"
+    "Chris Appelhans",
+    "Maggie Kang"
    ],
    "reparto": [
     "Arden Cho",
@@ -9784,8 +9785,8 @@
    },
    "link": "https://www.themoviedb.org/movie/872-singin-in-the-rain/watch?locale=AR",
    "director": [
-    "Stanley Donen",
-    "Gene Kelly"
+    "Gene Kelly",
+    "Stanley Donen"
    ],
    "reparto": [
     "Gene Kelly",
@@ -10048,6 +10049,7 @@
     "flatrate": [
      "Hulu",
      "fuboTV",
+     "Philo",
      "YouTube TV",
      "AMC"
     ],
@@ -12406,7 +12408,7 @@
    "fecha": "2023-06-08",
    "poster": "/s7LIE7oNZ6WU4ajf1FaXWyMYdpX.jpg",
    "fondo": "/dExUxMWt0UjS93waeCGYeDr1D7m.jpg",
-   "puntaje": 6.4,
+   "puntaje": 6.5,
    "sinopsis": "En 1955, colegiales y padres de todo el país se reúnen para un concurso escolar dedicado a la observación de fenómenos astronómicos (Junior Stargazer Convention) que se lleva a cabo en una ciudad ficticia del desierto estadounidense llamada Asteroid City. La convención se verá espectacularmente interrumpida por eventos que cambian el mundo.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -12957,10 +12959,12 @@
      "Diamond Films Plus Amazon Channel"
     ],
     "rent": [
+     "Apple TV Store",
      "Claro video",
      "Amazon Video"
     ],
     "buy": [
+     "Apple TV Store",
      "Amazon Video"
     ]
    },
@@ -13111,8 +13115,8 @@
    },
    "link": "https://www.themoviedb.org/movie/283566-shin-evuangerion-ju-chang-ban/watch?locale=AR",
    "director": [
-    "中山勝一",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Mahiro Maeda"
    ],
    "reparto": [
     "緒方恵美",
@@ -15371,8 +15375,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Kazuya Tsurumaki",
-    "Masayuki"
+    "Masayuki",
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -16036,6 +16040,12 @@
    "plataformas": {
     "flatrate": [
      "Universal+ Amazon Channel"
+    ],
+    "rent": [
+     "Apple TV Store"
+    ],
+    "buy": [
+     "Apple TV Store"
     ]
    },
    "plataformas_us": {
@@ -16757,7 +16767,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "Howdy Amazon Channel"
     ],
     "rent": [
@@ -17082,14 +17091,21 @@
    "puntaje": 8.1,
    "sinopsis": "A finales del siglo XIX, el doctor Frederick Treves descubre en un circo a un hombre llamado John Merrick. Se trata de un ciudadano británico con la cabeza monstruosamente deformada, que vive en una situación de constante humillación y sufrimiento al ser exhibido diariamente como una atracción de feria.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Criterion Channel, Amazon Video, Apple TV Store)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": "1980-12-11",
    "cine_us": "1980-10-10",
-   "plataformas": {},
+   "plataformas": {
+    "rent": [
+     "Apple TV Store"
+    ],
+    "buy": [
+     "Apple TV Store"
+    ]
+   },
    "plataformas_us": {
     "flatrate": [
      "Criterion Channel"
@@ -17109,7 +17125,7 @@
      "Fandango At Home"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/1955-the-elephant-man/watch?locale=AR",
    "director": [
     "David Lynch"
    ],
@@ -18296,8 +18312,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -20059,7 +20075,7 @@
    "titulo": "La matanza de Texas",
    "fecha": "2003-10-17",
    "poster": "/6GVnIHoUDsqf1ICQR9ovRReuNke.jpg",
-   "fondo": "/xnShZK7y4lupUmXghz75HRSooW9.jpg",
+   "fondo": "/kXJhIU1L67GKvE4uZXVHRKNR1lS.jpg",
    "puntaje": 6.3,
    "sinopsis": "Durante un viaje de Texas a México, un grupo de jóvenes recoge a una autoestopista ensangrentada que asegura que es la única superviviente de una masacre ocurrida la noche anterior en una casa cercana. Remake del clásico homónimo de Tobe Hooper (1974).",
    "hd": true,
@@ -20895,7 +20911,7 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jerry Zucker",
+    "Jim Abrahams",
     "David Zucker"
    ],
    "reparto": [
@@ -21061,8 +21077,8 @@
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "puntaje": 7.4,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-   "hd": true,
-   "motivo": "En digital en EE.UU. (Fandango At Home)",
+   "hd": false,
+   "motivo": null,
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
@@ -21070,11 +21086,7 @@
    "cine_ar": "2026-12-17",
    "cine_us": "2026-12-18",
    "plataformas": {},
-   "plataformas_us": {
-    "buy": [
-     "Fandango At Home"
-    ]
-   },
+   "plataformas_us": {},
    "link": null,
    "director": [
     "Denis Villeneuve"
@@ -21091,7 +21103,8 @@
    "duracion": 150,
    "generos": [
     "Ciencia ficción",
-    "Drama"
+    "Drama",
+    "Acción"
    ],
    "agregada": "2026-07-23",
    "hd_desde": "2026-12-19",
@@ -21104,7 +21117,7 @@
    "titulo": "Vengadores: Secret Wars",
    "fecha": "2027-12-15",
    "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-   "fondo": "/gVP6f18IOg9XPaSvTJlT4vJZbVV.jpg",
+   "fondo": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
    "puntaje": 0.0,
    "sinopsis": "Segunda de las dos películas de Los Vengadores para la Fase 6 del MCU.",
    "hd": false,
@@ -21679,6 +21692,7 @@
      "MGM Plus Roku Premium Channel",
      "YouTube TV",
      "MGM Plus",
+     "TCM",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -24977,7 +24991,7 @@
    "tipo": "movie",
    "titulo": "Speed: Máxima potencia",
    "fecha": "1994-06-09",
-   "poster": "/24xjQmn6N0JiJ7Tgpmtir8VELSw.jpg",
+   "poster": "/k6JO7DnhELYBthkuURgI8qJ3ArE.jpg",
    "fondo": "/lywmuPU5Hr1Mnpb9UGeDbILmkTx.jpg",
    "puntaje": 7.2,
    "sinopsis": "Jack Traven es un intrépido policía de Los Angeles. La supervivencia en esta ciudad para un agente de la ley no es tarea fácil, pero Jack, además de disfrutar de una proverbial buena suerte, conoce perfectamente los trucos para sortear el peligro. Sin embargo, tendrá que afrontar una dura prueba cuando queda atrapado en un autobús urbano que lleva instalada una bomba programada para explotar si el vehículo disminuye su velocidad a menos de 50 millas por hora (80km/h). Empieza así una loca carrera por la ciudad.",
@@ -25106,7 +25120,7 @@
    "fecha": "2026-12-25",
    "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
    "fondo": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-   "puntaje": 1.0,
+   "puntaje": 5.5,
    "sinopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes que transformaron radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
    "hd": false,
    "motivo": null,
@@ -25659,7 +25673,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "GuideDoc",
      "DocAlliance Films"
     ],
     "rent": [
@@ -26690,8 +26703,8 @@
    "id": 1003596,
    "tipo": "movie",
    "titulo": "Vengadores: Doomsday",
-   "fecha": "2026-12-15",
-   "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "fecha": "2026-12-16",
+   "poster": "/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "puntaje": 6.7,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -26701,7 +26714,7 @@
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
-   "cine_ar": "2026-12-15",
+   "cine_ar": "2026-12-17",
    "cine_us": "2026-12-18",
    "plataformas": {},
    "plataformas_us": {},
