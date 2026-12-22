@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T21:11:40.390651+00:00",
+ "actualizado": "2026-12-22T06:45:16.560585+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -739,8 +739,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Valerie Faris",
-    "Jonathan Dayton"
+    "Jonathan Dayton",
+    "Valerie Faris"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -6358,8 +6358,8 @@
    },
    "link": "https://www.themoviedb.org/movie/77338-intouchables/watch?locale=AR",
    "director": [
-    "Éric Toledano",
-    "Olivier Nakache"
+    "Olivier Nakache",
+    "Éric Toledano"
    ],
    "reparto": [
     "François Cluzet",
@@ -8952,8 +8952,8 @@
    },
    "link": "https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=AR",
    "director": [
-    "Chris Appelhans",
-    "Maggie Kang"
+    "Maggie Kang",
+    "Chris Appelhans"
    ],
    "reparto": [
     "Arden Cho",
@@ -14844,8 +14844,8 @@
    "duracion": 141,
    "generos": [
     "Suspense",
-    "Crimen",
-    "Comedia"
+    "Comedia",
+    "Drama"
    ],
    "agregada": "2026-05-23",
    "hd_desde": null,
@@ -15375,8 +15375,8 @@
    },
    "link": "https://www.themoviedb.org/movie/15137-evuangerion-xin-ju-chang-ban-xu/watch?locale=AR",
    "director": [
-    "Masayuki",
-    "Kazuya Tsurumaki"
+    "Kazuya Tsurumaki",
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -16704,7 +16704,7 @@
    "fecha": "2001-06-08",
    "poster": "/izw41PkE8y891yraO6fN1tCNmOG.jpg",
    "fondo": "/orIxqUMEcU3DT7qCs16Si8KWjBO.jpg",
-   "puntaje": 7.5,
+   "puntaje": 7.4,
    "sinopsis": "Las vidas de Julio y Tenoch, dos jóvenes mexicanos de 17 años, están regidas por su apetito sexual, su amistad, y por su deseo de alcanzar la madurez. Durante una festiva tarde de boda con sus familias, conocen a Luisa, una española de 28 años.",
    "hd": true,
    "motivo": "Salió en Blu-ray/DVD (2003-05-22)",
@@ -18312,8 +18312,8 @@
    },
    "link": null,
    "director": [
-    "Michael Powell",
-    "Emeric Pressburger"
+    "Emeric Pressburger",
+    "Michael Powell"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -19596,8 +19596,7 @@
    "lema": "No temas a la oscuridad. Abrázala.",
    "duracion": 120,
    "generos": [
-    "Terror",
-    "Fantasía"
+    "Terror"
    ],
    "agregada": "2026-06-30",
    "hd_desde": null,
@@ -21096,7 +21095,7 @@
     "Zendaya",
     "Jason Momoa",
     "Florence Pugh",
-    "Rebecca Ferguson"
+    "Anya Taylor-Joy"
    ],
    "trailer": "qdfXYN5kMBY",
    "lema": "La conclusión épica.",
@@ -21272,8 +21271,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Gastón Duprat",
-    "Mariano Cohn"
+    "Mariano Cohn",
+    "Gastón Duprat"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -25471,8 +25470,8 @@
    },
    "link": "https://www.themoviedb.org/movie/109414-this-is-the-end/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -26543,7 +26542,7 @@
    "fecha": "2026-11-03",
    "poster": "/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
    "fondo": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-   "puntaje": 7.6,
+   "puntaje": 7.7,
    "sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
    "hd": false,
    "motivo": null,
@@ -26705,8 +26704,8 @@
    "titulo": "Vengadores: Doomsday",
    "fecha": "2026-12-16",
    "poster": "/bxTNYdKlyTjSQRByQDprkOvlouN.jpg",
-   "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-   "puntaje": 6.7,
+   "fondo": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+   "puntaje": 6.6,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
    "motivo": null,
