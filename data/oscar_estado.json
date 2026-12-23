@@ -26,6 +26,11 @@
     ]
    },
    "plataformas_us": {
+    "rent": [
+     "Amazon Video",
+     "Apple TV Store",
+     "Fandango At Home"
+    ],
     "buy": [
      "Amazon Video",
      "Apple TV Store",
@@ -77,7 +82,8 @@
     "rent": [
      "Amazon Video",
      "Apple TV Store",
-     "Fandango At Home"
+     "Fandango At Home",
+     "Plex"
     ],
     "buy": [
      "Amazon Video",
@@ -520,19 +526,35 @@
    "titulo": "Club Kid",
    "fecha": "2026-11-04",
    "poster": "/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-   "fondo": "/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
-   "puntaje": 8.0,
+   "fondo": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+   "puntaje": 7.9,
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Google Play Movies)",
    "digital_ar": null,
    "digital_us": "2026-12-22",
    "digital_proximo": null,
-   "digital_sin_confirmar": "2026-12-22",
+   "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "2026-11-06",
    "plataformas": {},
-   "plataformas_us": {},
+   "plataformas_us": {
+    "rent": [
+     "Amazon Video",
+     "Apple TV Store",
+     "Google Play Movies",
+     "YouTube",
+     "Fandango At Home",
+     "Plex"
+    ],
+    "buy": [
+     "Amazon Video",
+     "Apple TV Store",
+     "Google Play Movies",
+     "YouTube",
+     "Fandango At Home"
+    ]
+   },
    "link": null,
    "director": [
     "Jordan Firstman"

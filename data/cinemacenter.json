@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T05:58:30.453663+00:00",
+ "actualizado": "2026-12-23T19:05:31.492631+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
@@ -187,6 +187,17 @@
    "mia": false
   },
   {
+   "titulo": "Witch On The Holy Night",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3726_img2.jpg",
+   "genero": "Animación",
+   "id": 920167,
+   "poster": "/iPyunhbB86AeG7SBnV8oJwIEdmi.jpg",
+   "fondo": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
+   "sinopsis": "Aoko Aozaki, una estudiante normal de secundaria, es realmente una bruja que vive en el mundo moderno… aunque aún es solo una aprendiz. Mientras, pasa los días junto con su compañera de piso, Alice Kuonji, esforzándose por convertirse en una bruja hecha y derecha...  La chica conoce a un chico.  Este es el comienzo de la historia de una joven, la historia de una bruja.",
+   "fecha": "2026-11-20",
+   "mia": false
+  },
+  {
    "titulo": "Nunca Olvides Que Te Quiero",
    "img_cine": "https://www.cinemacenter.com.ar/img_movies/3637_img2.jpg",
    "genero": "Drama",
@@ -344,6 +355,12 @@
    "fondo": "/r7oFHcqNHbedefw5fPh9ETfTZK5.jpg",
    "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo.",
    "fecha": "2027-04-28",
+   "mia": false
+  },
+  {
+   "titulo": "Todos Menos Fantasmas",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3725_img2.jpg",
+   "genero": "Comedia",
    "mia": false
   },
   {
