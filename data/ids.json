@@ -2426,5 +2426,12 @@
   "sinopsis": "Aoko Aozaki, una estudiante normal de secundaria, es realmente una bruja que vive en el mundo moderno… aunque aún es solo una aprendiz. Mientras, pasa los días junto con su compañera de piso, Alice Kuonji, esforzándose por convertirse en una bruja hecha y derecha...  La chica conoce a un chico.  Este es el comienzo de la historia de una joven, la historia de una bruja.",
   "fecha": "2026-11-20"
  },
- "carte|Todos Menos Fantasmas": null
+ "carte|Todos Menos Fantasmas": null,
+ "carte|Artificial": {
+  "id": 1492198,
+  "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+  "fondo": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+  "sinopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes que transformaron radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
+  "fecha": "2026-12-25"
+ }
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:05:31.493234+00:00",
+ "actualizado": "2026-12-24T06:00:11.018361+00:00",
  "pelis_hoy": [
   {
    "id": 1003596,
@@ -15,10 +15,10 @@
    "id": 1457866,
    "tipo": "movie",
    "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-25",
+   "fecha": "2026-11-24",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "fondo": "/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-   "puntaje": 7.7,
+   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "puntaje": 7.4,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
   },
   {
@@ -42,16 +42,6 @@
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
   },
   {
-   "id": 940009,
-   "tipo": "movie",
-   "titulo": "Ray Gunn",
-   "fecha": "2026-12-02",
-   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-   "puntaje": 7.9,
-   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
-  },
-  {
    "id": 969681,
    "tipo": "movie",
    "titulo": "Spider-Man: Brand New Day",
@@ -60,6 +50,16 @@
    "fondo": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
    "puntaje": 8.4,
    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
+  },
+  {
+   "id": 940009,
+   "tipo": "movie",
+   "titulo": "Ray Gunn",
+   "fecha": "2026-12-02",
+   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+   "puntaje": 7.9,
+   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
   },
   {
    "id": 1368337,
@@ -72,14 +72,14 @@
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
   },
   {
-   "id": 1177369,
+   "id": 1620334,
    "tipo": "movie",
-   "titulo": "The Legend of Zelda",
-   "fecha": "2027-04-28",
-   "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-   "fondo": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo."
+   "titulo": "La venganza",
+   "fecha": "2026-12-23",
+   "poster": "/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
+   "fondo": "/ykoBM2aDAdtARmsXEtJasqjLK2u.jpg",
+   "puntaje": 6.0,
+   "sinopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma."
   },
   {
    "id": 1117898,
@@ -88,28 +88,18 @@
    "fecha": "2026-10-31",
    "poster": "/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
    "fondo": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-   "puntaje": 7.0,
+   "puntaje": 6.9,
    "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
   },
   {
-   "id": 1620334,
+   "id": 1177369,
    "tipo": "movie",
-   "titulo": "La venganza",
-   "fecha": "2026-12-23",
-   "poster": "/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
-   "fondo": "/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
-   "puntaje": 6.0,
-   "sinopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma."
-  },
-  {
-   "id": 1260649,
-   "tipo": "movie",
-   "titulo": "Jumanji: Mundo abierto",
-   "fecha": "2026-12-23",
-   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "fondo": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
+   "titulo": "The Legend of Zelda",
+   "fecha": "2027-04-28",
+   "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+   "fondo": "/zaW5nQLEloW4SHlaOjvZsxaJRzD.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo."
   },
   {
    "id": 1300926,
@@ -132,14 +122,14 @@
    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
   },
   {
-   "id": 1286656,
+   "id": 1260649,
    "tipo": "movie",
-   "titulo": "Yo soy Rocky",
-   "fecha": "2026-11-06",
-   "poster": "/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
-   "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico."
+   "titulo": "Jumanji: Mundo abierto",
+   "fecha": "2026-12-23",
+   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "fondo": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "puntaje": 7.6,
+   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
   },
   {
    "id": 1421903,
@@ -152,24 +142,14 @@
    "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
   },
   {
-   "id": 1540936,
+   "id": 1286656,
    "tipo": "movie",
-   "titulo": "Todo menos Fantasmas",
-   "fecha": "2027-05-05",
-   "poster": "/lz3SsAS2QK2MQObFgKRWzTM2axh.jpg",
-   "fondo": "/nBaJq33Gcbix1IAKnGpfukJvWtw.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "Cuando un grupo de aspirantes a «cazafantasmas» que buscan fama se ve superado por la situación, las cosas se descontrolan de manera salvaje y aterradora."
-  },
-  {
-   "id": 1300968,
-   "tipo": "movie",
-   "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-   "fecha": "2026-11-18",
-   "poster": "/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-   "fondo": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-   "puntaje": 7.6,
-   "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy."
+   "titulo": "Yo soy Rocky",
+   "fecha": "2026-11-06",
+   "poster": "/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+   "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico."
   },
   {
    "id": 1423191,
@@ -190,6 +170,26 @@
    "fondo": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
    "puntaje": 8.1,
    "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla."
+  },
+  {
+   "id": 1765072,
+   "tipo": "movie",
+   "titulo": "Puedes verlo todo",
+   "fecha": "2026-10-16",
+   "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+   "fondo": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años."
+  },
+  {
+   "id": 1540936,
+   "tipo": "movie",
+   "titulo": "Todo menos Fantasmas",
+   "fecha": "2027-05-05",
+   "poster": "/lz3SsAS2QK2MQObFgKRWzTM2axh.jpg",
+   "fondo": "/A7XKNgNmPqcPqy46hPnwkmRaXyE.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Cuando un grupo de aspirantes a «cazafantasmas» que buscan fama se ve superado por la situación, las cosas se descontrolan de manera salvaje y aterradora."
   },
   {
    "id": 1400940,
@@ -224,6 +224,16 @@
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
   },
   {
+   "id": 1457866,
+   "tipo": "movie",
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "fecha": "2026-11-24",
+   "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "puntaje": 7.4,
+   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
+  },
+  {
    "id": 940009,
    "tipo": "movie",
    "titulo": "Ray Gunn",
@@ -244,36 +254,6 @@
    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
   },
   {
-   "id": 1457866,
-   "tipo": "movie",
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-25",
-   "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "fondo": "/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-   "puntaje": 7.7,
-   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
-  },
-  {
-   "id": 1117898,
-   "tipo": "movie",
-   "titulo": "El gato con sombrero",
-   "fecha": "2026-10-31",
-   "poster": "/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-   "fondo": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-   "puntaje": 7.0,
-   "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
-  },
-  {
-   "id": 656908,
-   "tipo": "movie",
-   "titulo": "Ramayana: El Nacimiento de una Leyenda",
-   "fecha": "2026-11-05",
-   "poster": "/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-   "fondo": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores."
-  },
-  {
    "id": 1368337,
    "tipo": "movie",
    "titulo": "La Odisea",
@@ -282,6 +262,26 @@
    "fondo": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
    "puntaje": 8.0,
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
+  },
+  {
+   "id": 1117898,
+   "tipo": "movie",
+   "titulo": "El gato con sombrero",
+   "fecha": "2026-10-31",
+   "poster": "/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+   "fondo": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+   "puntaje": 6.9,
+   "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
+  },
+  {
+   "id": 1585239,
+   "tipo": "movie",
+   "titulo": "Club Kid",
+   "fecha": "2026-11-04",
+   "poster": "/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
+   "fondo": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+   "puntaje": 7.9,
+   "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
   },
   {
    "id": 1286656,
@@ -294,14 +294,24 @@
    "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico."
   },
   {
-   "id": 1248832,
+   "id": 791523,
    "tipo": "movie",
-   "titulo": "Digger",
-   "fecha": "2026-09-28",
-   "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "fecha": "2026-10-22",
+   "poster": "/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+   "fondo": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
+  },
+  {
+   "id": 1300926,
+   "tipo": "movie",
+   "titulo": "Angry Birds 3: La Pelicula",
+   "fecha": "2026-12-23",
+   "poster": "/Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
+   "fondo": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+   "puntaje": 6.4,
+   "sinopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo."
   },
   {
    "id": 1381273,
@@ -314,14 +324,64 @@
    "sinopsis": "Dos hermanos se ven envueltos en un plan que resulta ser demasiado bueno para ser verdad. Mientras intentan desenvolverse en el peligroso mundo de la mafia rusa, los lazos familiares comienzan a resquebrajarse, con consecuencias que cambiarán sus vidas."
   },
   {
+   "id": 1423191,
+   "tipo": "movie",
+   "titulo": "Resident Evil",
+   "fecha": "2026-09-16",
+   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
+  },
+  {
    "id": 1623160,
    "tipo": "movie",
    "titulo": "En nombre de otro",
    "fecha": "2026-12-11",
    "poster": "/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
    "fondo": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.8,
    "sinopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica."
+  },
+  {
+   "id": 1260649,
+   "tipo": "movie",
+   "titulo": "Jumanji: Mundo abierto",
+   "fecha": "2026-12-23",
+   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "fondo": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "puntaje": 7.6,
+   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
+  },
+  {
+   "id": 1421903,
+   "tipo": "movie",
+   "titulo": "Licantropo",
+   "fecha": "2026-12-24",
+   "poster": "/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+   "fondo": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+   "puntaje": 7.8,
+   "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
+  },
+  {
+   "id": 1339713,
+   "tipo": "movie",
+   "titulo": "Obsession",
+   "fecha": "2026-05-13",
+   "poster": "/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+   "fondo": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla."
+  },
+  {
+   "id": 1870711,
+   "tipo": "movie",
+   "titulo": "Avengers: Doomsday World Premiere",
+   "fecha": "2026-12-14",
+   "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+   "fondo": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+   "puntaje": 6.3,
+   "sinopsis": ""
   },
   {
    "id": 1400940,
@@ -334,74 +394,14 @@
    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo."
   },
   {
-   "id": 1515392,
+   "id": 1177369,
    "tipo": "movie",
-   "titulo": "Un mal día",
-   "fecha": "2026-12-11",
-   "poster": "/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-   "fondo": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-   "puntaje": 6.2,
-   "sinopsis": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija."
-  },
-  {
-   "id": 1381071,
-   "tipo": "movie",
-   "titulo": "Godzilla Minus Zero",
-   "fecha": "2026-11-03",
-   "poster": "/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-   "fondo": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-   "puntaje": 7.7,
-   "sinopsis": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante."
-  },
-  {
-   "id": 1084244,
-   "tipo": "movie",
-   "titulo": "Toy Story 5",
-   "fecha": "2026-06-17",
-   "poster": "/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-   "fondo": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-   "puntaje": 8.2,
-   "sinopsis": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar."
-  },
-  {
-   "id": 1870711,
-   "tipo": "movie",
-   "titulo": "Avengers: Doomsday World Premiere",
-   "fecha": "2026-12-14",
-   "poster": "/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-   "fondo": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
-   "puntaje": 6.4,
-   "sinopsis": ""
-  },
-  {
-   "id": 1417487,
-   "tipo": "movie",
-   "titulo": "El crucero de los ladrones",
-   "fecha": "2026-12-16",
-   "poster": "/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
-   "fondo": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-   "puntaje": 4.4,
-   "sinopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar."
-  },
-  {
-   "id": 1375441,
-   "tipo": "movie",
-   "titulo": "Primetime",
-   "fecha": "2026-09-23",
-   "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-   "fondo": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-   "puntaje": 6.7,
-   "sinopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión."
-  },
-  {
-   "id": 1559982,
-   "tipo": "movie",
-   "titulo": "Dulce Destino",
-   "fecha": "2026-12-16",
-   "poster": "/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-   "fondo": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-   "puntaje": 7.7,
-   "sinopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad."
+   "titulo": "The Legend of Zelda",
+   "fecha": "2027-04-28",
+   "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+   "fondo": "/zaW5nQLEloW4SHlaOjvZsxaJRzD.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo."
   }
  ],
  "series_hoy": [
@@ -411,7 +411,7 @@
    "titulo": "Eşref Tek",
    "fecha": "2026-12-15",
    "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-   "fondo": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+   "fondo": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
    "puntaje": 8.9,
    "sinopsis": ""
   },
@@ -422,7 +422,7 @@
    "fecha": "2026-11-12",
    "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
    "fondo": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-   "puntaje": 6.1,
+   "puntaje": 6.2,
    "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
   },
   {
@@ -466,16 +466,6 @@
    "sinopsis": "La emoción se palpa en el colegio Cuervo Nocturno ante el inminente Torneo Intercasas de Cambio Mágico. Leona Kingscholar, líder de la Casa Savanaclaw, está decidido a ganar, pero una serie de misteriosos accidentes empieza a afectar a los alumnos. A petición del director, Yu y Grim inician una investigación que destapará una verdad impactante."
   },
   {
-   "id": 64840,
-   "tipo": "tv",
-   "titulo": "Señal",
-   "fecha": "2016-01-22",
-   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
-   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
-  },
-  {
    "id": 250670,
    "tipo": "tv",
    "titulo": "Maxton Hall: Un mundo entre nosotros",
@@ -486,24 +476,14 @@
    "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
   },
   {
-   "id": 153312,
+   "id": 64840,
    "tipo": "tv",
-   "titulo": "Tulsa King",
-   "fecha": "2022-11-13",
-   "poster": "/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
-  },
-  {
-   "id": 344113,
-   "tipo": "tv",
-   "titulo": "情执",
-   "fecha": "",
-   "poster": "/lJmiFiSllY9G3jJSZfkojJhzzkX.jpg",
-   "fondo": null,
-   "puntaje": 0.0,
-   "sinopsis": ""
+   "titulo": "Señal",
+   "fecha": "2016-01-22",
+   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
   },
   {
    "id": 296244,
@@ -512,58 +492,8 @@
    "fecha": "2026-12-18",
    "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "fondo": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-   "puntaje": 8.4,
+   "puntaje": 8.6,
    "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos."
-  },
-  {
-   "id": 249522,
-   "tipo": "tv",
-   "titulo": "Beast Games",
-   "fecha": "2024-12-19",
-   "poster": "/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
-   "fondo": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!"
-  },
-  {
-   "id": 84773,
-   "tipo": "tv",
-   "titulo": "El Señor de los Anillos: Los Anillos de Poder",
-   "fecha": "2022-09-01",
-   "poster": "/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-   "fondo": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-   "puntaje": 7.2,
-   "sinopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición."
-  },
-  {
-   "id": 313346,
-   "tipo": "tv",
-   "titulo": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-   "fecha": "2026-10-07",
-   "poster": "/lEUUMZ8zylAPP797UMugdYjuxRP.jpg",
-   "fondo": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-   "puntaje": 8.5,
-   "sinopsis": "Tras ser expulsado de su gremio después de dedicar años a fortalecer el equipo de sus compañeros con magia, Rein recupera el poder que les había otorgado y lo concentra en su propia espada. Libre por primera vez, emprende una nueva vida como aventurero, donde conocerá a otros inadaptados con los que luchará contra monstruos y buscará hacerse un lugar en un mundo mágico."
-  },
-  {
-   "id": 284200,
-   "tipo": "tv",
-   "titulo": "新聊斋",
-   "fecha": "2026-12-16",
-   "poster": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
-   "fondo": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
-   "puntaje": 7.8,
-   "sinopsis": ""
-  },
-  {
-   "id": 291507,
-   "tipo": "tv",
-   "titulo": "El cuerpo",
-   "fecha": "2026-11-11",
-   "poster": "/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-   "fondo": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
-   "puntaje": 8.0,
-   "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
   },
   {
    "id": 130853,
@@ -586,88 +516,6 @@
    "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
   },
   {
-   "id": 248830,
-   "tipo": "tv",
-   "titulo": "Sticks: Cracks del golf",
-   "fecha": "2025-06-03",
-   "poster": "/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-   "fondo": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo."
-  },
-  {
-   "id": 220542,
-   "tipo": "tv",
-   "titulo": "Los diarios de la boticaria",
-   "fecha": "2023-10-22",
-   "poster": "/qWb0sTxRVeVOJUQQpkyO5GKRkSv.jpg",
-   "fondo": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-   "puntaje": 8.7,
-   "sinopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!"
-  }
- ],
- "series_semana": [
-  {
-   "id": 337372,
-   "tipo": "tv",
-   "titulo": "Eşref Tek",
-   "fecha": "2026-12-15",
-   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-   "fondo": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-   "puntaje": 8.9,
-   "sinopsis": ""
-  },
-  {
-   "id": 254630,
-   "tipo": "tv",
-   "titulo": "12 12 12",
-   "fecha": "2026-11-12",
-   "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-   "fondo": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-   "puntaje": 6.1,
-   "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
-  },
-  {
-   "id": 259909,
-   "tipo": "tv",
-   "titulo": "Dexter: Resurrección",
-   "fecha": "2025-07-13",
-   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "puntaje": 8.6,
-   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
-  },
-  {
-   "id": 292741,
-   "tipo": "tv",
-   "titulo": "Nocturno",
-   "fecha": "2026-10-29",
-   "poster": "/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-   "fondo": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-   "puntaje": 7.6,
-   "sinopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino."
-  },
-  {
-   "id": 224377,
-   "tipo": "tv",
-   "titulo": "Harry Potter",
-   "fecha": "2026-12-25",
-   "poster": "/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-   "fondo": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-   "puntaje": 6.6,
-   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
-  },
-  {
-   "id": 296244,
-   "tipo": "tv",
-   "titulo": "Frisco King",
-   "fecha": "2026-12-18",
-   "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-   "fondo": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-   "puntaje": 8.4,
-   "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos."
-  },
-  {
    "id": 153312,
    "tipo": "tv",
    "titulo": "Tulsa King",
@@ -678,44 +526,24 @@
    "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
   },
   {
-   "id": 64840,
+   "id": 291507,
    "tipo": "tv",
-   "titulo": "Señal",
-   "fecha": "2016-01-22",
-   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
-   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "titulo": "El cuerpo",
+   "fecha": "2026-11-11",
+   "poster": "/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+   "fondo": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
+  },
+  {
+   "id": 213375,
+   "tipo": "tv",
+   "titulo": "VisionQuest",
+   "fecha": "2026-10-13",
+   "poster": "/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
+   "fondo": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
    "puntaje": 8.1,
-   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
-  },
-  {
-   "id": 250670,
-   "tipo": "tv",
-   "titulo": "Maxton Hall: Un mundo entre nosotros",
-   "fecha": "2024-05-09",
-   "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-   "fondo": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-   "puntaje": 8.3,
-   "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
-  },
-  {
-   "id": 249522,
-   "tipo": "tv",
-   "titulo": "Beast Games",
-   "fecha": "2024-12-19",
-   "poster": "/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
-   "fondo": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!"
-  },
-  {
-   "id": 220542,
-   "tipo": "tv",
-   "titulo": "Los diarios de la boticaria",
-   "fecha": "2023-10-22",
-   "poster": "/qWb0sTxRVeVOJUQQpkyO5GKRkSv.jpg",
-   "fondo": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-   "puntaje": 8.7,
-   "sinopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!"
+   "sinopsis": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio q"
   },
   {
    "id": 84773,
@@ -726,16 +554,6 @@
    "fondo": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
    "puntaje": 7.2,
    "sinopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición."
-  },
-  {
-   "id": 342075,
-   "tipo": "tv",
-   "titulo": "Disney Twisted-Wonderland: La serie - El episodio de Savanaclaw",
-   "fecha": "2026-12-23",
-   "poster": "/cOCW2LqDfTQwW2x8qnJ18Su2Me7.jpg",
-   "fondo": "/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "La emoción se palpa en el colegio Cuervo Nocturno ante el inminente Torneo Intercasas de Cambio Mágico. Leona Kingscholar, líder de la Casa Savanaclaw, está decidido a ganar, pero una serie de misteriosos accidentes empieza a afectar a los alumnos. A petición del director, Yu y Grim inician una investigación que destapará una verdad impactante."
   },
   {
    "id": 256726,
@@ -758,6 +576,138 @@
    "sinopsis": ""
   },
   {
+   "id": 456,
+   "tipo": "tv",
+   "titulo": "Los Simpson",
+   "fecha": "1989-12-17",
+   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+   "fondo": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel."
+  },
+  {
+   "id": 249522,
+   "tipo": "tv",
+   "titulo": "Beast Games",
+   "fecha": "2024-12-19",
+   "poster": "/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
+   "fondo": "/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!"
+  },
+  {
+   "id": 248830,
+   "tipo": "tv",
+   "titulo": "Sticks: Cracks del golf",
+   "fecha": "2025-06-03",
+   "poster": "/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+   "fondo": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo."
+  }
+ ],
+ "series_semana": [
+  {
+   "id": 337372,
+   "tipo": "tv",
+   "titulo": "Eşref Tek",
+   "fecha": "2026-12-15",
+   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "fondo": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "puntaje": 8.9,
+   "sinopsis": ""
+  },
+  {
+   "id": 259909,
+   "tipo": "tv",
+   "titulo": "Dexter: Resurrección",
+   "fecha": "2025-07-13",
+   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "puntaje": 8.6,
+   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
+  },
+  {
+   "id": 224377,
+   "tipo": "tv",
+   "titulo": "Harry Potter",
+   "fecha": "2026-12-25",
+   "poster": "/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+   "fondo": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+   "puntaje": 6.6,
+   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+  },
+  {
+   "id": 296244,
+   "tipo": "tv",
+   "titulo": "Frisco King",
+   "fecha": "2026-12-18",
+   "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+   "fondo": "/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+   "puntaje": 8.6,
+   "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos."
+  },
+  {
+   "id": 254630,
+   "tipo": "tv",
+   "titulo": "12 12 12",
+   "fecha": "2026-11-12",
+   "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+   "fondo": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+   "puntaje": 6.2,
+   "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
+  },
+  {
+   "id": 153312,
+   "tipo": "tv",
+   "titulo": "Tulsa King",
+   "fecha": "2022-11-13",
+   "poster": "/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
+  },
+  {
+   "id": 292741,
+   "tipo": "tv",
+   "titulo": "Nocturno",
+   "fecha": "2026-10-29",
+   "poster": "/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+   "fondo": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+   "puntaje": 7.6,
+   "sinopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino."
+  },
+  {
+   "id": 256726,
+   "tipo": "tv",
+   "titulo": "A paso lento e intenso",
+   "fecha": "2026-12-11",
+   "poster": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+   "fondo": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+   "puntaje": 7.8,
+   "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
+  },
+  {
+   "id": 64840,
+   "tipo": "tv",
+   "titulo": "Señal",
+   "fecha": "2016-01-22",
+   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
+  },
+  {
+   "id": 284200,
+   "tipo": "tv",
+   "titulo": "新聊斋",
+   "fecha": "2026-12-16",
+   "poster": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+   "fondo": "/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
+   "puntaje": 7.8,
+   "sinopsis": ""
+  },
+  {
    "id": 124364,
    "tipo": "tv",
    "titulo": "From",
@@ -778,14 +728,14 @@
    "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
   },
   {
-   "id": 130853,
+   "id": 456,
    "tipo": "tv",
-   "titulo": "Mono malo",
-   "fecha": "2024-08-13",
-   "poster": "/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
-   "fondo": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-   "puntaje": 7.2,
-   "sinopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono."
+   "titulo": "Los Simpson",
+   "fecha": "1989-12-17",
+   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+   "fondo": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel."
   },
   {
    "id": 213375,
@@ -798,14 +748,64 @@
    "sinopsis": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio q"
   },
   {
-   "id": 248830,
+   "id": 250670,
    "tipo": "tv",
-   "titulo": "Sticks: Cracks del golf",
-   "fecha": "2025-06-03",
-   "poster": "/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-   "fondo": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo."
+   "titulo": "Maxton Hall: Un mundo entre nosotros",
+   "fecha": "2024-05-09",
+   "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+   "fondo": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos."
+  },
+  {
+   "id": 84773,
+   "tipo": "tv",
+   "titulo": "El Señor de los Anillos: Los Anillos de Poder",
+   "fecha": "2022-09-01",
+   "poster": "/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+   "fondo": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+   "puntaje": 7.2,
+   "sinopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición."
+  },
+  {
+   "id": 37854,
+   "tipo": "tv",
+   "titulo": "One Piece",
+   "fecha": "1999-10-20",
+   "poster": "/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+   "fondo": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+   "puntaje": 8.8,
+   "sinopsis": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece."
+  },
+  {
+   "id": 130853,
+   "tipo": "tv",
+   "titulo": "Mono malo",
+   "fecha": "2024-08-13",
+   "poster": "/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+   "fondo": "/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+   "puntaje": 7.2,
+   "sinopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono."
+  },
+  {
+   "id": 291074,
+   "tipo": "tv",
+   "titulo": "ted: the animated series",
+   "fecha": "2026-12-17",
+   "poster": "/cm11fSVRhhx2IdTNwdzp1OD1W0x.jpg",
+   "fondo": "/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+   "puntaje": 6.4,
+   "sinopsis": ""
+  },
+  {
+   "id": 85077,
+   "tipo": "tv",
+   "titulo": "The Chosen (Los elegidos)",
+   "fecha": "2019-04-21",
+   "poster": "/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+   "fondo": "/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+   "puntaje": 8.9,
+   "sinopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad."
   }
  ],
  "hoy": [
@@ -823,10 +823,10 @@
    "id": 1457866,
    "tipo": "movie",
    "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-25",
+   "fecha": "2026-11-24",
    "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-   "fondo": "/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-   "puntaje": 7.7,
+   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "puntaje": 7.4,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
   },
   {
@@ -840,16 +840,6 @@
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
   },
   {
-   "id": 337372,
-   "tipo": "tv",
-   "titulo": "Eşref Tek",
-   "fecha": "2026-12-15",
-   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-   "fondo": "/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-   "puntaje": 8.9,
-   "sinopsis": ""
-  },
-  {
    "id": 1585239,
    "tipo": "movie",
    "titulo": "Club Kid",
@@ -858,16 +848,6 @@
    "fondo": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
    "puntaje": 7.9,
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
-  },
-  {
-   "id": 940009,
-   "tipo": "movie",
-   "titulo": "Ray Gunn",
-   "fecha": "2026-12-02",
-   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-   "puntaje": 7.9,
-   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
   },
   {
    "id": 969681,
@@ -880,6 +860,16 @@
    "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
   },
   {
+   "id": 940009,
+   "tipo": "movie",
+   "titulo": "Ray Gunn",
+   "fecha": "2026-12-02",
+   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "fondo": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+   "puntaje": 7.9,
+   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
+  },
+  {
    "id": 1368337,
    "tipo": "movie",
    "titulo": "La Odisea",
@@ -890,14 +880,24 @@
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
   },
   {
-   "id": 1177369,
+   "id": 1620334,
    "tipo": "movie",
-   "titulo": "The Legend of Zelda",
-   "fecha": "2027-04-28",
-   "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-   "fondo": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo."
+   "titulo": "La venganza",
+   "fecha": "2026-12-23",
+   "poster": "/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
+   "fondo": "/ykoBM2aDAdtARmsXEtJasqjLK2u.jpg",
+   "puntaje": 6.0,
+   "sinopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma."
+  },
+  {
+   "id": 337372,
+   "tipo": "tv",
+   "titulo": "Eşref Tek",
+   "fecha": "2026-12-15",
+   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "fondo": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "puntaje": 8.9,
+   "sinopsis": ""
   },
   {
    "id": 1117898,
@@ -906,18 +906,8 @@
    "fecha": "2026-10-31",
    "poster": "/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
    "fondo": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-   "puntaje": 7.0,
+   "puntaje": 6.9,
    "sinopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad."
-  },
-  {
-   "id": 1620334,
-   "tipo": "movie",
-   "titulo": "La venganza",
-   "fecha": "2026-12-23",
-   "poster": "/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
-   "fondo": "/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
-   "puntaje": 6.0,
-   "sinopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma."
   },
   {
    "id": 254630,
@@ -926,18 +916,28 @@
    "fecha": "2026-11-12",
    "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
    "fondo": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-   "puntaje": 6.1,
+   "puntaje": 6.2,
    "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
   },
   {
-   "id": 1260649,
+   "id": 1177369,
    "tipo": "movie",
-   "titulo": "Jumanji: Mundo abierto",
-   "fecha": "2026-12-23",
-   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "fondo": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-   "puntaje": 7.6,
-   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
+   "titulo": "The Legend of Zelda",
+   "fecha": "2027-04-28",
+   "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
+   "fondo": "/zaW5nQLEloW4SHlaOjvZsxaJRzD.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo."
+  },
+  {
+   "id": 224377,
+   "tipo": "tv",
+   "titulo": "Harry Potter",
+   "fecha": "2026-12-25",
+   "poster": "/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+   "fondo": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+   "puntaje": 6.6,
+   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
   },
   {
    "id": 1300926,
@@ -960,14 +960,24 @@
    "sinopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino."
   },
   {
-   "id": 224377,
+   "id": 1260649,
+   "tipo": "movie",
+   "titulo": "Jumanji: Mundo abierto",
+   "fecha": "2026-12-23",
+   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "fondo": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+   "puntaje": 7.6,
+   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
+  },
+  {
+   "id": 259909,
    "tipo": "tv",
-   "titulo": "Harry Potter",
-   "fecha": "2026-12-25",
-   "poster": "/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-   "fondo": "/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-   "puntaje": 6.6,
-   "sinopsis": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado."
+   "titulo": "Dexter: Resurrección",
+   "fecha": "2025-07-13",
+   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "puntaje": 8.6,
+   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
   },
   {
    "id": 791523,
@@ -980,16 +990,6 @@
    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
   },
   {
-   "id": 1286656,
-   "tipo": "movie",
-   "titulo": "Yo soy Rocky",
-   "fecha": "2026-11-06",
-   "poster": "/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
-   "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico."
-  },
-  {
    "id": 1421903,
    "tipo": "movie",
    "titulo": "Licantropo",
@@ -1000,14 +1000,14 @@
    "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
   },
   {
-   "id": 259909,
+   "id": 342075,
    "tipo": "tv",
-   "titulo": "Dexter: Resurrección",
-   "fecha": "2025-07-13",
-   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "puntaje": 8.6,
-   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
+   "titulo": "Disney Twisted-Wonderland: La serie - El episodio de Savanaclaw",
+   "fecha": "2026-12-23",
+   "poster": "/cOCW2LqDfTQwW2x8qnJ18Su2Me7.jpg",
+   "fondo": "/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "La emoción se palpa en el colegio Cuervo Nocturno ante el inminente Torneo Intercasas de Cambio Mágico. Leona Kingscholar, líder de la Casa Savanaclaw, está decidido a ganar, pero una serie de misteriosos accidentes empieza a afectar a los alumnos. A petición del director, Yu y Grim inician una investigación que destapará una verdad impactante."
   }
  ]
 }
