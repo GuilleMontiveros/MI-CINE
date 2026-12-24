@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:00:11.018361+00:00",
+ "actualizado": "2026-12-24T18:52:52.769245+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -1654,6 +1654,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "HBO Max Amazon Channel",
      "HBO Max"
     ],
@@ -3120,7 +3121,7 @@
    "titulo": "Jungla de cristal",
    "fecha": "1988-07-15",
    "poster": "/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-   "fondo": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+   "fondo": "/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
    "puntaje": 7.8,
    "sinopsis": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
    "hd": true,
@@ -3829,6 +3830,7 @@
      "Amazon Video",
      "Apple TV Store",
      "Fandango At Home",
+     "FlixFling",
      "Plex"
     ],
     "buy": [
@@ -3869,7 +3871,7 @@
    "fecha": "2022-11-11",
    "poster": "/wcgPDyvKkgo2agNXcdE1eXLGzmf.jpg",
    "fondo": "/xQyGkQ8ICa4lgifGr3oZjkm3AJ2.jpg",
-   "puntaje": 7.6,
+   "puntaje": 7.5,
    "sinopsis": "Al crecer en la era de Arizona posterior a la Segunda Guerra Mundial, un niño llamado Sammy Fabelman descubre un secreto familiar devastador y explora cómo el poder de las películas puede ayudarlo a ver la verdad. Película semiautobiográfica sobre la infancia y juventud de Steven Spielberg.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -5944,6 +5946,7 @@
     "flatrate": [
      "fuboTV",
      "HBO Max Amazon Channel",
+     "Philo",
      "HBO Max"
     ],
     "rent": [
@@ -9116,7 +9119,7 @@
    "fecha": "2025-11-26",
    "poster": "/4fRdfQPjHiuDSkzaxFAV44k7Iem.jpg",
    "fondo": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
-   "puntaje": 7.7,
+   "puntaje": 7.6,
    "sinopsis": "Después de resolver el caso más importante en la historia de Zootrópolis, los policías novatos Judy Hopps y Nick Wilde descubren que su asociación no es tan sólida como pensaban cuando el Jefe Bogo les ordena unirse al programa de consejería \"Compañeros en Crisis\". Pero no pasa mucho tiempo para que su asociación se ponga a prueba al máximo, cuando la llegada de Gary, la serpiente, pone la ciudad patas arriba.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -10198,7 +10201,6 @@
     "flatrate": [
      "Hulu",
      "fuboTV",
-     "Philo",
      "YouTube TV",
      "AMC"
     ],
@@ -10666,7 +10668,7 @@
    "fecha": "1992-11-18",
    "poster": "/o2s9ow0uRRm1BcF3teznk5twd90.jpg",
    "fondo": "/yj9VAqzlA0kasae8rK1VG3NvDZk.jpg",
-   "puntaje": 7.6,
+   "puntaje": 7.5,
    "sinopsis": "Malcolm Little (1925–1965) nació en Omaha (Nebraska). Su padre, ministro baptista, murió siendo él niño, y su madre acabó en un psiquiátrico cuando el Ku Klux Klan incendió su casa. Después de ser rechazado por el ejército, cayó en la delincuencia y fue a parar a la cárcel. Allí se convirtió al Islam y cambió radicalmente su vida, convirtiéndose pronto en un carismático líder del movimiento de liberación de la comunidad negra norteamericana.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -11323,7 +11325,8 @@
      "JustWatch TV Store",
      "Google Play Movies",
      "YouTube",
-     "Fandango At Home"
+     "Fandango At Home",
+     "FlixFling"
     ],
     "buy": [
      "Amazon Video",
@@ -11341,7 +11344,7 @@
     "Renée Zellweger",
     "Catherine Zeta-Jones",
     "Richard Gere",
-    "Queen Latifah",
+    "Dana Owens",
     "John C. Reilly"
    ],
    "trailer": null,
@@ -12053,8 +12056,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "Disney Plus",
-     "fuboTV"
+     "Disney Plus"
     ],
     "rent": [
      "Amazon Video",
@@ -12900,7 +12902,7 @@
    ],
    "reparto": [
     "Adam Sandler",
-    "Queen Latifah",
+    "Dana Owens",
     "Juancho Hernangómez",
     "Ben Foster",
     "Kenny Smith"
@@ -15005,7 +15007,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Kazuya Tsurumaki"
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -15032,21 +15034,30 @@
    "tipo": "movie",
    "titulo": "Las nuevas desventuras de Cliff Booth",
    "fecha": "2026-11-24",
-   "poster": "/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+   "poster": "/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
    "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "puntaje": 7.6,
+   "puntaje": 7.5,
    "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "Disponible en Argentina",
    "digital_ar": "2026-12-23",
    "digital_us": "2026-12-23",
    "digital_proximo": null,
-   "digital_sin_confirmar": "2026-12-23",
+   "digital_sin_confirmar": null,
    "cine_ar": "2026-11-25",
    "cine_us": "2026-11-25",
-   "plataformas": {},
-   "plataformas_us": {},
-   "link": null,
+   "plataformas": {
+    "flatrate": [
+     "Netflix"
+    ]
+   },
+   "plataformas_us": {
+    "flatrate": [
+     "Netflix",
+     "Netflix Standard with Ads"
+    ]
+   },
+   "link": "https://www.themoviedb.org/movie/1457866-the-further-mis-adventures-of-cliff-booth/watch?locale=AR",
    "director": [
     "David Fincher"
    ],
@@ -15066,7 +15077,7 @@
     "Drama"
    ],
    "agregada": "2026-05-23",
-   "hd_desde": null,
+   "hd_desde": "2026-12-24",
    "prioridad": true,
    "en_play": false,
    "en_cc": false
@@ -15660,7 +15671,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
      "YouTube TV",
      "HBO Max"
@@ -17155,6 +17165,7 @@
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
+     "OVID",
      "Amazon Prime Video with Ads"
     ],
     "rent": [
@@ -18284,7 +18295,6 @@
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
-     "History Vault",
      "Cinemax Amazon Channel",
      "HBO Max",
      "Cinemax Apple TV channel"
@@ -18585,8 +18595,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -19634,6 +19644,7 @@
      "Google Play Movies",
      "YouTube",
      "Fandango At Home",
+     "FlixFling",
      "Plex"
     ],
     "buy": [
@@ -19867,7 +19878,7 @@
    "fecha": "2026-12-24",
    "poster": "/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
    "fondo": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-   "puntaje": 7.8,
+   "puntaje": 7.6,
    "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
    "hd": false,
    "motivo": null,
@@ -21397,7 +21408,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 7.5,
+   "puntaje": 7.4,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,
@@ -21598,8 +21609,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -22021,7 +22032,6 @@
      "Amazon Prime Video",
      "fuboTV",
      "MGM+ Amazon Channel",
-     "Philo",
      "MGM Plus Roku Premium Channel",
      "YouTube TV",
      "MGM Plus",
@@ -23322,14 +23332,18 @@
    "puntaje": 8.1,
    "sinopsis": "Un asesino de niñas tiene atemorizada a toda la ciudad. La policía lo busca frenética y desesperadamente, deteniendo a cualquier persona mínimamente sospechosa. Por su parte, los jefes del hampa, furiosos por las redadas que están sufriendo por culpa del asesino, deciden buscarlo ellos mismos.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (HBO Max Amazon Channel, Criterion Channel, HBO Max)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "1933-03-31",
-   "plataformas": {},
+   "plataformas": {
+    "rent": [
+     "Pijama Films"
+    ]
+   },
    "plataformas_us": {
     "flatrate": [
      "HBO Max Amazon Channel",
@@ -23339,7 +23353,8 @@
     ],
     "rent": [
      "Apple TV Store",
-     "Fandango At Home"
+     "Fandango At Home",
+     "Pijama Films"
     ],
     "buy": [
      "Apple TV Store",
@@ -23463,8 +23478,7 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
-     "History Vault"
+     "fuboTV"
     ]
    },
    "link": "https://www.themoviedb.org/movie/2160-voyage-to-the-bottom-of-the-sea/watch?locale=AR",
@@ -25050,14 +25064,18 @@
    "puntaje": 8.0,
    "sinopsis": "Cabiria es una prostituta que ejerce como tal en uno de los barrios más pobres de Roma. Sueña, sin embargo, con encontrar el amor verdadero, un hombre que la aparte de la calle y a quien pueda entregarse en cuerpo y alma. Su bondad y su ingenuidad la convierten en víctima propicia de sucesivos vividores que se aprovechan de ella, le roban y la golpean. A pesar de sus fracasos, recobra la esperanza una y otra vez. Todo parece cambiar cuando abre su corazón a un tímido contable que le propone matrimonio.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Criterion Channel, Darkroom, Amazon Video)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": null,
    "cine_us": "1957-12-31",
-   "plataformas": {},
+   "plataformas": {
+    "rent": [
+     "Pijama Films"
+    ]
+   },
    "plataformas_us": {
     "flatrate": [
      "Criterion Channel",
@@ -25068,7 +25086,8 @@
      "Apple TV Store",
      "Google Play Movies",
      "YouTube",
-     "Fandango At Home"
+     "Fandango At Home",
+     "Pijama Films"
     ],
     "buy": [
      "Amazon Video",
@@ -25078,7 +25097,7 @@
      "Fandango At Home"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/19426-le-notti-di-cabiria/watch?locale=AR",
    "director": [
     "Federico Fellini"
    ],
@@ -25789,8 +25808,8 @@
    },
    "link": "https://www.themoviedb.org/movie/228967-the-interview/watch?locale=AR",
    "director": [
-    "Seth Rogen",
-    "Evan Goldberg"
+    "Evan Goldberg",
+    "Seth Rogen"
    ],
    "reparto": [
     "James Franco",
@@ -26362,6 +26381,7 @@
      "Google Play Movies",
      "YouTube",
      "Fandango At Home",
+     "FlixFling",
      "Plex"
     ],
     "buy": [
@@ -26580,6 +26600,7 @@
      "JustWatch TV Plus",
      "Fandor",
      "Night Flight Plus",
+     "OVID",
      "Fandor Amazon Channel",
      "Screambox Amazon Channel",
      "Midnight Pulp",
@@ -26699,14 +26720,22 @@
    "puntaje": 8.3,
    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Google Play Movies)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": "2026-12-08",
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": "2026-10-29",
    "cine_us": "2026-10-23",
-   "plataformas": {},
+   "plataformas": {
+    "rent": [
+     "Amazon Video"
+    ],
+    "buy": [
+     "Apple TV Store",
+     "Amazon Video"
+    ]
+   },
    "plataformas_us": {
     "rent": [
      "Amazon Video",
@@ -26723,7 +26752,7 @@
      "Fandango At Home"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/791523-wildwood/watch?locale=AR",
    "director": [
     "Travis Knight"
    ],

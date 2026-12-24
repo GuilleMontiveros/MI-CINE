@@ -20,6 +20,11 @@
    "cine_ar": "2026-07-16",
    "cine_us": "2026-07-17",
    "plataformas": {
+    "rent": [
+     "Apple TV Store",
+     "MovistarTV",
+     "Amazon Video"
+    ],
     "buy": [
      "Apple TV Store",
      "Amazon Video"
@@ -29,7 +34,8 @@
     "rent": [
      "Amazon Video",
      "Apple TV Store",
-     "Fandango At Home"
+     "Fandango At Home",
+     "FlixFling"
     ],
     "buy": [
      "Amazon Video",
@@ -406,7 +412,7 @@
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
    "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-   "puntaje": 7.5,
+   "puntaje": 7.4,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
    "motivo": null,

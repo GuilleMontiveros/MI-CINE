@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-24T06:00:07.705105+00:00",
+ "actualizado": "2026-12-24T18:52:48.462499+00:00",
  "play": {
-  "desde": "17/12",
-  "hasta": "23/12",
+  "desde": "24/12",
+  "hasta": "30/12",
   "peliculas": [
    {
     "titulo": "Avengers: Doomsday",
@@ -12,23 +12,20 @@
      {
       "formato": "2D cast",
       "horas": [
-       "17:00",
-       "18:10",
-       "20:05",
-       "21:20"
+       "16:30"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "21:45"
+       "20:20",
+       "23:00"
       ]
      },
      {
       "formato": "3D cast",
       "horas": [
-       "15:30",
-       "18:40"
+       "16:00"
       ]
      }
     ],
@@ -49,8 +46,7 @@
      {
       "formato": "2D cast",
       "horas": [
-       "14:10",
-       "18:45"
+       "15:10"
       ]
      },
      {
@@ -61,7 +57,7 @@
      }
     ],
     "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_ffbcac1f581d99afc2323ec3445e6e30.webp",
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_4c5863ae6d39f37deda8be3f11a44e85.webp",
     "id": 1170608,
     "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
     "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
@@ -77,7 +73,8 @@
      {
       "formato": "2D cast",
       "horas": [
-       "21:40"
+       "21:10",
+       "23:30"
       ]
      }
     ],
@@ -98,8 +95,7 @@
      {
       "formato": "2D cast",
       "horas": [
-       "14:30",
-       "16:10"
+       "15:40"
       ]
      }
     ],
@@ -110,33 +106,6 @@
     "fondo": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
     "sinopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
     "fecha": "2026-11-25",
-    "mia": false
-   },
-   {
-    "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-    "clasif": "R-13",
-    "minutos": 158,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "16:00"
-      ]
-     },
-     {
-      "formato": "2D sub",
-      "horas": [
-       "23:30"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_9512060181d50295a419200939967a0b.webp",
-    "id": 1300968,
-    "poster": "/nijGyrqQbDhSGss4uugQokvBAsG.jpg",
-    "fondo": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la siega de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-    "fecha": "2026-11-18",
     "mia": false
    }
   ]
