@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:00:44.976046+00:00",
+ "actualizado": "2026-12-25T18:47:44.134754+00:00",
  "series": [
   {
    "id": 308007,
@@ -77,10 +77,10 @@
      "fecha": "2026-12-25",
      "t": 1,
      "e": 12,
-     "nombre": "Episodio 12"
+     "nombre": "La persona a quien quiero hacer feliz"
     }
    ],
-   "temporadas": 1,
+   "temporadas": 2,
    "ultimo": {
     "id": 7928209,
     "fecha": "2026-12-18",
@@ -93,7 +93,7 @@
     "fecha": "2026-12-25",
     "t": 1,
     "e": 12,
-    "nombre": "Episodio 12"
+    "nombre": "La persona a quien quiero hacer feliz"
    },
    "plataformas": {
     "flatrate": [
