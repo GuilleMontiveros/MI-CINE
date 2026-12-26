@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T18:47:44.134754+00:00",
+ "actualizado": "2026-12-26T05:53:03.984936+00:00",
  "series": [
   {
    "id": 308007,
@@ -71,15 +71,7 @@
     "Drama"
    ],
    "estado": "Returning Series",
-   "proximos": [
-    {
-     "id": 7928211,
-     "fecha": "2026-12-25",
-     "t": 1,
-     "e": 12,
-     "nombre": "La persona a quien quiero hacer feliz"
-    }
-   ],
+   "proximos": [],
    "temporadas": 2,
    "ultimo": {
     "id": 7928209,
@@ -120,7 +112,8 @@
    "reparto": [
     "Shoya Chiba",
     "Reina Ueda",
-    "Akari Kito"
+    "Akari Kito",
+    "Shogo Sakata"
    ],
    "trailer": null,
    "lema": "",
