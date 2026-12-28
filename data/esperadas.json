@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:08:00.079229+00:00",
+ "actualizado": "2026-12-28T06:22:45.752559+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -749,8 +749,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Valerie Faris",
-    "Jonathan Dayton"
+    "Jonathan Dayton",
+    "Valerie Faris"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -1516,8 +1516,8 @@
    },
    "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=AR",
    "director": [
-    "Aaron Horvath",
-    "Michael Jelenic"
+    "Michael Jelenic",
+    "Aaron Horvath"
    ],
    "reparto": [
     "Chris Pratt",
@@ -6943,7 +6943,7 @@
    "titulo": "Nosferatu",
    "fecha": "2024-12-25",
    "poster": "/jivUhECegXI3OYtPVflWoIDtENt.jpg",
-   "fondo": "/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
+   "fondo": "/uWOJbarUXfVf6B4o0368dh138eR.jpg",
    "puntaje": 6.7,
    "sinopsis": "Historia gótica de obsesión entre una joven hechizada y el aterrador vampiro encaprichado de ella que causa un indescriptible terror a su paso.",
    "hd": true,
@@ -9245,7 +9245,7 @@
    "tipo": "movie",
    "titulo": "Avatar: Fuego y ceniza",
    "fecha": "2025-12-17",
-   "poster": "/4n1U0Mwn7djux6VKNYDRWPgS2x6.jpg",
+   "poster": "/iMjnP3eEbigNbjJy5uvcLtQXap1.jpg",
    "fondo": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
    "puntaje": 7.6,
    "sinopsis": "Jake Sully y Neytiri enfrentan una nueva amenaza en Pandora: los Ash People, una tribu Na'vi violenta y sedienta de poder, liderada por la implacable Varang. Tras la devastadora guerra contra la RDA y la pérdida de su hijo mayor, la familia de Jake deberá luchar por su supervivencia y el futuro de Pandora en un conflicto que llevará a los personajes a sus límites emocionales y físicos. Con nuevos y antiguos aliados, esta épica visual y emocional redefine el destino de un mundo al borde del abismo.",
@@ -15010,7 +15010,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Kazuya Tsurumaki"
+    "Masayuki"
    ],
    "reparto": [
     "緒方恵美",
@@ -19887,7 +19887,7 @@
    "fecha": "2026-12-24",
    "poster": "/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
    "fondo": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-   "puntaje": 7.6,
+   "puntaje": 7.5,
    "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
    "hd": false,
    "motivo": null,
@@ -21253,8 +21253,8 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jim Abrahams",
-    "Jerry Zucker"
+    "Jerry Zucker",
+    "David Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -25934,7 +25934,7 @@
    "titulo": "Digger",
    "fecha": "2026-09-28",
    "poster": "/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-   "fondo": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+   "fondo": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
    "puntaje": 7.4,
    "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
    "hd": false,
@@ -25962,9 +25962,8 @@
    "lema": "Cava o muere.",
    "duracion": 129,
    "generos": [
-    "Comedia",
     "Drama",
-    "Ciencia ficción"
+    "Comedia"
    ],
    "agregada": "2026-09-13",
    "hd_desde": "2026-12-02",
@@ -26716,8 +26715,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Marjane Satrapi",
-    "Vincent Paronnaud"
+    "Vincent Paronnaud",
+    "Marjane Satrapi"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -27169,7 +27168,7 @@
    "titulo": "Vengadores: Doomsday",
    "fecha": "2026-12-16",
    "poster": "/nmEtVZZVtjZV5rOJ3CwUSqD98Zc.jpg",
-   "fondo": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+   "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "puntaje": 6.6,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,

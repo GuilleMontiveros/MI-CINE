@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:08:00.079229+00:00",
+ "actualizado": "2026-12-28T06:22:45.752559+00:00",
  "series": [
   {
    "id": 308007,
@@ -116,30 +116,16 @@
     "Drama"
    ],
    "estado": "Returning Series",
-   "proximos": [
-    {
-     "id": 7906187,
-     "fecha": "2026-12-27",
-     "t": 1,
-     "e": 37,
-     "nombre": "Episodio 37"
-    }
-   ],
+   "proximos": [],
    "temporadas": 1,
    "ultimo": {
-    "id": 7906184,
-    "fecha": "2026-12-20",
-    "t": 1,
-    "e": 36,
-    "nombre": "El tiempo todo lo cura"
-   },
-   "proximo": {
     "id": 7906187,
     "fecha": "2026-12-27",
     "t": 1,
     "e": 37,
     "nombre": "Episodio 37"
    },
+   "proximo": null,
    "plataformas": {
     "flatrate": [
      "Netflix"
@@ -149,7 +135,7 @@
    "manual": true,
    "progreso": null,
    "prioridad": false,
-   "resumen": "Próximo: T1 E37"
+   "resumen": "T1 terminada · sin anuncio de T2"
   },
   {
    "id": 105248,
