@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:22:45.748769+00:00",
+ "actualizado": "2026-12-28T22:38:00.024484+00:00",
  "peliculas": [
   {
    "titulo": "Duna: Parte Tres",
@@ -218,6 +218,17 @@
    "fondo": "/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
    "sinopsis": "Una mujer bendecida por los dioses con poderes mágicos vive en un lugar en el que está prohibido usarlos y decide formar equipo con una princesa para convocar a los dioses y derrocar a este régimen opresivo.",
    "fecha": "2027-01-13",
+   "mia": false
+  },
+  {
+   "titulo": "Look Back",
+   "img_cine": "https://www.cinemacenter.com.ar/img_movies/3729_img2.jpg",
+   "genero": "Drama",
+   "id": 1591675,
+   "poster": "/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+   "fondo": "/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
+   "sinopsis": "Dos artistas de manga, el temerario Fujino y el solitario Kyomoto, se conocen y desarrollan un vínculo para crear manga.",
+   "fecha": "2026-09-11",
    "mia": false
   },
   {
