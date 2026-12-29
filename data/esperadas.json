@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T07:02:19.931279+00:00",
+ "actualizado": "2026-12-29T20:05:28.425835+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -749,8 +749,8 @@
    },
    "link": "https://www.themoviedb.org/movie/773-little-miss-sunshine/watch?locale=AR",
    "director": [
-    "Jonathan Dayton",
-    "Valerie Faris"
+    "Valerie Faris",
+    "Jonathan Dayton"
    ],
    "reparto": [
     "Greg Kinnear",
@@ -3184,7 +3184,7 @@
    "fecha": "1978-10-25",
    "poster": "/6bsDpDL312h6vEGPOPWoweaZWUG.jpg",
    "fondo": "/jvnKem7L2SI61jRFxmc2C9Hxlzy.jpg",
-   "puntaje": 7.6,
+   "puntaje": 7.5,
    "sinopsis": "Durante la noche de Halloween, Michael, un niño de seis años, asesina a su familia con un cuchillo de cocina. Es internado en un psiquiátrico del que huye quince años más tarde, precisamente la víspera de Halloween. El psicópata vuelve a su pueblo y comete una serie de asesinatos. Mientras, uno de los médicos del psiquiátrico le sigue la pista.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -4383,7 +4383,7 @@
    "titulo": "Midnight in Paris",
    "fecha": "2011-05-11",
    "poster": "/paDvLnSZyrDoUVRrUZPjB19zJQZ.jpg",
-   "fondo": "/b5bcKhvN6VP82U5ztNdPfOLiolD.jpg",
+   "fondo": "/7lhgXsM70mobOJTTl9BEXNt66Ld.jpg",
    "puntaje": 7.5,
    "sinopsis": "Un escritor norteamericano algo bohemio llega con su prometida Inez y los padres de ésta a París. Mientras vaga por las calles soñando con los felices años 20, cae bajo una especie de hechizo que hace que, a medianoche, en algún lugar del barrio Latino, se vea transportado a otro universo donde va a conocer a personajes que jamás imaginaría iba a conocer...",
    "hd": true,
@@ -6449,8 +6449,8 @@
    },
    "link": "https://www.themoviedb.org/movie/77338-intouchables/watch?locale=AR",
    "director": [
-    "Olivier Nakache",
-    "Éric Toledano"
+    "Éric Toledano",
+    "Olivier Nakache"
    ],
    "reparto": [
     "François Cluzet",
@@ -11779,8 +11779,10 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "Amazon Prime Video",
      "HBO Max Amazon Channel",
-     "HBO Max"
+     "HBO Max",
+     "Amazon Prime Video with Ads"
     ],
     "rent": [
      "Amazon Video",
@@ -15009,7 +15011,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Masayuki"
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -15284,7 +15286,7 @@
    "titulo": "Revolutionary Road",
    "fecha": "2008-12-19",
    "poster": "/ccUJy71VwfcO20mBeEPvm62bx1P.jpg",
-   "fondo": "/zmXMm9DI5qdPPPM92uShv8c2IBP.jpg",
+   "fondo": "/wGD2BdrwczFTQiGShDceE4r58TT.jpg",
    "puntaje": 7.0,
    "sinopsis": "Años 50. Frank (Leonardo DiCaprio) y April (Kate Winslet) se conocen en una fiesta y se enamoran. Ella quiere ser actriz. Él sueña con viajar para huir de la rutina y experimentar emociones nuevas. Con el tiempo se convierten en un estable matrimonio con dos hijos que vive en las afueras de Connecticut, pero no son felices. Ambos se enfrentan a un difícil dilema: o luchar por los sueños e ideales que siempre han perseguido o conformarse con su gris y mediocre vida cotidiana.",
    "hd": true,
@@ -16446,6 +16448,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "Starz Apple TV channel"
     ],
     "rent": [
@@ -18597,8 +18600,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -19601,8 +19604,7 @@
    "lema": "No estamos aquí para hacer amigos.",
    "duracion": 113,
    "generos": [
-    "Drama",
-    "Suspense"
+    "Drama"
    ],
    "agregada": "2026-06-13",
    "hd_desde": "2026-11-25",
@@ -21253,7 +21255,7 @@
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
     "Jim Abrahams",
-    "David Zucker"
+    "Jerry Zucker"
    ],
    "reparto": [
     "Robert Hays",
@@ -23165,8 +23167,8 @@
    "tipo": "movie",
    "titulo": "Primetime",
    "fecha": "2026-09-23",
-   "poster": "/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
-   "fondo": "/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+   "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "fondo": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
    "puntaje": 6.6,
    "sinopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
    "hd": true,
@@ -27043,7 +27045,7 @@
    "fecha": "2026-10-16",
    "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
    "fondo": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
-   "puntaje": 8.3,
+   "puntaje": 8.2,
    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
    "hd": true,
    "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Fandango At Home)",
@@ -27165,7 +27167,7 @@
    "titulo": "Vengadores: Doomsday",
    "fecha": "2026-12-16",
    "poster": "/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
-   "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "fondo": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
    "puntaje": 6.5,
    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
    "hd": false,
