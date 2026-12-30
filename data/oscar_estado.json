@@ -172,16 +172,20 @@
    "fondo": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
    "puntaje": 7.9,
    "sinopsis": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-   "hd": false,
-   "motivo": null,
+   "hd": true,
+   "motivo": "En digital en EE.UU. (Fandango At Home)",
    "digital_ar": null,
-   "digital_us": null,
-   "digital_proximo": null,
+   "digital_us": "2027-01-05",
+   "digital_proximo": "2027-01-05",
    "digital_sin_confirmar": null,
    "cine_ar": "2026-11-12",
    "cine_us": "2026-11-06",
    "plataformas": {},
-   "plataformas_us": {},
+   "plataformas_us": {
+    "buy": [
+     "Fandango At Home"
+    ]
+   },
    "link": null,
    "director": [
     "Martin McDonagh"
@@ -202,7 +206,7 @@
     "Suspense"
    ],
    "agregada": "2026-11-17",
-   "hd_desde": null,
+   "hd_desde": "2026-12-30",
    "prioridad": true,
    "puesto": 4
   },
@@ -212,7 +216,7 @@
    "titulo": "Proyecto Salvación",
    "fecha": "2026-03-15",
    "poster": "/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-   "fondo": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+   "fondo": "/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
    "puntaje": 8.6,
    "sinopsis": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
    "hd": true,
@@ -454,7 +458,7 @@
    "fecha": "2026-12-10",
    "poster": "/heJUue5EBWExxsLs2q37RNent8f.jpg",
    "fondo": "/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
-   "puntaje": 7.2,
+   "puntaje": 7.3,
    "sinopsis": "Cuando Mona Friedman consigue un papel menor en un pequeño teatro comunitario, se transforma de una ama de casa tímida y discreta en una actriz entregada al método, dispuesta a todo para proteger la integridad artística de su papel secundario, incluso si eso implica librar una guerra contra el director autoritario de la obra.",
    "hd": false,
    "motivo": null,
@@ -477,7 +481,7 @@
     "Colton Ryan",
     "Eldar İsgəndərov"
    ],
-   "trailer": null,
+   "trailer": "9lRALqGElDk",
    "lema": "Hay un método en la locura.",
    "duracion": 105,
    "generos": [
@@ -625,7 +629,7 @@
    "fecha": "2026-12-11",
    "poster": "/c2iG67sTWmDy5S7syHaTL53L9MJ.jpg",
    "fondo": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-   "puntaje": 6.6,
+   "puntaje": 6.8,
    "sinopsis": "Amy es una trabajadora social entregada que pone el corazón y el alma en su labor de cuidar a quienes lo necesitan. Sin embargo, en casa se enfrenta a nuevos desafíos cuando su querido padre empieza a mostrar los primeros signos de demencia, obligándola a ella y a su madre a aceptar su nueva realidad. En medio de todo esto, Amy encuentra consuelo, perspectiva y muchas risas compartiendo una copa de vino con Rosie, su amiga de toda la vida; la calidez y el ingenio de Rosie se convierten en un apoyo fundamental mientras ambas transitan por los cambios propios de la llegada a la mediana edad.",
    "hd": false,
    "motivo": null,
