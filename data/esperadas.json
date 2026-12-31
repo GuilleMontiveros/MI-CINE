@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:15:16.318283+00:00",
+ "actualizado": "2026-12-31T19:57:52.879750+00:00",
  "titulos": [
   {
    "id": 37165,
@@ -441,7 +441,7 @@
    "titulo": "Call Me by Your Name",
    "fecha": "2017-10-01",
    "poster": "/cfqc9Z287VPRV85NrOIS1bxHlBT.jpg",
-   "fondo": "/4Xh2a1WeTp6b8Ksvug0pAMbX3dT.jpg",
+   "fondo": "/fwf4L3r2ZU9ptOB9nOo5nuVLo1i.jpg",
    "puntaje": 8.1,
    "sinopsis": "Elio Perlman (Timothée Chalamet), un joven de 17 años, pasa el cálido y soleado verano de 1983 en la casa de campo de sus padres en el norte de Italia. Se pasa el tiempo holgazaneando, escuchando música, leyendo libros y nadando hasta que un día el nuevo ayudante americano de su padre llega a la gran villa. Oliver (Armie Hammer) es encantador y, como Elio, tiene raíces judías; también es joven, seguro de sí mismo y atractivo. Al principio Elio se muestra algo frío y distante hacia el joven, pero pronto ambos empiezan a salir juntos de excursión y, conforme el verano avanza, la atracción mutua ",
    "hd": true,
@@ -1516,8 +1516,8 @@
    },
    "link": "https://www.themoviedb.org/movie/502356-the-super-mario-bros-movie/watch?locale=AR",
    "director": [
-    "Michael Jelenic",
-    "Aaron Horvath"
+    "Aaron Horvath",
+    "Michael Jelenic"
    ],
    "reparto": [
     "Chris Pratt",
@@ -1943,6 +1943,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "HBO Max Amazon Channel",
      "YouTube TV",
      "HBO Max"
@@ -2136,7 +2137,7 @@
    "tipo": "movie",
    "titulo": "El profesional (Léon)",
    "fecha": "1994-09-14",
-   "poster": "/9Ztxqq9mAeGiXDkyqXJPaACUcbd.jpg",
+   "poster": "/eWf4KEaCpiWcDOBkTiNQ0328k3H.jpg",
    "fondo": "/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
    "puntaje": 8.3,
    "sinopsis": "Stan es un corrupto agente de la DEA cuya codicia le lleva a cometer asesinatos en las calles de Nueva York. El mortal juego del gato y el ratón empieza cuando se cruza en su camino un solitario hombre, llamado León. León es asesino a sueldo, un personaje indestructible e indocumentado, que sólo bebe leche y se ocupa de sus plantas. En medio se encuentra una huerfanita de 12 años, que no puede olvidar al hombre que asesinó a su familia.",
@@ -2391,6 +2392,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "HBO Max Amazon Channel",
      "YouTube TV",
      "HBO Max"
@@ -2554,6 +2556,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "HBO Max Amazon Channel",
      "YouTube TV",
      "HBO Max"
@@ -4478,7 +4481,6 @@
      "Amazon Prime Video",
      "Peacock Premium",
      "Philo",
-     "AMC+ Amazon Channel",
      "Criterion Channel",
      "Shudder Amazon Channel",
      "Netflix Standard with Ads",
@@ -4702,7 +4704,6 @@
     "flatrate": [
      "Amazon Prime Video",
      "MovistarTV",
-     "HBO Max",
      "Diamond Films Plus Amazon Channel"
     ],
     "rent": [
@@ -5786,6 +5787,9 @@
    "cine_ar": "2004-10-14",
    "cine_us": "2004-08-25",
    "plataformas": {
+    "flatrate": [
+     "HBO Max"
+    ],
     "rent": [
      "Amazon Video"
     ],
@@ -6451,8 +6455,8 @@
    },
    "link": "https://www.themoviedb.org/movie/77338-intouchables/watch?locale=AR",
    "director": [
-    "Éric Toledano",
-    "Olivier Nakache"
+    "Olivier Nakache",
+    "Éric Toledano"
    ],
    "reparto": [
     "François Cluzet",
@@ -6946,7 +6950,7 @@
    "fecha": "2024-12-25",
    "poster": "/jivUhECegXI3OYtPVflWoIDtENt.jpg",
    "fondo": "/uWOJbarUXfVf6B4o0368dh138eR.jpg",
-   "puntaje": 6.7,
+   "puntaje": 6.8,
    "sinopsis": "Historia gótica de obsesión entre una joven hechizada y el aterrador vampiro encaprichado de ella que causa un indescriptible terror a su paso.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -9540,8 +9544,7 @@
    "cine_us": "2025-05-30",
    "plataformas": {
     "flatrate": [
-     "MovistarTV",
-     "HBO Max"
+     "MovistarTV"
     ],
     "buy": [
      "Apple TV Store",
@@ -10753,7 +10756,6 @@
    "cine_us": "1980-11-14",
    "plataformas": {
     "flatrate": [
-     "MUBI",
      "MGM+ Apple TV Channel",
      "MUBI Amazon Channel",
      "MGM Plus Amazon Channel"
@@ -10892,7 +10894,6 @@
     "flatrate": [
      "Amazon Prime Video",
      "MovistarTV",
-     "HBO Max",
      "Diamond Films Plus Amazon Channel"
     ],
     "rent": [
@@ -11345,7 +11346,7 @@
     "Renée Zellweger",
     "Catherine Zeta-Jones",
     "Richard Gere",
-    "Dana Owens",
+    "Queen Latifah",
     "John C. Reilly"
    ],
    "trailer": null,
@@ -12905,7 +12906,7 @@
    ],
    "reparto": [
     "Adam Sandler",
-    "Dana Owens",
+    "Queen Latifah",
     "Juancho Hernangómez",
     "Ben Foster",
     "Kenny Smith"
@@ -15012,7 +15013,7 @@
    "link": "https://www.themoviedb.org/movie/75629-q/watch?locale=AR",
    "director": [
     "Hideaki Anno",
-    "Masayuki"
+    "Kazuya Tsurumaki"
    ],
    "reparto": [
     "緒方恵美",
@@ -16230,7 +16231,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "HBO Max Amazon Channel",
      "YouTube TV",
      "HBO Max"
@@ -16450,7 +16450,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "Starz Apple TV channel"
     ],
     "rent": [
@@ -17034,6 +17033,7 @@
    },
    "plataformas_us": {
     "flatrate": [
+     "fuboTV",
      "Howdy Amazon Channel"
     ],
     "rent": [
@@ -18601,8 +18601,8 @@
    },
    "link": null,
    "director": [
-    "Emeric Pressburger",
-    "Michael Powell"
+    "Michael Powell",
+    "Emeric Pressburger"
    ],
    "reparto": [
     "Adolf Wohlbrück",
@@ -20228,7 +20228,7 @@
    "fecha": "2026-05-05",
    "poster": "/jtMuKwlOl4IzpB5fWn9RT9uyy6E.jpg",
    "fondo": "/dzoqvi7eiPGODZO0CsXRLPfmVAE.jpg",
-   "puntaje": 6.5,
+   "puntaje": 6.4,
    "sinopsis": "Dos amigos emprenden un viaje de trabajo, pero se topan con retos inesperados al intentar cumplir su misión. A medida que solucionan problemas y conectan con los lugareños, la experiencia les deja una huella imborrable y les ofrece una nueva perspectiva de su amistad.",
    "hd": true,
    "motivo": "Disponible en Argentina",
@@ -21254,7 +21254,7 @@
    },
    "link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=AR",
    "director": [
-    "Jerry Zucker",
+    "Jim Abrahams",
     "David Zucker"
    ],
    "reparto": [
@@ -21420,7 +21420,7 @@
    "titulo": "Dune: Parte tres",
    "fecha": "2026-12-15",
    "poster": "/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-   "fondo": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "fondo": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
    "puntaje": 7.4,
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
    "hd": false,
@@ -21464,7 +21464,7 @@
    "titulo": "Vengadores: Secret Wars",
    "fecha": "2027-12-15",
    "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-   "fondo": "/40huPDIkTJLIU3eDH8SfGWPLLvD.jpg",
+   "fondo": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
    "puntaje": 0.0,
    "sinopsis": "Segunda de las dos películas de Los Vengadores para la Fase 6 del MCU.",
    "hd": false,
@@ -21622,8 +21622,8 @@
    "plataformas_us": {},
    "link": "https://www.themoviedb.org/movie/47383-el-hombre-de-al-lado/watch?locale=AR",
    "director": [
-    "Mariano Cohn",
-    "Gastón Duprat"
+    "Gastón Duprat",
+    "Mariano Cohn"
    ],
    "reparto": [
     "Rafael Spregelburd",
@@ -22277,8 +22277,7 @@
      "Apple TV Store",
      "JustWatch TV Store",
      "Google Play Movies",
-     "Fandango At Home",
-     "FlixFling"
+     "Fandango At Home"
     ],
     "buy": [
      "Amazon Video",
@@ -22416,7 +22415,6 @@
    "plataformas_us": {
     "flatrate": [
      "Philo",
-     "AMC+ Amazon Channel",
      "Shudder",
      "Shudder Amazon Channel",
      "Shudder Apple TV channel"
@@ -22884,7 +22882,6 @@
      "Philo",
      "MGM Plus Roku Premium Channel",
      "MGM Plus",
-     "MUBI",
      "MUBI Amazon Channel",
      "Amazon Prime Video with Ads"
     ],
@@ -23172,7 +23169,7 @@
    "tipo": "movie",
    "titulo": "Primetime",
    "fecha": "2026-09-23",
-   "poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+   "poster": "/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
    "fondo": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
    "puntaje": 6.6,
    "sinopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
@@ -25441,7 +25438,6 @@
    },
    "plataformas_us": {
     "flatrate": [
-     "fuboTV",
      "YouTube TV"
     ],
     "rent": [
@@ -25554,7 +25550,7 @@
    "fecha": "2026-12-25",
    "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
    "fondo": "/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
-   "puntaje": 7.2,
+   "puntaje": 6.8,
    "sinopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes que transformaron radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
    "hd": false,
    "motivo": null,
@@ -25941,23 +25937,29 @@
    "puntaje": 7.4,
    "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
    "hd": true,
-   "motivo": "En digital en EE.UU. (Amazon Video, Google Play Movies, YouTube)",
+   "motivo": "Disponible en Argentina",
    "digital_ar": null,
    "digital_us": "2026-12-29",
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": "2026-10-01",
    "cine_us": "2026-10-02",
-   "plataformas": {},
+   "plataformas": {
+    "buy": [
+     "Apple TV Store",
+     "Amazon Video"
+    ]
+   },
    "plataformas_us": {
     "buy": [
      "Amazon Video",
+     "Apple TV Store",
      "Google Play Movies",
      "YouTube",
      "Fandango At Home"
     ]
    },
-   "link": null,
+   "link": "https://www.themoviedb.org/movie/1248832-digger/watch?locale=AR",
    "director": [
     "Alejandro González Iñárritu"
    ],
@@ -26209,18 +26211,14 @@
    "puntaje": 7.7,
    "sinopsis": "Un agente de la policía de narcóticos (Heston) llega a la frontera mexicana con su esposa justo en el momento en que explota una bomba. Inmediatamente se hace cargo de la investigación contando con la colaboración de Quinlan (Welles), el jefe de la policía local, muy conocido en la zona por sus métodos expeditivos y poco ortodoxos. Una lucha feroz se desata entre los dos hombres, pues cada uno de ellos tiene pruebas contra el otro.",
    "hd": true,
-   "motivo": "Disponible en Argentina",
+   "motivo": "En digital en EE.UU. (Amazon Prime Video, Amazon Prime Video with Ads, Amazon Video)",
    "digital_ar": null,
    "digital_us": null,
    "digital_proximo": null,
    "digital_sin_confirmar": null,
    "cine_ar": "1958-08-27",
    "cine_us": "1958-03-30",
-   "plataformas": {
-    "flatrate": [
-     "HBO Max"
-    ]
-   },
+   "plataformas": {},
    "plataformas_us": {
     "flatrate": [
      "Amazon Prime Video",
@@ -26726,8 +26724,8 @@
    },
    "link": "https://www.themoviedb.org/movie/2011-persepolis/watch?locale=AR",
    "director": [
-    "Vincent Paronnaud",
-    "Marjane Satrapi"
+    "Marjane Satrapi",
+    "Vincent Paronnaud"
    ],
    "reparto": [
     "Chiara Mastroianni",
@@ -26853,7 +26851,6 @@
      "Paramount Plus Premium",
      "Philo",
      "Paramount+ Amazon Channel",
-     "AMC+ Amazon Channel",
      "Shudder",
      "Sundance Now"
     ],

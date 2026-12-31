@@ -1,9 +1,62 @@
 {
- "actualizado": "2026-12-31T06:15:11.926059+00:00",
+ "actualizado": "2026-12-31T19:57:46.021490+00:00",
  "play": {
-  "desde": "24/12",
-  "hasta": "30/12",
+  "desde": "31/12",
+  "hasta": "06/01",
   "peliculas": [
+   {
+    "titulo": "Sanguine: Sangre Maldita",
+    "clasif": "R-17",
+    "minutos": 107,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "23:30"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_ec5575a109b5ac1e246f264666214f02.webp",
+    "mia": false
+   },
+   {
+    "titulo": "Jumanji: En El Mundo Real",
+    "clasif": "R-13",
+    "minutos": 126,
+    "funciones": [
+     {
+      "formato": "2D cast",
+      "horas": [
+       "16:00",
+       "17:00",
+       "19:10",
+       "21:20"
+      ]
+     },
+     {
+      "formato": "2D sub",
+      "horas": [
+       "22:40"
+      ]
+     },
+     {
+      "formato": "3D cast",
+      "horas": [
+       "18:10",
+       "20:30"
+      ]
+     }
+    ],
+    "nota": null,
+    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_86654a9893053d4f23a23129e46bfe7e.webp",
+    "id": 1260649,
+    "poster": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+    "fondo": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+    "fecha": "2026-12-23",
+    "mia": false
+   },
    {
     "titulo": "Avengers: Doomsday",
     "clasif": "R-13",
@@ -12,27 +65,23 @@
      {
       "formato": "2D cast",
       "horas": [
-       "16:30",
-       "17:10",
+       "15:30",
        "18:00",
-       "19:10",
-       "19:40",
-       "22:20"
+       "18:50",
+       "21:10"
       ]
      },
      {
       "formato": "2D sub",
       "horas": [
-       "20:20",
-       "23:00"
+       "22:10"
       ]
      },
      {
       "formato": "3D cast",
       "horas": [
-       "16:00",
-       "17:40",
-       "20:50"
+       "17:05",
+       "20:10"
       ]
      }
     ],
@@ -51,15 +100,9 @@
     "minutos": 167,
     "funciones": [
      {
-      "formato": "2D cast",
-      "horas": [
-       "15:10"
-      ]
-     },
-     {
       "formato": "2D sub",
       "horas": [
-       "23:10"
+       "23:15"
       ]
      }
     ],
@@ -73,28 +116,6 @@
     "mia": true
    },
    {
-    "titulo": "La Nueva Focker",
-    "clasif": "G",
-    "minutos": 105,
-    "funciones": [
-     {
-      "formato": "2D cast",
-      "horas": [
-       "21:10",
-       "23:30"
-      ]
-     }
-    ],
-    "nota": null,
-    "img_cine": "https://www.playcinema.net/2025/imgs/peliculas/peli_e014494d986b97f1c31ed7e0105f86e3.webp",
-    "id": 1400336,
-    "poster": "/iU2XxFhMxC5Z2gOPASkRmtuDjJQ.jpg",
-    "fondo": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-    "sinopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-    "fecha": "2026-11-21",
-    "mia": false
-   },
-   {
     "titulo": "Hechizo: Bienvenidos A Hexe",
     "clasif": "G",
     "minutos": 103,
@@ -102,7 +123,7 @@
      {
       "formato": "2D cast",
       "horas": [
-       "15:40"
+       "16:10"
       ]
      }
     ],
