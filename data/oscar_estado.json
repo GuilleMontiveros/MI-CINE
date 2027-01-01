@@ -72,7 +72,7 @@
    "fecha": "2026-10-16",
    "poster": "/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
    "fondo": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
-   "puntaje": 8.3,
+   "puntaje": 8.2,
    "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
    "hd": true,
    "motivo": "En digital en EE.UU. (Amazon Video, Apple TV Store, Fandango At Home)",
@@ -172,8 +172,8 @@
    "fondo": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
    "puntaje": 7.9,
    "sinopsis": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-   "hd": true,
-   "motivo": "En digital en EE.UU. (Fandango At Home)",
+   "hd": false,
+   "motivo": null,
    "digital_ar": null,
    "digital_us": "2027-01-05",
    "digital_proximo": "2027-01-05",
@@ -181,11 +181,7 @@
    "cine_ar": "2026-11-12",
    "cine_us": "2026-11-06",
    "plataformas": {},
-   "plataformas_us": {
-    "buy": [
-     "Fandango At Home"
-    ]
-   },
+   "plataformas_us": {},
    "link": null,
    "director": [
     "Martin McDonagh"
