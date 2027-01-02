@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T19:57:47.461929+00:00",
+ "actualizado": "2027-01-02T06:08:54.773107+00:00",
  "pelis_hoy": [
   {
    "id": 1003596,
@@ -22,14 +22,14 @@
    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever."
   },
   {
-   "id": 1248832,
+   "id": 969681,
    "tipo": "movie",
-   "titulo": "Digger",
-   "fecha": "2026-09-28",
-   "poster": "/1Z3PTyFsZrx1EYjZVK225I3o4sC.jpg",
-   "fondo": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
+   "titulo": "Spider-Man: Brand New Day",
+   "fecha": "2026-07-29",
+   "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+   "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "puntaje": 8.4,
+   "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
   },
   {
    "id": 1300968,
@@ -42,14 +42,14 @@
    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy."
   },
   {
-   "id": 969681,
+   "id": 1248832,
    "tipo": "movie",
-   "titulo": "Spider-Man: Brand New Day",
-   "fecha": "2026-07-29",
-   "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-   "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-   "puntaje": 8.4,
-   "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
+   "titulo": "Digger",
+   "fecha": "2026-09-28",
+   "poster": "/1Z3PTyFsZrx1EYjZVK225I3o4sC.jpg",
+   "fondo": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+   "puntaje": 7.3,
+   "sinopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo."
   },
   {
    "id": 1368337,
@@ -78,7 +78,7 @@
    "fecha": "2026-11-11",
    "poster": "/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
    "fondo": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-   "puntaje": 7.4,
+   "puntaje": 7.5,
    "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad."
   },
   {
@@ -122,26 +122,6 @@
    "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
   },
   {
-   "id": 1423191,
-   "tipo": "movie",
-   "titulo": "Resident Evil",
-   "fecha": "2026-09-16",
-   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
-  },
-  {
-   "id": 1457866,
-   "tipo": "movie",
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-24",
-   "poster": "/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
-  },
-  {
    "id": 1585239,
    "tipo": "movie",
    "titulo": "Club Kid",
@@ -152,14 +132,24 @@
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
   },
   {
-   "id": 1562642,
+   "id": 940009,
    "tipo": "movie",
-   "titulo": "Soldado fantasma",
-   "fecha": "2026-11-04",
-   "poster": "/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
-   "fondo": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "titulo": "Ray Gunn",
+   "fecha": "2026-12-02",
+   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "fondo": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+   "puntaje": 7.8,
+   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
+  },
+  {
+   "id": 1423191,
+   "tipo": "movie",
+   "titulo": "Resident Evil",
+   "fecha": "2026-09-16",
+   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
    "puntaje": 7.5,
-   "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos."
+   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
   },
   {
    "id": 1375441,
@@ -177,29 +167,39 @@
    "titulo": "Proyecto Salvación",
    "fecha": "2026-03-15",
    "poster": "/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-   "fondo": "/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+   "fondo": "/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
    "puntaje": 8.6,
    "sinopsis": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo."
   },
   {
-   "id": 940009,
+   "id": 1286656,
    "tipo": "movie",
-   "titulo": "Ray Gunn",
-   "fecha": "2026-12-02",
-   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-   "fondo": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-   "puntaje": 7.8,
-   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
+   "titulo": "Yo soy Rocky",
+   "fecha": "2026-11-06",
+   "poster": "/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+   "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "puntaje": 8.2,
+   "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico."
   },
   {
-   "id": 1654912,
+   "id": 1562642,
    "tipo": "movie",
-   "titulo": "മായൻ: Chapter 1",
-   "fecha": "2026-12-03",
-   "poster": "/fuJCtKp5eoNNJR00mzrxKXVAOFZ.jpg",
-   "fondo": "/vY2ACX9nu66Mfon6JHRM39OEb1u.jpg",
-   "puntaje": 6.7,
-   "sinopsis": ""
+   "titulo": "Soldado fantasma",
+   "fecha": "2026-11-04",
+   "poster": "/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+   "fondo": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos."
+  },
+  {
+   "id": 1457866,
+   "tipo": "movie",
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "fecha": "2026-11-24",
+   "poster": "/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "puntaje": 7.2,
+   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
   }
  ],
  "pelis_semana": [
@@ -270,18 +270,8 @@
    "fecha": "2026-11-11",
    "poster": "/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
    "fondo": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-   "puntaje": 7.4,
-   "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad."
-  },
-  {
-   "id": 1562642,
-   "tipo": "movie",
-   "titulo": "Soldado fantasma",
-   "fecha": "2026-11-04",
-   "poster": "/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
-   "fondo": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
    "puntaje": 7.5,
-   "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos."
+   "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad."
   },
   {
    "id": 1421903,
@@ -294,14 +284,14 @@
    "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior."
   },
   {
-   "id": 1457866,
+   "id": 1562642,
    "tipo": "movie",
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-24",
-   "poster": "/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
+   "titulo": "Soldado fantasma",
+   "fecha": "2026-11-04",
+   "poster": "/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+   "fondo": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos."
   },
   {
    "id": 1400336,
@@ -312,6 +302,16 @@
    "fondo": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
    "puntaje": 6.7,
    "sinopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
+  },
+  {
+   "id": 1457866,
+   "tipo": "movie",
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "fecha": "2026-11-24",
+   "poster": "/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+   "puntaje": 7.2,
+   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
   },
   {
    "id": 1339713,
@@ -334,14 +334,14 @@
    "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
   },
   {
-   "id": 1260649,
+   "id": 791523,
    "tipo": "movie",
-   "titulo": "Jumanji: Mundo abierto",
-   "fecha": "2026-12-23",
-   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
-   "fondo": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-   "puntaje": 6.9,
-   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
+   "titulo": "Wildwood: El Bosque Salvaje",
+   "fecha": "2026-10-22",
+   "poster": "/hWiV0p5XEksIJxsnnXKyRc05y37.jpg",
+   "fondo": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+   "puntaje": 8.2,
+   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
   },
   {
    "id": 1585239,
@@ -354,34 +354,14 @@
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
   },
   {
-   "id": 791523,
+   "id": 1260649,
    "tipo": "movie",
-   "titulo": "Wildwood: El Bosque Salvaje",
-   "fecha": "2026-10-22",
-   "poster": "/hWiV0p5XEksIJxsnnXKyRc05y37.jpg",
-   "fondo": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-   "puntaje": 8.2,
-   "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
-  },
-  {
-   "id": 1579433,
-   "tipo": "movie",
-   "titulo": "Misiones cruzadas 2",
-   "fecha": "2026-12-25",
-   "poster": "/5c414htW0Cwhib9ORqZn7x9brHB.jpg",
-   "fondo": "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+   "titulo": "Jumanji: Mundo abierto",
+   "fecha": "2026-12-23",
+   "poster": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+   "fondo": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
    "puntaje": 6.9,
-   "sinopsis": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon."
-  },
-  {
-   "id": 1423191,
-   "tipo": "movie",
-   "titulo": "Resident Evil",
-   "fecha": "2026-09-16",
-   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
+   "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
   },
   {
    "id": 1375441,
@@ -394,14 +374,34 @@
    "sinopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión."
   },
   {
-   "id": 1145110,
+   "id": 1423191,
    "tipo": "movie",
-   "titulo": "किंग",
-   "fecha": "2026-12-23",
-   "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-   "fondo": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-   "puntaje": 6.0,
-   "sinopsis": ""
+   "titulo": "Resident Evil",
+   "fecha": "2026-09-16",
+   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
+  },
+  {
+   "id": 687163,
+   "tipo": "movie",
+   "titulo": "Proyecto Salvación",
+   "fecha": "2026-03-15",
+   "poster": "/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+   "fondo": "/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
+   "puntaje": 8.6,
+   "sinopsis": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo."
+  },
+  {
+   "id": 1286656,
+   "tipo": "movie",
+   "titulo": "Yo soy Rocky",
+   "fecha": "2026-11-06",
+   "poster": "/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+   "fondo": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "puntaje": 8.2,
+   "sinopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico."
   }
  ],
  "series_hoy": [
@@ -412,7 +412,7 @@
    "fecha": "2026-12-25",
    "poster": "/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
    "fondo": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.8,
    "sinopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos."
   },
   {
@@ -422,18 +422,8 @@
    "fecha": "2027-01-01",
    "poster": "/ucR1uTAezcmEXKlO5GeacRwy32G.jpg",
    "fondo": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
-   "puntaje": 8.0,
+   "puntaje": 7.5,
    "sinopsis": "Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos."
-  },
-  {
-   "id": 339650,
-   "tipo": "tv",
-   "titulo": "The Day",
-   "fecha": "2026-12-31",
-   "poster": "/xuyoekbjO4DsxTeN41YMQhZXGIX.jpg",
-   "fondo": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
-   "puntaje": 5.7,
-   "sinopsis": "Cuando la policía se topa con un atraco a un banco en pleno desarrollo, los delincuentes se atrincheran en el interior y comienza un aterrador asedio."
   },
   {
    "id": 259909,
@@ -446,6 +436,16 @@
    "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
   },
   {
+   "id": 339650,
+   "tipo": "tv",
+   "titulo": "The Day",
+   "fecha": "2026-12-31",
+   "poster": "/xuyoekbjO4DsxTeN41YMQhZXGIX.jpg",
+   "fondo": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+   "puntaje": 6.8,
+   "sinopsis": "Cuando la policía se topa con un atraco a un banco en pleno desarrollo, los delincuentes se atrincheran en el interior y comienza un aterrador asedio."
+  },
+  {
    "id": 46195,
    "tipo": "tv",
    "titulo": "Monogatari",
@@ -456,44 +456,24 @@
    "sinopsis": "Monogatari se centra en Koyomi Araragi, un estudiante de tercer año de instituto que es ahora casi humano después de haber sido vampiro por un tiempo. Un día, una compañera de clase llamada Hitagi Senjōgahara, quien nunca habla con nadie, cae desde una alta escalera en los brazos de Koyomi. Él descubre que Hitagi no pesa casi nada, una contradicción física. A pesar de ser amenazado por ella, Araragi le ofrece su ayuda, y la presenta a Meme Oshino, un hombre excéntrico de mediana edad viviendo en un edificio abandonado que le ayudó a dejar de ser un vampiro."
   },
   {
-   "id": 337733,
-   "tipo": "tv",
-   "titulo": "すだちの魔王城",
-   "fecha": "2027-01-04",
-   "poster": "/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
-   "fondo": "/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "Tras la derrota del señor demonio a manos del héroe, el mundo por fin está en paz... ¡lo que deja en un aprieto al joven Villager de Beginnerville! Sin un señor demonio al que derrotar, la gente no necesita pociones ni objetos... y la tienda de objetos de Villager, The Nest, queda vacía y sin vida. A este paso, Villager podría tener que cerrar The Nest... Pero entonces, de repente, aparece una misteriosa chica y todo cambia..."
-  },
-  {
-   "id": 210178,
-   "tipo": "tv",
-   "titulo": "Black Snow",
-   "fecha": "2023-01-01",
-   "poster": "/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
-   "fondo": "/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
-   "puntaje": 7.0,
-   "sinopsis": "En 1995, Isabel Baker, de diecisiete años, fue asesinada. El crimen conmocionó al pequeño pueblo de Ashford y devastó a la comunidad australiana de isleños del Mar del Sur de Isabel."
-  },
-  {
-   "id": 290897,
-   "tipo": "tv",
-   "titulo": "Vivimos en Nanjing",
-   "fecha": "2026-12-31",
-   "poster": "/ucTOVGp35dm1I2TQYHRq9HWhfOc.jpg",
-   "fondo": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
-   "puntaje": 8.7,
-   "sinopsis": "En 2045, Nanjing se convierte en una ciudad aislada tras el apocalipsis. Banxia usa una radio 725 para contactar con el mundo y buscar a otros supervivientes. En 2024, el estudiante Bai Yang recibe su señal por accidente y poco a poco descubre que realmente viene del futuro."
-  },
-  {
    "id": 296244,
    "tipo": "tv",
    "titulo": "Frisco King",
    "fecha": "2026-12-18",
    "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "fondo": "/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
-   "puntaje": 8.2,
+   "puntaje": 8.0,
    "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos."
+  },
+  {
+   "id": 245198,
+   "tipo": "tv",
+   "titulo": "ゾンビのあふれた世界で俺だけが襲われない",
+   "fecha": "2027-01-02",
+   "poster": "/ylPLLC1FI991hQo3OcxLjDLDY8c.jpg",
+   "fondo": "/eRTZNGkcq28IcjFcf6rF63Px3KH.jpg",
+   "puntaje": 0.0,
+   "sinopsis": ""
   },
   {
    "id": 114461,
@@ -506,6 +486,76 @@
    "sinopsis": "Ambientada después de la caída del Imperio, la serie sigue al antiguo caballero Jedi mientras investiga una amenaza que se cierne sobre la galaxia."
   },
   {
+   "id": 336994,
+   "tipo": "tv",
+   "titulo": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+   "fecha": "2027-01-01",
+   "poster": "/cViUtyMI9ZwncPh8ka9FeiJGDui.jpg",
+   "fondo": "/lgE8ykQ1Tl0abDbID1jHrZo4IKn.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Tras morir de una enfermedad, reencarna como Celine, la villana malcriada, obesa e impopular de una novela muy popular.\n\nSi las cosas siguen su curso, morirá de forma miserable a manos del príncipe, tal como cuenta la historia...\n\n\"Quiero vivir una vida tranquila en esta vida\", jura Celine, decidida a hacer todo lo posible por reformarse y luchar con todas sus fuerzas.\n\nSus esfuerzos darán fruto... o eso creía... pero, antes de darse cuenta, se ve envuelta en un amor y una obsesión inesperados.\n\n¡Comienza la fantasía de reencarnación de una villana gordita a la que un yandere ama demasiado!"
+  },
+  {
+   "id": 117488,
+   "tipo": "tv",
+   "titulo": "Yellowjackets",
+   "fecha": "2021-11-14",
+   "poster": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+   "fondo": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+   "puntaje": 7.4,
+   "sinopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales."
+  },
+  {
+   "id": 290897,
+   "tipo": "tv",
+   "titulo": "Vivimos en Nanjing",
+   "fecha": "2026-12-31",
+   "poster": "/ucTOVGp35dm1I2TQYHRq9HWhfOc.jpg",
+   "fondo": "/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+   "puntaje": 8.7,
+   "sinopsis": "En 2045, Nanjing se convierte en una ciudad aislada tras el apocalipsis. Banxia usa una radio 725 para contactar con el mundo y buscar a otros supervivientes. En 2024, el estudiante Bai Yang recibe su señal por accidente y poco a poco descubre que realmente viene del futuro."
+  },
+  {
+   "id": 337982,
+   "tipo": "tv",
+   "titulo": "Hamal",
+   "fecha": "2027-01-01",
+   "poster": "/4K6bmnrPDRlEYL2eC1RDVeEm4TF.jpg",
+   "fondo": "/v79tzKpUVePmkv1xtNoutTGAiJr.jpg",
+   "puntaje": 0.0,
+   "sinopsis": ""
+  },
+  {
+   "id": 210178,
+   "tipo": "tv",
+   "titulo": "Black Snow",
+   "fecha": "2023-01-01",
+   "poster": "/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
+   "fondo": "/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
+   "puntaje": 7.0,
+   "sinopsis": "En 1995, Isabel Baker, de diecisiete años, fue asesinada. El crimen conmocionó al pequeño pueblo de Ashford y devastó a la comunidad australiana de isleños del Mar del Sur de Isabel."
+  },
+  {
+   "id": 337733,
+   "tipo": "tv",
+   "titulo": "すだちの魔王城",
+   "fecha": "2027-01-04",
+   "poster": "/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
+   "fondo": "/kOmxn69u5O7OvneReS5iSG8yrTb.jpg",
+   "puntaje": 0.0,
+   "sinopsis": "Tras la derrota del señor demonio a manos del héroe, el mundo por fin está en paz... ¡lo que deja en un aprieto al joven Villager de Beginnerville! Sin un señor demonio al que derrotar, la gente no necesita pociones ni objetos... y la tienda de objetos de Villager, The Nest, queda vacía y sin vida. A este paso, Villager podría tener que cerrar The Nest... Pero entonces, de repente, aparece una misteriosa chica y todo cambia..."
+  },
+  {
+   "id": 124364,
+   "tipo": "tv",
+   "titulo": "From",
+   "fecha": "2022-02-20",
+   "poster": "/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+   "fondo": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "puntaje": 8.5,
+   "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
+  },
+  {
    "id": 250307,
    "tipo": "tv",
    "titulo": "The Pitt",
@@ -516,94 +566,44 @@
    "sinopsis": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania."
   },
   {
-   "id": 213375,
+   "id": 243200,
    "tipo": "tv",
-   "titulo": "VisionQuest",
-   "fecha": "2026-10-13",
-   "poster": "/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-   "fondo": "/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio q"
-  },
-  {
-   "id": 256726,
-   "tipo": "tv",
-   "titulo": "A paso lento e intenso",
-   "fecha": "2026-12-11",
-   "poster": "/6OxqITejrxUF0VaxuzGxeieBZD.jpg",
-   "fondo": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
-   "puntaje": 8.0,
-   "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
-  },
-  {
-   "id": 306120,
-   "tipo": "tv",
-   "titulo": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-   "fecha": "2027-01-07",
-   "poster": "/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg",
-   "fondo": "/m0aZswbptBViHwn5a76IcGj5ylj.jpg",
-   "puntaje": 0.0,
-   "sinopsis": "La historia sigue a un hombre común que reencarna en otro mundo como un elfo con una vida útil de 1 000 años. Lamentando no haber podido lograr nada en su vida anterior, se embarca en un viaje para convertirse en una \"leyenda viviente\"."
-  },
-  {
-   "id": 284200,
-   "tipo": "tv",
-   "titulo": "新聊斋",
-   "fecha": "2026-12-16",
-   "poster": "/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
-   "fondo": "/3CSBY21kHFK9XQZDyp6wTzX1kxL.jpg",
-   "puntaje": 8.0,
-   "sinopsis": ""
-  },
-  {
-   "id": 344580,
-   "tipo": "tv",
-   "titulo": "Mark Rober's SCHOOLED!",
-   "fecha": "2027-01-01",
-   "poster": "/c4uU7b8KPDh2xkSvHqzh0izUfYO.jpg",
-   "fondo": "/xwQdwpjEZ6ld8iRk5bdcqSjPKSL.jpg",
-   "puntaje": 0.0,
-   "sinopsis": ""
-  },
-  {
-   "id": 64840,
-   "tipo": "tv",
-   "titulo": "Señal",
-   "fecha": "2016-01-22",
-   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
-   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
-  },
-  {
-   "id": 347135,
-   "tipo": "tv",
-   "titulo": "두번째 시그널",
-   "fecha": "2026-12-07",
-   "poster": "/77AziZDrzmRdWKDO9JV6SwHxB4i.jpg",
-   "fondo": null,
-   "puntaje": 6.0,
-   "sinopsis": ""
+   "titulo": "Animal",
+   "fecha": "2025-10-03",
+   "poster": "/vYczshDGYktciJdcdxWpWManGiD.jpg",
+   "fondo": "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+   "puntaje": 6.7,
+   "sinopsis": "Antón, un veterinario sin un duro, acepta trabajar en una tienda de mascotas de lujo y pasa de cuidar animales en el campo a vender cucaditas y caprichos para perros mimados."
   },
   {
    "id": 345598,
    "tipo": "tv",
    "titulo": "Cómo perderlo todo",
    "fecha": "2027-01-01",
-   "poster": "/6g26Ips6MEIZxHakbgoNhKbvkJO.jpg",
+   "poster": "/vTqflDdyJ0Gk1IJQetXNeWT8YAr.jpg",
    "fondo": "/2fb7CLgT4oZlOZ1Jf3GBTnoJJIk.jpg",
-   "puntaje": 0.0,
+   "puntaje": 7.0,
    "sinopsis": ""
   },
   {
-   "id": 257161,
+   "id": 37854,
    "tipo": "tv",
-   "titulo": "喜人奇妙夜",
-   "fecha": "2024-06-28",
-   "poster": "/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
-   "fondo": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
-   "puntaje": 6.2,
-   "sinopsis": ""
+   "titulo": "One Piece",
+   "fecha": "1999-10-20",
+   "poster": "/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+   "fondo": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+   "puntaje": 8.8,
+   "sinopsis": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece."
+  },
+  {
+   "id": 456,
+   "tipo": "tv",
+   "titulo": "Los Simpson",
+   "fecha": "1989-12-17",
+   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+   "fondo": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel."
   }
  ],
  "series_semana": [
@@ -614,7 +614,7 @@
    "fecha": "2026-12-25",
    "poster": "/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
    "fondo": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.8,
    "sinopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos."
   },
   {
@@ -634,7 +634,7 @@
    "fecha": "2027-01-01",
    "poster": "/ucR1uTAezcmEXKlO5GeacRwy32G.jpg",
    "fondo": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
-   "puntaje": 8.2,
+   "puntaje": 7.5,
    "sinopsis": "Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos."
   },
   {
@@ -644,98 +644,8 @@
    "fecha": "2026-12-18",
    "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
    "fondo": "/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
-   "puntaje": 8.2,
-   "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos."
-  },
-  {
-   "id": 337372,
-   "tipo": "tv",
-   "titulo": "Eşref Tek",
-   "fecha": "2026-12-15",
-   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-   "fondo": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
-   "puntaje": 8.8,
-   "sinopsis": ""
-  },
-  {
-   "id": 64840,
-   "tipo": "tv",
-   "titulo": "Señal",
-   "fecha": "2016-01-22",
-   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
-   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
-  },
-  {
-   "id": 339650,
-   "tipo": "tv",
-   "titulo": "The Day",
-   "fecha": "2026-12-31",
-   "poster": "/xuyoekbjO4DsxTeN41YMQhZXGIX.jpg",
-   "fondo": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
-   "puntaje": 5.7,
-   "sinopsis": "Cuando la policía se topa con un atraco a un banco en pleno desarrollo, los delincuentes se atrincheran en el interior y comienza un aterrador asedio."
-  },
-  {
-   "id": 82596,
-   "tipo": "tv",
-   "titulo": "Emily en París",
-   "fecha": "2020-10-02",
-   "poster": "/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-   "fondo": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París."
-  },
-  {
-   "id": 256726,
-   "tipo": "tv",
-   "titulo": "A paso lento e intenso",
-   "fecha": "2026-12-11",
-   "poster": "/6OxqITejrxUF0VaxuzGxeieBZD.jpg",
-   "fondo": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
    "puntaje": 8.0,
-   "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
-  },
-  {
-   "id": 73223,
-   "tipo": "tv",
-   "titulo": "Black Clover",
-   "fecha": "2017-10-03",
-   "poster": "/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
-   "fondo": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-   "puntaje": 8.5,
-   "sinopsis": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá."
-  },
-  {
-   "id": 302986,
-   "tipo": "tv",
-   "titulo": "너의 그라운드",
-   "fecha": "2026-12-25",
-   "poster": "/qa3hmudk5UR6ydwwpikMEdhEfeE.jpg",
-   "fondo": "/ixkH7iEkIbuZZqIA4s8UmQ0YDrL.jpg",
-   "puntaje": 5.5,
-   "sinopsis": ""
-  },
-  {
-   "id": 291507,
-   "tipo": "tv",
-   "titulo": "El cuerpo",
-   "fecha": "2026-11-11",
-   "poster": "/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-   "fondo": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
-  },
-  {
-   "id": 124364,
-   "tipo": "tv",
-   "titulo": "From",
-   "fecha": "2022-02-20",
-   "poster": "/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-   "fondo": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-   "puntaje": 8.5,
-   "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
+   "sinopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos."
   },
   {
    "id": 46195,
@@ -748,24 +658,104 @@
    "sinopsis": "Monogatari se centra en Koyomi Araragi, un estudiante de tercer año de instituto que es ahora casi humano después de haber sido vampiro por un tiempo. Un día, una compañera de clase llamada Hitagi Senjōgahara, quien nunca habla con nadie, cae desde una alta escalera en los brazos de Koyomi. Él descubre que Hitagi no pesa casi nada, una contradicción física. A pesar de ser amenazado por ella, Araragi le ofrece su ayuda, y la presenta a Meme Oshino, un hombre excéntrico de mediana edad viviendo en un edificio abandonado que le ayudó a dejar de ser un vampiro."
   },
   {
-   "id": 254630,
+   "id": 124364,
    "tipo": "tv",
-   "titulo": "12 12 12",
-   "fecha": "2026-11-12",
-   "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-   "fondo": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-   "puntaje": 6.2,
-   "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
+   "titulo": "From",
+   "fecha": "2022-02-20",
+   "poster": "/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+   "fondo": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+   "puntaje": 8.5,
+   "sinopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol."
   },
   {
-   "id": 84773,
+   "id": 64840,
    "tipo": "tv",
-   "titulo": "El Señor de los Anillos: Los Anillos de Poder",
-   "fecha": "2022-09-01",
-   "poster": "/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-   "fondo": "/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
-   "puntaje": 7.2,
-   "sinopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición."
+   "titulo": "Señal",
+   "fecha": "2016-01-22",
+   "poster": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+   "fondo": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelt"
+  },
+  {
+   "id": 117488,
+   "tipo": "tv",
+   "titulo": "Yellowjackets",
+   "fecha": "2021-11-14",
+   "poster": "/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+   "fondo": "/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+   "puntaje": 7.4,
+   "sinopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales."
+  },
+  {
+   "id": 114461,
+   "tipo": "tv",
+   "titulo": "Ahsoka",
+   "fecha": "2023-08-22",
+   "poster": "/yTvWa3syCJSyDrVelsBThUxrpSN.jpg",
+   "fondo": "/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
+   "puntaje": 7.4,
+   "sinopsis": "Ambientada después de la caída del Imperio, la serie sigue al antiguo caballero Jedi mientras investiga una amenaza que se cierne sobre la galaxia."
+  },
+  {
+   "id": 82596,
+   "tipo": "tv",
+   "titulo": "Emily en París",
+   "fecha": "2020-10-02",
+   "poster": "/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+   "fondo": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París."
+  },
+  {
+   "id": 245198,
+   "tipo": "tv",
+   "titulo": "ゾンビのあふれた世界で俺だけが襲われない",
+   "fecha": "2027-01-02",
+   "poster": "/ylPLLC1FI991hQo3OcxLjDLDY8c.jpg",
+   "fondo": "/eRTZNGkcq28IcjFcf6rF63Px3KH.jpg",
+   "puntaje": 0.0,
+   "sinopsis": ""
+  },
+  {
+   "id": 337372,
+   "tipo": "tv",
+   "titulo": "Eşref Tek",
+   "fecha": "2026-12-15",
+   "poster": "/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+   "fondo": "/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+   "puntaje": 8.8,
+   "sinopsis": ""
+  },
+  {
+   "id": 339650,
+   "tipo": "tv",
+   "titulo": "The Day",
+   "fecha": "2026-12-31",
+   "poster": "/xuyoekbjO4DsxTeN41YMQhZXGIX.jpg",
+   "fondo": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+   "puntaje": 6.8,
+   "sinopsis": "Cuando la policía se topa con un atraco a un banco en pleno desarrollo, los delincuentes se atrincheran en el interior y comienza un aterrador asedio."
+  },
+  {
+   "id": 291507,
+   "tipo": "tv",
+   "titulo": "El cuerpo",
+   "fecha": "2026-11-11",
+   "poster": "/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+   "fondo": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal."
+  },
+  {
+   "id": 456,
+   "tipo": "tv",
+   "titulo": "Los Simpson",
+   "fecha": "1989-12-17",
+   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+   "fondo": "/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+   "puntaje": 8.0,
+   "sinopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel."
   },
   {
    "id": 250307,
@@ -778,34 +768,44 @@
    "sinopsis": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania."
   },
   {
-   "id": 224021,
+   "id": 256726,
    "tipo": "tv",
-   "titulo": "Los crímenes de Åre",
-   "fecha": "2025-02-06",
-   "poster": "/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-   "fondo": "/jTR4on48eFFDwrwW3vKxZ5VNIoC.jpg",
-   "puntaje": 6.7,
-   "sinopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo."
+   "titulo": "A paso lento e intenso",
+   "fecha": "2026-12-11",
+   "poster": "/6OxqITejrxUF0VaxuzGxeieBZD.jpg",
+   "fondo": "/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+   "puntaje": 7.8,
+   "sinopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión."
   },
   {
-   "id": 294484,
+   "id": 254630,
    "tipo": "tv",
-   "titulo": "Nuestro Mundo de Maravillas",
-   "fecha": "2026-12-24",
-   "poster": "/qfM24RlTzPEbnmCI7NULnEx4rj.jpg",
-   "fondo": "/2BYPoKb0jT4mj6Y9yPoljCxKDTY.jpg",
-   "puntaje": 7.1,
-   "sinopsis": "Lin Sanjiu y sus compañeros son humanos evolucionados con superpoderes. Viajan por distintas instancias en busca de la verdad detrás de la crisis y finalmente se convierten en superhéroes que salvan a la humanidad."
+   "titulo": "12 12 12",
+   "fecha": "2026-11-12",
+   "poster": "/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+   "fondo": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+   "puntaje": 6.2,
+   "sinopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales."
   },
   {
-   "id": 247718,
+   "id": 73223,
    "tipo": "tv",
-   "titulo": "Tierra de mafiosos",
-   "fecha": "2025-03-30",
-   "poster": "/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
-   "fondo": "/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-   "puntaje": 8.7,
-   "sinopsis": "El poder está en juego cuando los Harrigan y los Stevenson, dos familias criminales londinenses en guerra, se enfrentan en una batalla de matar o morir que amenaza con derribar imperios y arruinar vidas. Atrapado en el fuego cruzado está Harry Da Souza, el astuto \"solucionador\" tan peligroso como atractivo, que sabe muy bien dónde están las lealtades cuando las fuerzas opuestas chocan. A medida que los reinos se enfrentan, se cruzarán las líneas, y la única gracia salvadora es una garantía de vida o muerte: la familia por encima de todo."
+   "titulo": "Black Clover",
+   "fecha": "2017-10-03",
+   "poster": "/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+   "fondo": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+   "puntaje": 8.5,
+   "sinopsis": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá."
+  },
+  {
+   "id": 153312,
+   "tipo": "tv",
+   "titulo": "Tulsa King",
+   "fecha": "2022-11-13",
+   "poster": "/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+   "fondo": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+   "puntaje": 8.3,
+   "sinopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta."
   }
  ],
  "hoy": [
@@ -836,8 +836,28 @@
    "fecha": "2026-12-25",
    "poster": "/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
    "fondo": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-   "puntaje": 7.9,
+   "puntaje": 7.8,
    "sinopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos."
+  },
+  {
+   "id": 969681,
+   "tipo": "movie",
+   "titulo": "Spider-Man: Brand New Day",
+   "fecha": "2026-07-29",
+   "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+   "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "puntaje": 8.4,
+   "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
+  },
+  {
+   "id": 249037,
+   "tipo": "tv",
+   "titulo": "El gemelo",
+   "fecha": "2027-01-01",
+   "poster": "/ucR1uTAezcmEXKlO5GeacRwy32G.jpg",
+   "fondo": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos."
   },
   {
    "id": 1248832,
@@ -860,16 +880,6 @@
    "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy."
   },
   {
-   "id": 969681,
-   "tipo": "movie",
-   "titulo": "Spider-Man: Brand New Day",
-   "fecha": "2026-07-29",
-   "poster": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-   "fondo": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-   "puntaje": 8.4,
-   "sinopsis": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está"
-  },
-  {
    "id": 1368337,
    "tipo": "movie",
    "titulo": "La Odisea",
@@ -880,24 +890,14 @@
    "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá."
   },
   {
-   "id": 249037,
+   "id": 259909,
    "tipo": "tv",
-   "titulo": "El gemelo",
-   "fecha": "2027-01-01",
-   "poster": "/ucR1uTAezcmEXKlO5GeacRwy32G.jpg",
-   "fondo": "/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
-   "puntaje": 8.2,
-   "sinopsis": "Tras un trágico accidente, un hombre desesperado pide ayuda a su distanciado gemelo y su cuñada, pero su reencuentro desata una cadena de devastadores sucesos."
-  },
-  {
-   "id": 339650,
-   "tipo": "tv",
-   "titulo": "The Day",
-   "fecha": "2026-12-31",
-   "poster": "/xuyoekbjO4DsxTeN41YMQhZXGIX.jpg",
-   "fondo": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
-   "puntaje": 5.7,
-   "sinopsis": "Cuando la policía se topa con un atraco a un banco en pleno desarrollo, los delincuentes se atrincheran en el interior y comienza un aterrador asedio."
+   "titulo": "Dexter: Resurrección",
+   "fecha": "2025-07-13",
+   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+   "puntaje": 8.6,
+   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
   },
   {
    "id": 1421903,
@@ -916,18 +916,8 @@
    "fecha": "2026-11-11",
    "poster": "/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
    "fondo": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-   "puntaje": 7.4,
+   "puntaje": 7.5,
    "sinopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad."
-  },
-  {
-   "id": 259909,
-   "tipo": "tv",
-   "titulo": "Dexter: Resurrección",
-   "fecha": "2025-07-13",
-   "poster": "/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-   "fondo": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-   "puntaje": 8.6,
-   "sinopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
   },
   {
    "id": 1339713,
@@ -940,6 +930,16 @@
    "sinopsis": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla."
   },
   {
+   "id": 1400336,
+   "tipo": "movie",
+   "titulo": "Ahora los suegros son ellos",
+   "fecha": "2026-11-21",
+   "poster": "/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+   "fondo": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "puntaje": 6.7,
+   "sinopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
+  },
+  {
    "id": 791523,
    "tipo": "movie",
    "titulo": "Wildwood: El Bosque Salvaje",
@@ -950,24 +950,14 @@
    "sinopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—."
   },
   {
-   "id": 46195,
+   "id": 339650,
    "tipo": "tv",
-   "titulo": "Monogatari",
-   "fecha": "2009-07-03",
-   "poster": "/8HaXtsvnmB0cU8cuoh6TWcas7OS.jpg",
-   "fondo": "/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
-   "puntaje": 8.1,
-   "sinopsis": "Monogatari se centra en Koyomi Araragi, un estudiante de tercer año de instituto que es ahora casi humano después de haber sido vampiro por un tiempo. Un día, una compañera de clase llamada Hitagi Senjōgahara, quien nunca habla con nadie, cae desde una alta escalera en los brazos de Koyomi. Él descubre que Hitagi no pesa casi nada, una contradicción física. A pesar de ser amenazado por ella, Araragi le ofrece su ayuda, y la presenta a Meme Oshino, un hombre excéntrico de mediana edad viviendo en un edificio abandonado que le ayudó a dejar de ser un vampiro."
-  },
-  {
-   "id": 1400336,
-   "tipo": "movie",
-   "titulo": "Ahora los suegros son ellos",
-   "fecha": "2026-11-21",
-   "poster": "/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-   "fondo": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-   "puntaje": 6.7,
-   "sinopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
+   "titulo": "The Day",
+   "fecha": "2026-12-31",
+   "poster": "/xuyoekbjO4DsxTeN41YMQhZXGIX.jpg",
+   "fondo": "/eZwajFwwsEK8PyntRm6x1VMjZw4.jpg",
+   "puntaje": 6.8,
+   "sinopsis": "Cuando la policía se topa con un atraco a un banco en pleno desarrollo, los delincuentes se atrincheran en el interior y comienza un aterrador asedio."
   },
   {
    "id": 1260649,
@@ -980,26 +970,6 @@
    "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo."
   },
   {
-   "id": 1423191,
-   "tipo": "movie",
-   "titulo": "Resident Evil",
-   "fecha": "2026-09-16",
-   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
-   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-   "puntaje": 7.5,
-   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
-  },
-  {
-   "id": 1457866,
-   "tipo": "movie",
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "fecha": "2026-11-24",
-   "poster": "/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-   "fondo": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-   "puntaje": 7.3,
-   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia."
-  },
-  {
    "id": 1585239,
    "tipo": "movie",
    "titulo": "Club Kid",
@@ -1008,6 +978,36 @@
    "fondo": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
    "puntaje": 7.6,
    "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora."
+  },
+  {
+   "id": 46195,
+   "tipo": "tv",
+   "titulo": "Monogatari",
+   "fecha": "2009-07-03",
+   "poster": "/8HaXtsvnmB0cU8cuoh6TWcas7OS.jpg",
+   "fondo": "/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
+   "puntaje": 8.1,
+   "sinopsis": "Monogatari se centra en Koyomi Araragi, un estudiante de tercer año de instituto que es ahora casi humano después de haber sido vampiro por un tiempo. Un día, una compañera de clase llamada Hitagi Senjōgahara, quien nunca habla con nadie, cae desde una alta escalera en los brazos de Koyomi. Él descubre que Hitagi no pesa casi nada, una contradicción física. A pesar de ser amenazado por ella, Araragi le ofrece su ayuda, y la presenta a Meme Oshino, un hombre excéntrico de mediana edad viviendo en un edificio abandonado que le ayudó a dejar de ser un vampiro."
+  },
+  {
+   "id": 940009,
+   "tipo": "movie",
+   "titulo": "Ray Gunn",
+   "fecha": "2026-12-02",
+   "poster": "/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+   "fondo": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+   "puntaje": 7.8,
+   "sinopsis": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova."
+  },
+  {
+   "id": 1423191,
+   "tipo": "movie",
+   "titulo": "Resident Evil",
+   "fecha": "2026-09-16",
+   "poster": "/4HI2hDsr0wFCvdl4ujh9Iyp53Mj.jpg",
+   "fondo": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+   "puntaje": 7.5,
+   "sinopsis": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor."
   }
  ]
 }
